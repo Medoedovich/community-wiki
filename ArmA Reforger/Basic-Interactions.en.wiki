@@ -1,0 +1,117 @@
+{{TOC|side}}
+
+This guide covers checking injuries, identifying players, reading personal documents and using voice communication in the base game. Scenario settings and mods can change the available interactions and identity information. Keyboard examples use the default PC bindings; follow the on-screen prompts for your current control scheme.
+
+== Checking another soldier's wounds ==
+# Approach the soldier and aim at their torso.
+# Select '''Check injuries''' from the contextual actions and hold the interaction control until the inspection finishes.
+# Read the temporary panel above the casualty. It shows their name, overall injury severity, bleeding and active treatment indicators.
+
+For a character currently controlled by a player, the panel uses that player's display name. For an AI character, it uses the character's identity name. This makes inspection useful when coordinating help for a particular teammate. The action itself has no faction restriction. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/ScreenEffects/SCR_InspectCasualtyWidget.c Casualty panel and name selection]
+
+{{Feature|informative|2=Inspection assesses the casualty; it does not apply treatment. It is available for injured soldiers who are conscious or unconscious, but not dead soldiers. A healthy soldier may have no inspection action, so the absence of the action alone does not establish that someone is dead.}}
+
+Move closer and aim at the torso again if the action is missing. In the base character configuration, inspection has a visibility range of 2 metres. The panel closes after about five seconds; repeat the inspection when needed. A medic role speeds up the inspection. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_InspectCasualtyUserAction.c Inspection conditions] [https://reforger.armaplatform.com/news/update-november-16-2023 Panel duration]
+
+Inspection is also permitted when both soldiers are in the same vehicle. It is hidden when only one is in a vehicle or they occupy different vehicles.
+
+== Reading personal documents ==
+The '''Personal belongings''' item provides another way to read a character's identity. Its information appears in the inventory item details.
+
+=== Your own documents ===
+# Open the inventory ({{Controls|Tab}} by default on PC).
+# Find '''Personal belongings''' in your equipment. Scenarios using the dedicated identity slot display the item there; other configurations may place it in clothing storage.
+# Hover over the document, or focus it with the inventory controls, to display its identity details.
+
+=== Another character's documents ===
+# Approach an unconscious or dead character on foot.
+# Use '''Search''' to open the body's inventory, then find '''Personal belongings'''.
+# Hover over or focus the document to read its details. Reading the item details does not require transferring the document into your inventory.
+
+The normal body inventory action is unavailable on a conscious character or a character still inside a vehicle. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_LootDeadBodyAction.c Body inventory conditions]
+
+{{Feature|important|2=The name on a document depends on the scenario. When player-name display is enabled and a player name can be resolved, the item shows the player's display name. Otherwise, it uses the character's identity name. A character's biography name therefore need not be their multiplayer nickname.}}
+
+Document generation, the dedicated slot and the use of player names are scenario settings. A document can also show identity information such as a callsign, birth date, blood group or biography, where available. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Identity/SCR_IdentityManagerComponent.c Identity settings] [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_InventoryIdentityItemWidgetComponent.c Document details]
+
+== Checking and treating your own injuries ==
+Open the inventory and inspect the wound icons on the character. Hover over an icon for details. Treatment can be selected from a wound's menu or applied by dragging a suitable medical item onto that wound.
+
+Alternatively, equip a medical item and use it with {{Controls|R}} on PC, RT on Xbox or R2 on PlayStation. Equipped bandages and tourniquets automatically prioritise the most severe bleeding injury. [https://reforger.armaplatform.com/news/boot-camp-health-system Treatment controls]
+
+== Helping an unconscious teammate ==
+A prone, motionless character may still be alive. Inspect their wounds and apply suitable medical items through the injured body part's contextual actions. Unconscious players cannot treat themselves. Stop bleeding, address serious blood loss and allow time for recovery; do not assume there is a fixed recovery timer. [https://reforger.armaplatform.com/news/boot-camp-health-system Unconsciousness and treatment]
+
+After recovering, check for remaining wounds and collect your dropped weapon before moving on. When requesting help, give your name and position so a teammate can locate and identify you.
+
+== Local voice and radio ==
+
+=== Speaking nearby ===
+Hold {{Controls|T}} to use '''Direct communication''' and release it to stop. Double-tap {{Controls|T}} to toggle local voice on or off without holding the key. Local voice does not require a radio. Watch the transmission indicator after using the toggle.
+
+Nearby enemies can hear local speech. Speaking into a radio can also be audible to enemies close to the speaker. [https://reforger.armaplatform.com/news/boot-camp-communications Proximity and radio communication]
+
+=== Transmitting over a radio ===
+Keep a suitable radio in your inventory and make sure it is powered on. Hold {{Controls|Caps Lock}} to transmit on the selected radio channel, then release it to finish. You do not need to hold the radio in your hands.
+
+A radio with multiple channels can monitor its powered, unmuted channels while you transmit on the selected one. Hearing a teammate on one channel does not automatically make it your outgoing channel. Check the selected radio and frequency before replying.
+
+=== Selecting a channel and changing frequency ===
+# Press {{Controls|G}} to open '''Radio selection'''.
+# Highlight the channel of the radio you want to configure.
+# Use the mouse wheel to adjust its frequency, or {{Controls|Q}} / {{Controls|E}} to move through the available group and platoon presets.
+# Confirm the channel with the menu's select control to make it your outgoing channel.
+# Close the menu and make a short radio check with {{Controls|Caps Lock}}.
+
+With multiple usable channels available, double-tap {{Controls|Caps Lock}} to cycle the selected channel. This changes where you transmit; it does not retune every channel to the same frequency. Frequency limits and tuning steps depend on the radio.
+
+While a radio channel is highlighted in the menu:
+* {{Controls|R}} switches the '''whole radio's power''' on or off.
+* {{Controls|M}} toggles mute for the '''highlighted channel'''.
+
+Agree on the displayed frequency in MHz. A channel number such as ''Channel 1'' identifies a slot on a radio; it does not guarantee that another player's Channel 1 uses the same frequency. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/VON/SCR_VONMenu.c Channel selection] [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/VON/SCR_VONEntryRadio.c Tuning, power and mute]
+
+=== Identifying the current speaker ===
+Look at the incoming voice panel on the HUD while someone is speaking:
+* The '''name''' normally identifies the speaking player.
+* A '''direct speech icon''' without a frequency indicates local voice.
+* A '''radio icon and frequency''' identify the radio transmission you are receiving.
+
+The outgoing indicator shows your own transmission; it does not confirm that a teammate received it. Ask for a reply when checking a radio.
+
+The server can disable the transmission interface entirely or hide the local voice interface. Scenario settings can also hide enemy identities: the base HUD then hides enemy local-voice entries and labels enemy radio transmissions '''Unknown source'''. When a Game Master possesses a character, the speaker label can use that character's identity name.
+
+{{Feature|informative|2=A voice-panel name identifies an incoming transmission, not a particular visible soldier. If several people are nearby, ask the speaker to identify their position before matching the name to a body.}}
+
+[https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/HUD/SCR_VonDisplay.c Speaker names, communication icons and interface visibility]
+
+== Troubleshooting ==
+{| class="wikitable"
+! Problem !! What to check
+|-
+| No inspection action || Move closer, aim at the torso and check the vehicle situation. Healthy and dead characters do not offer this action.
+|-
+| Injury panel disappears || Repeat inspection; the panel is temporary.
+|-
+| Documents show an unfamiliar name || The scenario may use the character's identity name, or a player name may be unavailable.
+|-
+| No documents are visible || Check the body's inventory and clothing containers. Document generation and the identity slot depend on scenario settings.
+|-
+| Body inventory action is missing || The character may be conscious or still inside a vehicle.
+|-
+| Teammates hear local voice but not the radio || Check radio power, the selected outgoing channel, frequency and radio coverage.
+|-
+| You hear one channel but reply on another || Select the intended outgoing channel in Radio selection before transmitting.
+|-
+| A radio channel is silent || Check its mute state and the radio's power, then compare frequencies and move closer for a test.
+|-
+| A voice is audible but no name appears || The server or scenario may hide voice entries or enemy identities.
+|}
+
+== Further reading ==
+* [https://reforger.armaplatform.com/news/boot-camp-health-system Boot Camp: Health System].
+* [https://reforger.armaplatform.com/news/dev-report-18 Dev Report 18: health and casualty inspection].
+* [https://reforger.armaplatform.com/news/boot-camp-communications Boot Camp: Communications].
+* [[Arma Reforger:Field Manual|In-game Field Manual]].
+
+[[Category:Arma Reforger/Content]]
