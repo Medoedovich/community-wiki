@@ -1,5 +1,10 @@
 # История изменений Supplies and Logistics
 
+## v3 — Ограничение системы XP
+
+- Highlight the loss of delivery and assistance XP after the recorded loader dies or disconnects.
+- Keep the underlying explanation and references intact.
+
 ## v2 — Перегрузка, рюкзаки и исторические тайники
 
 - Add vehicle-to-vehicle and backpack transfer instructions.

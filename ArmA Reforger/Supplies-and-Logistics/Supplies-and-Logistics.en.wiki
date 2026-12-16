@@ -153,6 +153,8 @@ Practical consequences:
 These are consequences of the recorded-vehicle logic. They should not be taken to mean that the physical supplies disappear.
 
 === Death and disconnection ===
+'''System limitation (1.9.0.42):''' If the only recorded loader dies before unloading or is disconnected when unloading takes place, both delivery and assistance XP can be lost even though the base receives the supplies.
+
 Death clears the player's saved loading record. Respawning and returning to the same truck does not recreate that record. If the deceased player was the only recorded loader, a teammate cannot obtain assistance credit through that cleared record either. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L1234-L1251 Death handler]
 
 When searching for another loader, the script examines connected players. A loader who is disconnected at unloading time cannot be found by that search. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L805 Connected-player lookup]
