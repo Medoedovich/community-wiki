@@ -1,5 +1,10 @@
 # История изменений Supplies and Logistics
 
+## v5 — Выделенные подсказки и ограничения
+
+- Highlight practical tips and version scope with informative notices.
+- Highlight delivery XP constraints with important notices.
+
 ## v4 — Пояснения MarioE и исторический контекст
 
 - Link MarioE's original inventory and backpack explanations.

@@ -83,7 +83,7 @@ The accepted quantity depends on the backpack/container and available capacity; 
 Transporting stock and earning delivery XP are separate questions. The truck award examples below do not establish that a vehicle-backpack-vehicle relay preserves its original delivery credit.
 
 === Practical tip: use the sign and inventory ===
-The nearby-inventory method can reduce the time spent walking around a vehicle and repeating its supply action.
+{{Feature|informative|2=The nearby-inventory method can reduce the time spent walking around a vehicle and repeating its supply action.}}
 
 # Pull alongside the supply access sign, with the '''occupied seat close to the sign'''. Merely placing the front bumper near it may leave the player too far away.
 # Open inventory. On the default PC keyboard layout this is '''Tab'''; use the equivalent inventory control on other platforms or layouts.
@@ -98,17 +98,17 @@ This seated workflow is described in [https://steamcommunity.com/app/1874880/dis
 Using inventory does not remove delivery XP conditions. A bulk transfer is still checked against the selected loading record; see [[#Shared loading and transfer size|Shared loading and transfer size]].
 
 === Practical tip: use the logistics role ===
-Update 1.8 introduced faster load and unload actions for '''logistics personnel, the driver role in a transport squad'''. If that role is available, use it for repeated supply runs. The update also gives other specialist roles bonuses to their own tasks. [https://reforger.armaplatform.com/news/changelog-august-13-2026 Official specialist-role changes]
+{{Feature|informative|2=Update 1.8 introduced faster load and unload actions for '''logistics personnel, the driver role in a transport squad'''. If that role is available, use it for repeated supply runs. The update also gives other specialist roles bonuses to their own tasks. [https://reforger.armaplatform.com/news/changelog-august-13-2026 Official specialist-role changes]}}
 
 == Supply delivery XP ==
-'''Version scope:''' the rules and examples below describe the published '''1.9.0.42''' script implementation. Mission and server settings can change award rates and assistance coefficients.
+{{Feature|informative|2='''Version scope:''' the rules and examples below describe the published '''1.9.0.42''' script implementation. Mission and server settings can change award rates and assistance coefficients.}}
 
 === Eligibility ===
 * The saved loading position and unloading position must be '''strictly more than 200 m apart horizontally'''. Exactly 200 m does not qualify.
 * Unloading must occur inside the radius of an '''initialized military base'''.
 * The selected loading record must still identify the vehicle, and the transfer must not exceed its recorded remaining quantity.
 
-The distance check uses horizontal displacement, not road distance. Driving a long loop and unloading 100 m from the source does not qualify. Beyond the threshold, extra distance does not increase the quantity-based delivery reward. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L807-L839 Eligibility and award calculation]
+{{Feature|important|2=The distance check uses horizontal displacement, not road distance. Driving a long loop and unloading 100 m from the source does not qualify. Beyond the threshold, extra distance does not increase the quantity-based delivery reward. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L807-L839 Eligibility and award calculation]}}
 
 === Who receives the reward? ===
 The saved '''loader''' receives the normal delivery award. If a different player performs the unloading, that player can receive an '''additional assistance award'''. Unloading one's own recorded cargo does not add that assistance award. The driver's seat, vehicle ownership and who drove the route do not determine the main recipient. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L839 Loader and assistant selection]
@@ -122,7 +122,7 @@ For an illustrative normal award of '''100 XP''' and an assistance coefficient o
 The actual award depends on quantity, configured rewards, multipliers and integer rounding. The example is not a fixed XP rate per truck. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerXPHandlerComponent.c#L477-L513 XP calculation and rounding]
 
 === Practical tip: unload each other's trucks ===
-Two players can cooperate so that each receives a normal delivery award and an assistance award.
+{{Feature|informative|2=Two players can cooperate so that each receives a normal delivery award and an assistance award.}}
 
 # A loads truck A; B loads truck B. Use one loader per vehicle.
 # Both deliver to eligible storage.
@@ -143,7 +143,7 @@ This example assumes equal credited quantities and valid loading records for bot
 '''Helping to unload adds to the loader's award; it does not split that award.''' Agree who will unload and keep each vehicle's loading history simple. The calculation follows the same [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L839 loader and assistant award logic].
 
 === One pending vehicle per loader ===
-Each player has one saved loading record. Loading another vehicle replaces it. Unloading the newer truck does not restore an older record. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L768-L807 Loading record and lookup]
+{{Feature|important|2=Each player has one saved loading record. Loading another vehicle replaces it. Unloading the newer truck does not restore an older record. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L768-L807 Loading record and lookup]}}
 
 Practical consequences:
 * If A loads two trucks before either is delivered, only the most recently recorded truck remains attributable through A.
@@ -153,7 +153,7 @@ Practical consequences:
 These are consequences of the recorded-vehicle logic. They should not be taken to mean that the physical supplies disappear.
 
 === Death and disconnection ===
-'''System limitation (1.9.0.42):''' If the only recorded loader dies before unloading or is disconnected when unloading takes place, both delivery and assistance XP can be lost even though the base receives the supplies.
+{{Feature|important|2='''System limitation (1.9.0.42):''' If the only recorded loader dies before unloading or is disconnected when unloading takes place, both delivery and assistance XP can be lost even though the base receives the supplies.}}
 
 Death clears the player's saved loading record. Respawning and returning to the same truck does not recreate that record. If the deceased player was the only recorded loader, a teammate cannot obtain assistance credit through that cleared record either. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L1234-L1251 Death handler]
 
@@ -170,10 +170,10 @@ Thus, in the 500 + 500 example, a single 1,000-supply transfer fails if A's 500-
 
 Successful credit reduces the selected record's remaining amount. Reaching zero does not itself remove the vehicle reference. Smaller transfers can therefore produce a different credit outcome from one large transfer. These are script-derived examples; a transfer's actual size depends on the action, chosen quantity and receiving capacity. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L807-L849 Quantity checks and reset]
 
-For predictable cooperative runs, avoid sharing the loading of the same vehicle until this accounting is revised. Do not assume that another loader's record will rescue an invalid transfer.
+{{Feature|important|2=For predictable cooperative runs, avoid sharing the loading of the same vehicle until this accounting is revised. Do not assume that another loader's record will rescue an invalid transfer.}}
 
 === Vehicle-to-vehicle transfers ===
-Moving supplies directly from one vehicle to another through inventory is excluded from the loading/unloading XP path described here. It is not itself a credited base delivery. For transfer steps, see [[#Transferring supplies between vehicles|Transferring supplies between vehicles]]. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770 Inventory transfer handling]
+{{Feature|important|2=Moving supplies directly from one vehicle to another through inventory is excluded from the loading/unloading XP path described here. It is not itself a credited base delivery. For transfer steps, see [[#Transferring supplies between vehicles|Transferring supplies between vehicles]]. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770 Inventory transfer handling]}}
 
 == Spending supplies and keeping a reserve ==
 Construction, vehicle requests, equipment and deployment consume supplies. Living quarters reduce deployment costs; deployment at the Main Operating Base is free. [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Official spending overview]

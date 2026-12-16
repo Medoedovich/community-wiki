@@ -2,7 +2,7 @@
 
 Подробное руководство по припасам и логистике в немодифицированном Conflict HQC. Исходная статья написана на английском в разметке MediaWiki.
 
-**Текущая версия в этом снимке: v4.**
+**Текущая версия в этом снимке: v5.**
 
 - [Исходник статьи](Supplies-and-Logistics.en.wiki).
 - [История изменений](CHANGELOG.md).
@@ -23,6 +23,7 @@
 | v2 | Перегрузка, рюкзаки и исторические тайники | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/supplies-and-logistics-v2) |
 | v3 | Ограничение системы XP | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/supplies-and-logistics-v3) |
 | v4 | Пояснения MarioE и исторический контекст | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/supplies-and-logistics-v4) |
+| v5 | Выделенные подсказки и ограничения | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/supplies-and-logistics-v5) |
 
 ## Как использовать
 
