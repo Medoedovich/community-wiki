@@ -1,5 +1,10 @@
 # История изменений Supplies and Logistics
 
+## v6 — Оглавление, TODO и полевое снабжение
+
+- Add contents links and a hidden TODO with screenshot and Xbox/PlayStation control tasks.
+- Explain ground supply boxes, resupply packs, medical items and vehicle repairs.
+
 ## v5 — Выделенные подсказки и ограничения
 
 - Highlight practical tips and version scope with informative notices.

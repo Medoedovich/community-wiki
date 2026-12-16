@@ -2,6 +2,38 @@
 
 Server settings and scenario variants can change resource values and rewards. The detailed XP section documents the published '''1.9.0.42''' scripts; its examples are derived from that implementation.
 
+<!-- TODO: SCREENSHOTS FOR THIS GUIDE
+Add original, clearly captioned screenshots for the following sections.
+Record the game version, scenario and platform; show transferred quantities where relevant.
+[ ] Sources and storage: a supply access sign, current stock and storage capacity.
+[ ] Transferring supplies between vehicles: both containers and their before/after quantities.
+[ ] Carrying supplies in a backpack: the supply stack and remaining backpack capacity.
+[ ] Dropping supplies on the ground: the drag to Vicinity and the resulting physical supply box.
+[ ] Practical tip: use the sign and inventory: occupied-seat position and the nearby-container inventory view.
+[ ] Gamepad shortcut at the supply sign: verify and document the full button sequence separately for Xbox and PlayStation (default layouts): open inventory, switch to Vicinity, select the store/vehicle, choose the quantity and confirm loading/unloading from the driver's seat. Note taps/holds and capture the control hints.
+[ ] Ammunition and explosives: a resupply pack next to a supply box, available items and the stock change.
+[ ] Medical items: the deployed medkit, free bandages/tourniquets and supply-dependent saline/morphine.
+[ ] Vehicle repairs: the damaged vehicle, wrench/repair support and available supply stock.
+[ ] Supply delivery XP: loader and unloader rewards from the same valid delivery, with quantity and version.
+[ ] Personal allocation and MSAR: personal allocation shown separately from base stock.
+[ ] HQC commander and AI logistics: source selection, destination priority/limit and a resupply task.
+Keep the explicit Contents links below in sync when section headings change.
+-->
+
+{{Feature|informative|2=
+'''Contents'''
+* [[#First supply run|First supply run]]
+* [[#Sources and storage|Sources and storage]]
+* [[#Loading and unloading|Loading and unloading]]: [[#Dropping supplies on the ground|ground supply boxes]]
+* [[#Field resupply and vehicle repair|Field resupply and vehicle repair]]
+* [[#Supply delivery XP|Supply delivery XP]]
+* [[#Spending supplies and keeping a reserve|Spending supplies and keeping a reserve]]
+* [[#HQC commander and AI logistics|HQC commander and AI logistics]]
+* [[#Troubleshooting|Troubleshooting]]
+* [[#Feedback and community discussions|Feedback and community discussions]]
+* [[#Further reading|Further reading]]
+}}
+
 == First supply run ==
 # Pick a destination that needs supplies and has room to accept them.
 # Check the source's stock and select a suitable vehicle.
@@ -82,6 +114,19 @@ The accepted quantity depends on the backpack/container and available capacity; 
 
 Transporting stock and earning delivery XP are separate questions. The truck award examples below do not establish that a vehicle-backpack-vehicle relay preserves its original delivery credit.
 
+=== Dropping supplies on the ground ===
+Supplies can be placed on the ground as a physical supply box, creating a small field stock near the soldiers or equipment that need it. MarioE described transferring the supply resource into the vicinity area to create such a box during the October 2023 overhaul. [https://discord.com/channels/105462288051380224/1162201046974738472/1162202297397424128 MarioE: creating a supply box in the vicinity] The same frontline use was outlined in [https://reforger.armaplatform.com/news/dev-report-17 Dev Report 17].
+
+# Open inventory within reach of the source store or vehicle, or use supplies carried in your backpack.
+# Drag the supply resource stack into the '''Vicinity'''/ground area and choose the quantity offered by the interface.
+# Confirm that a physical supply box appears and check the amount transferred.
+
+Place the receiving equipment close enough to detect the box's supplies, then check its available stock and actions. To move the remaining stock, transfer it into a compatible backpack or vehicle through inventory. For uses of a field supply box, see [[#Field resupply and vehicle repair|Field resupply and vehicle repair]].
+
+{{Feature|informative|2='''Practical tip: bring a supply stock and the equipment that uses it.''' A nearby supply box can support a resupply pack or the supply-dependent items in a medkit. Check each item's availability and supply cost at the point of use.}}
+
+Ground placement alone does not establish an eligible delivery XP award; the [[#Supply delivery XP|delivery XP conditions]] still apply.
+
 === Practical tip: use the sign and inventory ===
 {{Feature|informative|2=The nearby-inventory method can reduce the time spent walking around a vehicle and repeating its supply action.}}
 
@@ -99,6 +144,24 @@ Using inventory does not remove delivery XP conditions. A bulk transfer is still
 
 === Practical tip: use the logistics role ===
 {{Feature|informative|2=Update 1.8 introduced faster load and unload actions for '''logistics personnel, the driver role in a transport squad'''. If that role is available, use it for repeated supply runs. The update also gives other specialist roles bonuses to their own tasks. [https://reforger.armaplatform.com/news/changelog-august-13-2026 Official specialist-role changes]}}
+
+== Field resupply and vehicle repair ==
+A field supply stock can support ammunition resupply, medical equipment and vehicle repairs. Keep supplies within the receiving equipment's access range and check what it can use before committing a larger delivery.
+
+=== Ammunition and explosives ===
+Use a '''resupply pack''' to issue ammunition and explosives to the squad. The pack needs accessible supplies nearby for its supply-dependent items. Position it close to the field supply box, open its interface and check the available items and their costs. [https://reforger.armaplatform.com/news/update-november-16-2023 Official 1.0 release: resupply packs]
+
+=== Medical items ===
+A '''medkit placed on the ground''' acts as a medical supply point. The official health guide distinguishes the following:
+* '''Bandages and tourniquets:''' available without consuming supplies.
+* '''Saline bags and morphine injectors:''' require supplies nearby and consume them.
+
+A nearby supply box therefore makes the supply-dependent medical items available as well. Check the stock detected by the medkit when setting up the position. [https://reforger.armaplatform.com/news/boot-camp-health-system Boot Camp: Health System — Medkit]
+
+=== Vehicle repairs ===
+Vehicle repairs also require supplies, either held in the repair truck or accessible nearby. Bring the required repair tool and support as well as the supply stock; use a stocked repair truck or an appropriate vehicle maintenance point when restoring a vehicle. [https://reforger.armaplatform.com/news/boot-camp Gameplay Resource Hub: repair trucks and maintenance points]
+
+A '''wrench''' can perform field repairs, while fuller restoration requires the appropriate repair support. [https://reforger.armaplatform.com/news/update-november-16-2023 Official introduction of wrenches and repair trucks] In 1.9, freshly requested repair trucks no longer include a starting supply load, so check and replenish their stock before a repair run. [https://reforger.armaplatform.com/news/changelog-november-4-2026 1.9 repair-truck supply change]
 
 == Supply delivery XP ==
 {{Feature|informative|2='''Version scope:''' the rules and examples below describe the published '''1.9.0.42''' script implementation. Mission and server settings can change award rates and assistance coefficients.}}
@@ -242,6 +305,7 @@ Do not present a suggestion as an implemented rule.
 -->
 
 == Further reading ==
+* [https://reforger.armaplatform.com/news/boot-camp-health-system Boot Camp: Health System — medkit resupply].
 * [https://reforger.armaplatform.com/news/dev-report-17 Dev Report 17: resource transport and backpack design].
 * [https://reforger.armaplatform.com/news/update-november-16-2023 Official 1.0 release: supplies overhaul].
 * [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Boot Camp: Supplies & Logistics].
