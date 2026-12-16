@@ -2,13 +2,19 @@
 
 This guide describes the default '''Arma Reforger 1.9.0.42''' scripts and game data. Scenario settings and mods can change repair limits, supply requirements and service areas.
 
-<!-- Suggested page title: Arma Reforger:Vehicle Repair
-Original screenshots to add after checking the relevant scenario and game version:
-[ ] A wrench held beside a damaged vehicle, showing a component's repair action.
-[ ] Field repair using supplies still inside a vehicle.
-[ ] A metal repair ramp and a concrete repair ramp, with the vehicle correctly positioned.
-[ ] A repair truck assisting another vehicle, with its available supplies visible.
-[ ] The extinguishing action on a burning vehicle component.
+<!-- TODO: SCREENSHOTS FOR THIS GUIDE
+Add original in-game screenshots and clear captions. Record the game version, scenario,
+platform and any relevant mods; retain the UI where it demonstrates an interaction.
+[ ] Wrench: the inventory item and the wrench held beside a damaged vehicle.
+[ ] Repair interface: the selected component, damage state, action progress, supply cost and available stock.
+[ ] Field repair limit: the message requesting better repair support after the wrench reaches its limit.
+[ ] Supplies inside a vehicle: repair using loaded cargo without placing a supply box on the ground; show the stock before and after.
+[ ] Metal ramp: an identifying overview, a correctly positioned vehicle and its full-repair interaction.
+[ ] Concrete ramp: an identifying overview, a correctly positioned vehicle and its full-repair interaction.
+[ ] Repair truck: the support vehicle, the damaged vehicle and the detected supply stock.
+[ ] Helicopter at a vehicle depot: show repair support at both a Light Vehicle Depot and a Heavy Vehicle Depot, with the helicopter's position and repair interface visible.
+[ ] Extinguishing: the burning component and its extinguishing interaction.
+[ ] Workbench resources: the ramp prefab previews with their resource names visible for scenario creators.
 Keep the explicit Contents links below in sync with the headings.
 -->
 
@@ -23,6 +29,7 @@ Keep the explicit Contents links below in sync with the headings.
 * [[#Specialist repair speed|Specialist repair speed]]
 * [[#Vehicle recovery|Vehicle recovery]]
 * [[#Troubleshooting|Troubleshooting]]
+* [[#Workbench resources|Workbench resources]]
 * [[#Version and configuration notes|Version and configuration notes]]
 * [[#Further reading|Further reading]]
 }}
@@ -92,6 +99,8 @@ For moving or placing a field supply stock, see [[Arma Reforger:Supplies and Log
 | Concrete || 5.5 m || Disabled
 |}
 
+Scenario creators can open the placeable ramp prefabs from [[#Workbench resources|Workbench resources]].
+
 These radii are measured from each ramp's configured service centre, with a check against the bounds of the object owning the repair action. They are not distances from the player's feet or from the nearest edge of the visible ramp. If support is not detected, reposition the vehicle and retry the relevant component action.
 
 Repair every damaged component that needs attention. A completed engine action does not establish that the hull, wheels or fuel tanks are also repaired. Repairing a fuel tank restores its condition; refuelling and rearming are separate interactions.
@@ -111,6 +120,8 @@ Vehicle maintenance points and helipads can provide full repair support at a bas
 Area size depends on the service variant. The default repair support system uses a 9 m radius, its medium variant uses 15 m, and the helipad bounding-box variant uses 10 m. These are service areas, separate from supply-search ranges.
 
 When a valid external repair station is selected, its repair limit and supply consumer are used. The wrench's standalone 50% limit and 15 m supply search do not restrict that station's full-repair operation.
+
+{{Messagebox|1='''Helicopters can receive full repairs at Light and Heavy Vehicle Depots too.''' Land within the depot's repair area, stop the helicopter and use a wrench on its damaged components. The depot must be operational and have accessible supplies. This provides a repair stop when a helipad is unavailable; if a component still reports the field-repair limit, reposition the helicopter closer to the service area.|2=💡|3=#8C8}}
 
 == Extinguishing vehicle fires ==
 A wrench can also be used to '''extinguish burning vehicle components'''. On an affected component, the repair interaction changes to extinguishing. Continue the action until the fire is out, then restore the remaining damage as needed.
@@ -157,6 +168,21 @@ Repair trucks and repair support zones can provide assistance through the recove
 |-
 | A wreck or damaged building cannot be restored || Vehicle repair does not recreate a destroyed hull or repair buildings.
 |}
+
+== Workbench resources ==
+For scenario creators, these links open the placeable wrench and repair ramp prefabs in the Resource Manager. Use the ramp prefabs when adding repair facilities to a world in the World Editor.
+
+{| class="wikitable"
+! Resource !! Open in Workbench
+|-
+| Wrench || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Items/Equipment/Kits/RepairKit_01/RepairKit_01_wrench.et|RepairKit_01_wrench.et}}
+|-
+| Metal repair ramp || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Structures/Industrial/Repair/RampVehicle_01/RampVehicle_01_metal.et|RampVehicle_01_metal.et}}
+|-
+| Concrete repair ramp || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Structures/Industrial/Repair/RampVehicle_01/RampVehicle_01_concrete.et|RampVehicle_01_concrete.et}}
+|}
+
+The links require Arma Reforger Tools and the registered <code>enfusion://</code> protocol. In Workbench, open '''Options → Workbench''' and use '''Register enfusion:// protocol button''' if registration is needed. See [[Arma Reforger:Workbench Links|Workbench Links]] for setup and link formats.
 
 == Version and configuration notes ==
 The numerical defaults above were checked against the '''1.9.0.42''' scripts and base-game resources. They describe the standard configuration; an individual scenario can override it.
