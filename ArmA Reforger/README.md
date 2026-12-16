@@ -5,7 +5,7 @@
 | Статья | Материалы |
 | --- | --- |
 | Базовые взаимодействия | [English](Basic-Interactions.en.wiki), [Русский](Basic-Interactions.ru.wiki) |
-| Supplies and Logistics | [Описание и релизы](Supplies-and-Logistics/README.md), [English MediaWiki](Supplies-and-Logistics/Supplies-and-Logistics.en.wiki) |
+| Supplies and Logistics | [Описание и релизы](Supplies-and-Logistics/README.md), [English](Supplies-and-Logistics/Supplies-and-Logistics.en.wiki), [Русский](Supplies-and-Logistics/Supplies-and-Logistics.ru.wiki) |
 
 ## Базовые механики ArmA Reforger
 
