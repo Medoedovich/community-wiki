@@ -2,7 +2,7 @@
 
 Подробное руководство по припасам и логистике в немодифицированном Conflict HQC. Исходная статья написана на английском в разметке MediaWiki.
 
-**Текущая версия в этом снимке: v1.**
+**Текущая версия в этом снимке: v2.**
 
 - [Исходник статьи](Supplies-and-Logistics.en.wiki).
 - [История изменений](CHANGELOG.md).
@@ -20,6 +20,7 @@
 | Версия | Изменения | GitHub |
 | --- | --- | --- |
 | v1 | Исходная статья | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/supplies-and-logistics-v1) |
+| v2 | Перегрузка, рюкзаки и исторические тайники | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/supplies-and-logistics-v2) |
 
 ## Как использовать
 

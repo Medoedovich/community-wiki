@@ -23,6 +23,17 @@ See [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Boo
 
 For example, storage containing 200 supplies with a capacity of 1,200 has room for 1,000 more. If a truck carries 1,500, check whether another accessible store or destination can accept the remaining 500. Use the quantity shown in the transfer interface to confirm what will move.
 
+=== Historical layouts: hidden supplies in buildings ===
+'''Historical information:''' older Conflict layouts and guides describe supply stocks placed in ordinary houses, sheds and other buildings. An old location guide should be read together with its game version and scenario; it does not establish that the same stock is present in a current HQC match.
+
+Keep this building-based layout distinct from the broader category of '''unmarked supply caches'''. The official Boot Camp also uses "hidden" for caches around towns and other locations, so the word alone does not identify a removed mechanic. Related discussion: [https://discord.com/channels/105462288051380224/1165895691055403088/1165895691055403088 Hidden supplies in buildings]. [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Official supply-cache overview]
+
+<!-- HISTORICAL STATUS TO VERIFY:
+The editor identifies the old building-based supply layout as obsolete/deprecated.
+Read the linked Discord discussion and verify the exact mechanic, affected scenario and retirement version before adding a definitive Obsolete/Deprecated label or a removal date.
+Do not mark all unmarked supply caches as removed.
+-->
+
 === Choosing a vehicle ===
 Capacity depends on the exact variant. Selected examples from [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics the official vehicle-capacity list]:
 
@@ -49,6 +60,27 @@ Choose a load that the destination can use and accept. A smaller delivery that a
 The vehicle's supply interaction provides load and unload actions. The official guide also supports transfers through the inventory interface. [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Transfer methods]
 
 In 1.9, the vehicle load action's storage search range was increased to '''25 m''', and the unload action's range to '''40 m'''. These are action search ranges, not a promise that a storage sign will appear in the player's nearby inventory at those distances. [https://reforger.armaplatform.com/news/changelog-november-4-2026 1.9 transfer-range changes]
+
+=== Transferring supplies between vehicles ===
+Supplies can be moved between compatible vehicle supply containers using inventory.
+
+# Park both vehicles close enough for their containers to be accessible from the same nearby-inventory view.
+# Open inventory and select the source vehicle's supply stack.
+# Drag it to the receiving vehicle's supply container, choose a quantity and confirm.
+# Check the amounts in both vehicles before leaving. The receiving vehicle needs enough free capacity.
+
+This is useful for consolidating a partly filled load or moving cargo to another available vehicle. It is a stock transfer, not by itself a base delivery. In the 1.9.0.42 implementation, a direct vehicle-to-vehicle inventory transfer bypasses the delivery XP handler; do not assume that the original loading record moves to the receiving vehicle. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770 Inventory transfer handling]
+
+=== Carrying supplies in a backpack ===
+Small quantities can also be carried in a compatible backpack. The resource-system design explicitly includes backpack transport. [https://reforger.armaplatform.com/news/dev-report-17 Dev Report 17]
+
+# Open inventory within reach of the source store or vehicle.
+# Transfer the supply resource into the equipped backpack's available storage, choosing the quantity offered by the interface.
+# Carry the supplies to the receiving store or vehicle, then use inventory to transfer them out.
+
+The accepted quantity depends on the backpack/container and available capacity; there is no universal quantity assumed here. This can help with a short final leg or a small stock movement when a truck cannot reach the source. Check the actual quantity in the receiving container.
+
+Transporting stock and earning delivery XP are separate questions. The truck award examples below do not establish that a vehicle-backpack-vehicle relay preserves its original delivery credit.
 
 === Practical tip: use the sign and inventory ===
 The nearby-inventory method can reduce the time spent walking around a vehicle and repeating its supply action.
@@ -139,7 +171,7 @@ Successful credit reduces the selected record's remaining amount. Reaching zero 
 For predictable cooperative runs, avoid sharing the loading of the same vehicle until this accounting is revised. Do not assume that another loader's record will rescue an invalid transfer.
 
 === Vehicle-to-vehicle transfers ===
-Moving supplies directly from one vehicle to another through inventory is excluded from the loading/unloading XP path described here. It is not itself a credited base delivery. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770 Inventory transfer handling]
+Moving supplies directly from one vehicle to another through inventory is excluded from the loading/unloading XP path described here. It is not itself a credited base delivery. For transfer steps, see [[#Transferring supplies between vehicles|Transferring supplies between vehicles]]. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770 Inventory transfer handling]
 
 == Spending supplies and keeping a reserve ==
 Construction, vehicle requests, equipment and deployment consume supplies. Living quarters reduce deployment costs; deployment at the Main Operating Base is free. [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Official spending overview]
@@ -191,6 +223,8 @@ These reports discuss limitations or proposals; a feature request is not a descr
 
 === Official Arma Discord community ===
 * [https://discord.com/channels/105462288051380224/976019350651813948 Arma Discord: #reforger_conflict] (Discord access/sign-in required).
+* [https://discord.com/channels/105462288051380224/1162201046974738472 Logistics Overhaul discussion].
+* [https://discord.com/channels/105462288051380224/1165895691055403088/1165895691055403088 Hidden supplies in buildings: historical discussion].
 
 <!-- DISCORD LINKS TO ADD:
 Supply delivery XP and cooperative loading: paste a verified message or thread URL here.
@@ -202,6 +236,8 @@ Do not present a suggestion as an implemented rule.
 -->
 
 == Further reading ==
+* [https://reforger.armaplatform.com/news/dev-report-17 Dev Report 17: resource transport and backpack design].
+* [https://reforger.armaplatform.com/news/update-november-16-2023 Official 1.0 release: supplies overhaul].
 * [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Boot Camp: Supplies & Logistics].
 * [https://reforger.armaplatform.com/news/boot-camp-hq-commander Boot Camp: HQ Commander].
 * [https://reforger.armaplatform.com/news/boot-camp Boot Camp gameplay resource hub].
