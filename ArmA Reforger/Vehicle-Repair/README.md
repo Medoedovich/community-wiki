@@ -15,14 +15,16 @@
 
 ## Версии
 
-Каждая опубликованная редакция вики сохранена отдельным коммитом, тегом и GitHub Release. В релизе приложены полный файл `.wiki` и контрольная сумма SHA-256. Теги этой статьи используют префикс `vehicle-repair-`. Номера v1, v2 и последующих выпусков обозначают редакции статьи, а не версии игры.
+Каждая опубликованная редакция вики сохранена отдельным коммитом. Нужную версию можно открыть по ссылке в таблице или через **History** у файла. Номера v1, v2 и последующих редакций обозначают версии статьи, а не версии игры.
 
 | Версия | Изменения | Редакция вики | GitHub |
 | --- | --- | --- | --- |
-| v1 | Исходная статья | [379968](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379968) | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/vehicle-repair-v1) |
-| v2 | Вертолёты, ресурсы Workbench и задачи для скриншотов | [379969](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379969) | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/vehicle-repair-v2) |
-| v3 | Заметное предупреждение о протоколе Workbench | [379971](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379971) | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/vehicle-repair-v3) |
-| v4 | Общее оформление вики и обязательный ключ | [379977](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379977) | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/vehicle-repair-v4) |
+| v1 | Исходная статья | [379968](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379968) | [Исходник](https://github.com/Medoedovich/community-wiki/blob/6cb0f575972ee568355dfefb674cd6c57b96ffbe/ArmA%20Reforger/Vehicle-Repair/Vehicle-Repair.en.wiki) |
+| v2 | Вертолёты, ресурсы Workbench и задачи для скриншотов | [379969](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379969) | [Исходник](https://github.com/Medoedovich/community-wiki/blob/21b20772cc20da89c81789150e73b6b2e98f5da5/ArmA%20Reforger/Vehicle-Repair/Vehicle-Repair.en.wiki) |
+| v3 | Заметное предупреждение о протоколе Workbench | [379971](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379971) | [Исходник](https://github.com/Medoedovich/community-wiki/blob/1be50ce3cbf44755e73f0136249db16601d96279/ArmA%20Reforger/Vehicle-Repair/Vehicle-Repair.en.wiki) |
+| v4 | Общее оформление вики и обязательный ключ | [379977](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379977) | [Исходник](https://github.com/Medoedovich/community-wiki/blob/0b2f98b565419dcbc0cb135cfa6a8a5027dae89c/ArmA%20Reforger/Vehicle-Repair/Vehicle-Repair.en.wiki) |
+
+[История изменений файла на GitHub](https://github.com/Medoedovich/community-wiki/commits/main/ArmA%20Reforger/Vehicle-Repair/Vehicle-Repair.en.wiki).
 
 Исходники получены из публичной истории Community Wiki и сохранены с переводами строк LF. Автор опубликованных редакций — **Pr9inichek**. В v4 оформление согласовано с примером Supplies and Logistics после правок **Lou Montana**.
 
@@ -34,8 +36,8 @@
 
 ## Как использовать
 
-Открой `Vehicle-Repair.en.wiki` и скопируй полный текст в **Edit source** страницы Community Wiki. Перед сохранением проверь **Show changes** и **Show preview**. В описании релиза приведён Summary соответствующей опубликованной правки.
+Открой `Vehicle-Repair.en.wiki` и скопируй полный текст в **Edit source** страницы Community Wiki. Перед сохранением проверь **Show changes** и **Show preview**. Ссылки на опубликованные редакции и их исходники приведены в таблице выше.
 
 Разметка использует шаблоны Bohemia Interactive Community Wiki. Для ссылок `enfusion://` нужны Arma Reforger Tools и зарегистрированный протокол. Задачи для скриншотов сохранены в скрытом комментарии TODO.
 
-Публикация файлов и релизов в этом репозитории сама по себе не изменяет страницу Community Wiki.
+Публикация файлов в этом репозитории сама по себе не изменяет страницу Community Wiki.
