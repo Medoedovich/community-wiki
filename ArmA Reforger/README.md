@@ -7,6 +7,8 @@
 | Базовые взаимодействия | [English](Basic-Interactions.en.wiki), [Русский](Basic-Interactions.ru.wiki) |
 | Supplies and Logistics | [Описание и релизы](Supplies-and-Logistics/README.md), [English](Supplies-and-Logistics/Supplies-and-Logistics.en.wiki), [Русский](Supplies-and-Logistics/Supplies-and-Logistics.ru.wiki) |
 
+[План дополнений](TODO.md).
+
 ## Базовые механики ArmA Reforger
 
 Практическое руководство по взаимодействиям с персонажами и голосовой связи в базовой игре. Предлагаемое название статьи для Bohemia Interactive Community Wiki — **Arma Reforger:Basic Interactions**.
