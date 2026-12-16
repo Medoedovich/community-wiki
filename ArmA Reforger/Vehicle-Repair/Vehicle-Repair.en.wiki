@@ -1,0 +1,202 @@
+'''Vehicle repair''' restores damaged vehicle components using a '''wrench''', either on its own or with a repair truck, repair ramp or maintenance area. A wrench provides limited field repairs; suitable repair support allows full restoration of repairable components. Repair ramps can provide this support away from a military base.
+
+This guide describes the default '''Arma Reforger 1.9.0.42''' scripts and game data. Scenario settings and mods can change repair limits, supply requirements and service areas.
+
+<!-- Suggested page title: Arma Reforger:Vehicle Repair
+Original screenshots to add after checking the relevant scenario and game version:
+[ ] A wrench held beside a damaged vehicle, showing a component's repair action.
+[ ] Field repair using supplies still inside a vehicle.
+[ ] A metal repair ramp and a concrete repair ramp, with the vehicle correctly positioned.
+[ ] A repair truck assisting another vehicle, with its available supplies visible.
+[ ] The extinguishing action on a burning vehicle component.
+Keep the explicit Contents links below in sync with the headings.
+-->
+
+{{Feature|informative|2=
+'''Contents'''
+* [[#First repair|First repair]]
+* [[#Choosing repair support|Choosing repair support]]
+* [[#Field repairs with a wrench|Field repairs with a wrench]]
+* [[#Full repairs away from base|Full repairs away from base]]
+* [[#Maintenance points and helipads|Maintenance points and helipads]]
+* [[#Extinguishing vehicle fires|Extinguishing vehicle fires]]
+* [[#Specialist repair speed|Specialist repair speed]]
+* [[#Vehicle recovery|Vehicle recovery]]
+* [[#Troubleshooting|Troubleshooting]]
+* [[#Version and configuration notes|Version and configuration notes]]
+* [[#Further reading|Further reading]]
+}}
+
+== First repair ==
+# Stop the damaged vehicle and get out.
+# Equip a '''wrench''' and hold it in your hand.
+# Approach a damaged component and select its repair interaction. Different components can have separate actions.
+# Complete or continue the action, checking the damage state and any displayed supply cost.
+# If field repair has reached its limit, move the vehicle to suitable repair support or bring a repair truck to it.
+
+With a wrench alone, keep accessible supplies near the person carrying out the repair. At a standard repair ramp, supplies are not required. The repair action still has to be performed; parking on a ramp does not repair the vehicle automatically.
+
+== Choosing repair support ==
+{| class="wikitable"
+! Method !! Repair limit per component !! Supplies !! Positioning
+|-
+| Wrench alone || 50% || Accessible supplies within the wrench's 15 m search range || Stand within interaction range of the damaged component.
+|-
+| Repair truck || 100% || Truck cargo or other accessible supplies || Park the damaged vehicle close to the truck's repair area and stop both vehicles.
+|-
+| Metal repair ramp || 100% || Not required by the default ramp configuration || Position the vehicle on or beside the ramp, within its repair area.
+|-
+| Concrete repair ramp || 100% || Not required by the default ramp configuration || Position the vehicle on or beside the ramp, within its repair area.
+|-
+| Operational maintenance area or helipad || 100% || Accessible supplies used by the service || Position the vehicle within the service's repair area.
+|}
+
+The wrench must be held for the repair interactions above. The percentage is a limit on each repairable component, rather than a single shared percentage for the whole vehicle. Full repair does not recreate a destroyed wreck. See [[#Version and configuration notes|Version and configuration notes]] for the default resources behind these values.
+
+== Field repairs with a wrench ==
+=== Repairable components and the field limit ===
+Depending on the vehicle, repair actions cover the engine, drivetrain, hull, fuel tanks, wheels and lights. Helicopters also have actions for their rotor assemblies. Move around the vehicle to find the action for the damaged part.
+
+A wrench used without external repair support restores a damaged component up to '''50% health'''. Components already above this limit are not reduced to it. For example, a vehicle with a mostly intact hull can still receive field repairs to a badly damaged engine.
+
+If the action indicates that more capable repair support is needed, additional supplies alone will not raise this limit. Use a repair truck, a functioning repair ramp or a suitable maintenance area.
+
+=== Accessing supplies ===
+The wrench searches for supplies within '''15 m of the wrench in the repairer's hand'''. This is a supply-access range, separate from the distance at which a component's interaction can be used.
+
+Usable sources include:
+* Supply boxes placed on the ground.
+* Supply storage, including accessible resource stores inside buildings.
+* Compatible supply containers belonging to other objects.
+* Vehicle supply cargo, including cargo in the vehicle being repaired.
+
+'''Supplies do not have to be unloaded onto the ground.''' Park a stocked vehicle close to the repairer, or repair near an accessible store. Container access permissions still apply. Being inside a base perimeter does not give the wrench unlimited access to every supply stock on that base.
+
+The default resource lookup checks distance and container bounds, without a line-of-sight test. A wall or vehicle body does not by itself prevent supply access. Ordinary buildings without a resource store do not provide supplies.
+
+When several sources are available, the default wrench consumer prefers loose supplies, then stored supplies, then object cargo and finally vehicle cargo. Within each category, nearer non-empty containers are preferred. A repair can draw from more than one source.
+
+{{Messagebox|1=For a field repair stop, park the supply vehicle near the damaged component and the person doing the work. Moving the repairer to the opposite end of a large vehicle can change which supplies are in range.|2=💡|3=#8C8}}
+
+For moving or placing a field supply stock, see [[Arma Reforger:Supplies and Logistics#Loading and unloading|Supplies and Logistics — Loading and unloading]].
+
+== Full repairs away from base ==
+=== Repair ramps ===
+'''Standard metal and concrete vehicle repair ramps provide full repair support without requiring a military base.''' Their default configurations also disable supply consumption. Bring a wrench, position the vehicle within the ramp's repair area and perform the component repair actions.
+
+{| class="wikitable"
+! Standard ramp !! Default repair-area radius !! Supply consumption
+|-
+| Metal || 4.5 m || Disabled
+|-
+| Concrete || 5.5 m || Disabled
+|}
+
+These radii are measured from each ramp's configured service centre, with a check against the bounds of the object owning the repair action. They are not distances from the player's feet or from the nearest edge of the visible ramp. If support is not detected, reposition the vehicle and retry the relevant component action.
+
+Repair every damaged component that needs attention. A completed engine action does not establish that the hull, wheels or fuel tanks are also repaired. Repairing a fuel tank restores its condition; refuelling and rearming are separate interactions.
+
+{{Messagebox|1=A nearby functioning repair ramp can save a return trip to base. Keep a wrench available even when travelling without a supply load.|2=💡|3=#8C8}}
+
+=== Repair trucks ===
+Repair variants of the '''M923A1''' and '''Ural-4320''' provide mobile full-repair support. Bring the truck to the casualty, park it close enough for its repair area to cover the required components, stop both vehicles and use a wrench on the damaged vehicle.
+
+The default mobile repair area has a '''9 m radius''' around a service centre behind the repair body. Its supply consumer can use the truck's own cargo and other permitted sources within its default '''135 m supply-search range'''. That larger supply range does not extend the 9 m repair area.
+
+In update 1.9, the starting supply load was removed from freshly requested repair trucks. Check and load supplies before leaving for a repair task. [https://reforger.armaplatform.com/news/changelog-november-4-2026 Official 1.9 changelog]
+
+== Maintenance points and helipads ==
+Vehicle maintenance points and helipads can provide full repair support at a base. The service must be operational and have access to supplies. Equip a wrench and use the component repair actions while the vehicle is within the repair area. [https://reforger.armaplatform.com/news/boot-camp Official gameplay resource hub]
+
+Area size depends on the service variant. The default repair support system uses a 9 m radius, its medium variant uses 15 m, and the helipad bounding-box variant uses 10 m. These are service areas, separate from supply-search ranges.
+
+When a valid external repair station is selected, its repair limit and supply consumer are used. The wrench's standalone 50% limit and 15 m supply search do not restrict that station's full-repair operation.
+
+== Extinguishing vehicle fires ==
+A wrench can also be used to '''extinguish burning vehicle components'''. On an affected component, the repair interaction changes to extinguishing. Continue the action until the fire is out, then restore the remaining damage as needed.
+
+In the default repair configuration, '''extinguishing itself costs no supplies'''. Subsequent health restoration still follows the selected repair support's supply rules and repair limit. A fire elsewhere on the vehicle can prevent an unrelated component's repair action from being performed, so deal with the burning part first.
+
+== Specialist repair speed ==
+Some characters perform repair actions '''1.5 times as fast'''. A default five-second repair cycle therefore takes approximately '''3.33 seconds'''. The bonus changes action speed, not the repair limit or supply cost for a given amount of restored health.
+
+Qualification comes from either the role of the character's assigned squad or a supported character label:
+
+{| class="wikitable"
+! Qualification type !! Included values
+|-
+| Assigned squad's role || Transport, Engineer, Helicopter Transport
+|-
+| Character label || Vehicle Crew, Sapper, Helicopter Crew
+|}
+
+'''Both US and Soviet helicopter pilots have the Helicopter Crew label''', as do their helicopter crew variants. Their bonus applies when repairing ground vehicles as well as helicopters. The squad check uses the assigned group's role, while the label check uses the character. Simply sitting in a helicopter is not the condition. Matching more than one listed qualification does not multiply the bonus again. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SupportStations/SCR_RepairAtSupportStationAction.c#L228-L266 Repair-speed qualification and application]
+
+== Vehicle recovery ==
+Turning an overturned vehicle upright is a separate recovery action. '''Carrying a wrench does not add recovery force.''' The default wrench has no configured unflipping assistance.
+
+Repair trucks and repair support zones can provide assistance through the recovery system. Its support-station search uses a separate '''10 m radius'''. A standard repair ramp provides full repair without inheriting this recovery-force bonus merely because it can repair vehicles.
+
+== Troubleshooting ==
+{| class="wikitable"
+! Symptom !! Check
+|-
+| No repair interaction appears || Hold the wrench and approach a damaged component. An intact component may have no repair entry.
+|-
+| The action reports insufficient supplies || Check available stock, container permissions and the selected support's supply range. Move closer to the stock when using the wrench alone.
+|-
+| Supplies are loaded, but field repair will go no further || The component may have reached the wrench's 50% limit. Use external full-repair support.
+|-
+| A vehicle on a ramp still receives only field repairs || Check that the ramp is functional and move the relevant component farther into its service area. Scenario overrides can change the default ramp behaviour.
+|-
+| A repair truck does not help || Stop both vehicles, move the damaged vehicle closer to the truck's repair area and check the truck's supplies.
+|-
+| Repair is blocked while the vehicle burns || Use the extinguishing action on the burning component before repairing an unrelated part.
+|-
+| One part is repaired, but the vehicle still has damage || Check the remaining component actions, including wheels, tanks and helicopter rotors where applicable.
+|-
+| A wreck or damaged building cannot be restored || Vehicle repair does not recreate a destroyed hull or repair buildings.
+|}
+
+== Version and configuration notes ==
+The numerical defaults above were checked against the '''1.9.0.42''' scripts and base-game resources. They describe the standard configuration; an individual scenario can override it.
+
+The standalone wrench's intended client-side limit is 50%. The server adds a five-percentage-point tolerance to limited repairs to compensate for health-state desynchronisation, so a component may end slightly above the displayed field limit.
+
+The default repair action repeats every five seconds and restores up to 500 health points per execution. Supply-dependent health restoration costs 10 supplies per 500 restored health points, scaled to the amount restored and rounded up. If stock cannot cover a complete execution, a smaller repair can be performed. These health points are not percentage points of total vehicle health.
+
+=== Default data used for this guide ===
+These resources can be inspected in Arma Reforger Tools / Workbench:
+
+{| class="wikitable"
+! Resource !! Relevant setting
+|-
+| <code>Prefabs/Items/Equipment/Kits/RepairKit_01/RepairKit_01_base.et</code> || Wrench repair limit: 0.5.
+|-
+| <code>Configs/Resources/Supplies/Consumers/Generic/Consumer_Gadget.conf</code> || Wrench supply range: 15 m.
+|-
+| <code>Configs/Resources/Supplies/ContainerQueues/Consumer/Generic/Base_Queue_Consumer.conf</code> || Supply-source categories and priority order.
+|-
+| <code>Prefabs/Components/SupportStations/Repair/BaseRepairSupportStation.ct</code> || Health-repair price and free extinguishing.
+|-
+| <code>Prefabs/Components/SupportStations/Repair/BaseFieldRepairSupportStation.ct</code> || Mobile support: full repair, 9 m service radius and recovery assistance.
+|-
+| <code>Configs/Resources/Supplies/Consumers/Generic/Base_Consumer.conf</code> || Inherited mobile support supply range: 135 m.
+|-
+| <code>Prefabs/Structures/Industrial/Repair/RampVehicle_01/RampVehicle_01_metal_base.et</code> || Metal ramp: 4.5 m service radius; supplies disabled.
+|-
+| <code>Prefabs/Structures/Industrial/Repair/RampVehicle_01/RampVehicle_01_concrete_base.et</code> || Concrete ramp: 5.5 m service radius; supplies disabled.
+|-
+| <code>PrefabsEditable/SupportStationSystems/E_SupportStationSystem_Repair.et</code> and its medium/helipad variants || Base repair service areas and supply consumer.
+|}
+
+The repair action, specialist checks and movement restrictions are also available in the [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SupportStations/SCR_RepairAtSupportStationAction.c published repair-action script]. API references describe the [https://community.bistudio.com/wikidata/external-data/arma-reforger/ArmaReforgerScriptAPIPublic/interfaceSCR__RepairSupportStationComponent.html repair support component], [https://community.bistudio.com/wikidata/external-data/arma-reforger/ArmaReforgerScriptAPIPublic/interfaceSCR__ResourceConsumer.html resource consumer] and [https://community.bistudio.com/wikidata/external-data/arma-reforger/ArmaReforgerScriptAPIPublic/interfaceSCR__UnflipVehicleAction.html recovery action]; current API documentation can describe a later version.
+
+== Further reading ==
+* [[Arma Reforger:Supplies and Logistics|Supplies and Logistics]].
+* [[Arma Reforger:Conflict|Conflict]].
+* [https://reforger.armaplatform.com/news/boot-camp Boot Camp gameplay resource hub].
+* [https://reforger.armaplatform.com/news/changelog-august-13-2026 Official 1.8 specialist-role changes].
+* [https://reforger.armaplatform.com/news/changelog-november-4-2026 Official 1.9 repair-truck supply changes].
+
+[[Category:Arma Reforger/Content]]
