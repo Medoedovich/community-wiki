@@ -123,12 +123,12 @@ Supplies can be placed on the ground as a physical supply box, creating a small 
 
 Place the receiving equipment close enough to detect the box's supplies, then check its available stock and actions. To move the remaining stock, transfer it into a compatible backpack or vehicle through inventory. For uses of a field supply box, see [[#Field resupply and vehicle repair|Field resupply and vehicle repair]].
 
-{{Feature|informative|2='''Practical tip: bring a supply stock and the equipment that uses it.''' A nearby supply box can support a resupply pack or the supply-dependent items in a medkit. Check each item's availability and supply cost at the point of use.}}
+{{Messagebox|1='''Practical tip: bring a supply stock and the equipment that uses it.''' A nearby supply box can support a resupply pack or the supply-dependent items in a medkit. Check each item's availability and supply cost at the point of use.|2=💡|3=#8C8}}
 
 Ground placement alone does not establish an eligible delivery XP award; the [[#Supply delivery XP|delivery XP conditions]] still apply.
 
 === Practical tip: use the sign and inventory ===
-{{Feature|informative|2=The nearby-inventory method can reduce the time spent walking around a vehicle and repeating its supply action.}}
+{{Messagebox|1=The nearby-inventory method can reduce the time spent walking around a vehicle and repeating its supply action.|2=💡|3=#8C8}}
 
 # Pull alongside the supply access sign, with the '''occupied seat close to the sign'''. Merely placing the front bumper near it may leave the player too far away.
 # Open inventory. On the default PC keyboard layout this is '''Tab'''; use the equivalent inventory control on other platforms or layouts.
@@ -143,7 +143,7 @@ This seated workflow is described in [https://steamcommunity.com/app/1874880/dis
 Using inventory does not remove delivery XP conditions. A bulk transfer is still checked against the selected loading record; see [[#Shared loading and transfer size|Shared loading and transfer size]].
 
 === Practical tip: use the logistics role ===
-{{Feature|informative|2=Update 1.8 introduced faster load and unload actions for '''logistics personnel, the driver role in a transport squad'''. If that role is available, use it for repeated supply runs. The update also gives other specialist roles bonuses to their own tasks. [https://reforger.armaplatform.com/news/changelog-august-13-2026 Official specialist-role changes]}}
+{{Messagebox|1=Update 1.8 introduced faster load and unload actions for '''logistics personnel, the driver role in a transport squad'''. If that role is available, use it for repeated supply runs. The update also gives other specialist roles bonuses to their own tasks. [https://reforger.armaplatform.com/news/changelog-august-13-2026 Official specialist-role changes]|2=💡|3=#8C8}}
 
 == Field resupply and vehicle repair ==
 A field supply stock can support ammunition resupply, medical equipment and vehicle repairs. Keep supplies within the receiving equipment's access range and check what it can use before committing a larger delivery.
@@ -185,7 +185,7 @@ For an illustrative normal award of '''100 XP''' and an assistance coefficient o
 The actual award depends on quantity, configured rewards, multipliers and integer rounding. The example is not a fixed XP rate per truck. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerXPHandlerComponent.c#L477-L513 XP calculation and rounding]
 
 === Practical tip: unload each other's trucks ===
-{{Feature|informative|2=Two players can cooperate so that each receives a normal delivery award and an assistance award.}}
+{{Messagebox|1=Two players can cooperate so that each receives a normal delivery award and an assistance award.|2=💡|3=#8C8}}
 
 # A loads truck A; B loads truck B. Use one loader per vehicle.
 # Both deliver to eligible storage.

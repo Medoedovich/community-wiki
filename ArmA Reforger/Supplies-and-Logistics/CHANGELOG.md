@@ -1,5 +1,10 @@
 # История изменений Supplies and Logistics
 
+## v7 — Зелёные практические подсказки
+
+- Use four green Messagebox notices with a lightbulb icon for practical tips.
+- Preserve information notices, XP warnings, contents links and the hidden TODO.
+
 ## v6 — Оглавление, TODO и полевое снабжение
 
 - Add contents links and a hidden TODO with screenshot and Xbox/PlayStation control tasks.
