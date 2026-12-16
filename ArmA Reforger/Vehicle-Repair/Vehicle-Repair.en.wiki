@@ -182,7 +182,11 @@ For scenario creators, these links open the placeable wrench and repair ramp pre
 | Concrete repair ramp || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Structures/Industrial/Repair/RampVehicle_01/RampVehicle_01_concrete.et|RampVehicle_01_concrete.et}}
 |}
 
-The links require Arma Reforger Tools and the registered <code>enfusion://</code> protocol. In Workbench, open '''Options → Workbench''' and use '''Register enfusion:// protocol button''' if registration is needed. See [[Arma Reforger:Workbench Links|Workbench Links]] for setup and link formats.
+{{Feature|important|2=
+'''These links require Arma Reforger Tools and a registered <code>enfusion://</code> protocol.'''
+In Workbench, open '''Options → Workbench''' and use '''Register enfusion:// protocol button''' if registration is needed.
+See [[Arma Reforger:Workbench Links|Workbench Links]] for setup and link formats.
+}}
 
 == Version and configuration notes ==
 The numerical defaults above were checked against the '''1.9.0.42''' scripts and base-game resources. They describe the standard configuration; an individual scenario can override it.

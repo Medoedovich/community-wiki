@@ -2,12 +2,12 @@
 
 Руководство по ремонту техники в Arma Reforger: ключ, припасы, ремонтные грузовики и рампы, пункты обслуживания и ремонт вертолётов. Доступен полный английский исходник в разметке MediaWiki.
 
-**Текущая версия в этом снимке: v2.** Вертолёты, ресурсы Workbench и задачи для скриншотов.
+**Текущая версия в этом снимке: v3.** Заметное предупреждение о протоколе Workbench.
 
 - [English — исходник статьи](Vehicle-Repair.en.wiki).
 - [История изменений](CHANGELOG.md).
 - [Опубликованная статья Community Wiki](https://community.bistudio.com/wiki/Arma_Reforger:Vehicle_Repair).
-- [Исходная редакция этого снимка: 379969](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379969).
+- [Исходная редакция этого снимка: 379971](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379971).
 
 ## Содержание
 
@@ -21,6 +21,7 @@
 | --- | --- | --- | --- |
 | v1 | Исходная статья | [379968](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379968) | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/vehicle-repair-v1) |
 | v2 | Вертолёты, ресурсы Workbench и задачи для скриншотов | [379969](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379969) | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/vehicle-repair-v2) |
+| v3 | Заметное предупреждение о протоколе Workbench | [379971](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379971) | [Релиз](https://github.com/Medoedovich/community-wiki/releases/tag/vehicle-repair-v3) |
 
 Исходники получены из публичной истории Community Wiki и сохранены с переводами строк LF. Автор опубликованных редакций — **Pr9inichek**.
 

@@ -1,5 +1,12 @@
 # История изменений Vehicle Repair
 
+## v3 — Заметное предупреждение о протоколе Workbench
+
+- Требование Arma Reforger Tools и регистрации протокола enfusion:// выделено жёлтым блоком Feature|important.
+- Сохранены путь настройки регистрации в Workbench и ссылка на инструкцию.
+
+Источник: [редакция 379971](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379971), 2026-12-16T12:23:38Z, автор Pr9inichek.
+
 ## v2 — Вертолёты, ресурсы Workbench и задачи для скриншотов
 
 - Добавлена подсказка о полном ремонте вертолётов у Light и Heavy Vehicle Depot.
