@@ -1,5 +1,10 @@
 # История изменений Supplies and Logistics
 
+## v4 — Пояснения MarioE и исторический контекст
+
+- Link MarioE's original inventory and backpack explanations.
+- Add New supply system and date the Experimental discussions and Dev Report 17 context.
+
 ## v3 — Ограничение системы XP
 
 - Highlight the loss of delivery and assistance XP after the recorded loader dies or disconnects.

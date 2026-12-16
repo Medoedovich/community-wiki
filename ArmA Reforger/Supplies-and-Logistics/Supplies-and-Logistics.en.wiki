@@ -24,13 +24,13 @@ See [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Boo
 For example, storage containing 200 supplies with a capacity of 1,200 has room for 1,000 more. If a truck carries 1,500, check whether another accessible store or destination can accept the remaining 500. Use the quantity shown in the transfer interface to confirm what will move.
 
 === Historical layouts: hidden supplies in buildings ===
-'''Historical information:''' older Conflict layouts and guides describe supply stocks placed in ordinary houses, sheds and other buildings. An old location guide should be read together with its game version and scenario; it does not establish that the same stock is present in a current HQC match.
+'''Historical information (October 2023):''' players documented supply stocks inside houses, barns, garages and other buildings in the [https://discord.com/channels/105462288051380224/1165895691055403088/1165895691055403088 Secret supply depots discussion]. Players discussed collecting them with backpacks or positioning a vehicle close to a building's access point. These old locations do not establish that the same stock is present in a current HQC match.
 
 Keep this building-based layout distinct from the broader category of '''unmarked supply caches'''. The official Boot Camp also uses "hidden" for caches around towns and other locations, so the word alone does not identify a removed mechanic. Related discussion: [https://discord.com/channels/105462288051380224/1165895691055403088/1165895691055403088 Hidden supplies in buildings]. [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Official supply-cache overview]
 
 <!-- HISTORICAL STATUS TO VERIFY:
 The editor identifies the old building-based supply layout as obsolete/deprecated.
-Read the linked Discord discussion and verify the exact mechanic, affected scenario and retirement version before adding a definitive Obsolete/Deprecated label or a removal date.
+The October 2023 discussion confirms building-based stocks but does not establish their retirement. Verify the affected scenario and retirement version before adding a definitive Obsolete/Deprecated label or a removal date.
 Do not mark all unmarked supply caches as removed.
 -->
 
@@ -62,7 +62,7 @@ The vehicle's supply interaction provides load and unload actions. The official 
 In 1.9, the vehicle load action's storage search range was increased to '''25 m''', and the unload action's range to '''40 m'''. These are action search ranges, not a promise that a storage sign will appear in the player's nearby inventory at those distances. [https://reforger.armaplatform.com/news/changelog-november-4-2026 1.9 transfer-range changes]
 
 === Transferring supplies between vehicles ===
-Supplies can be moved between compatible vehicle supply containers using inventory.
+Supplies can be moved between compatible vehicle supply containers using inventory. [https://discord.com/channels/105462288051380224/1162201046974738472/1162202182733541466 MarioE: inventory transfer design (13 October 2023)]
 
 # Park both vehicles close enough for their containers to be accessible from the same nearby-inventory view.
 # Open inventory and select the source vehicle's supply stack.
@@ -72,7 +72,7 @@ Supplies can be moved between compatible vehicle supply containers using invento
 This is useful for consolidating a partly filled load or moving cargo to another available vehicle. It is a stock transfer, not by itself a base delivery. In the 1.9.0.42 implementation, a direct vehicle-to-vehicle inventory transfer bypasses the delivery XP handler; do not assume that the original loading record moves to the receiving vehicle. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770 Inventory transfer handling]
 
 === Carrying supplies in a backpack ===
-Small quantities can also be carried in a compatible backpack. The resource-system design explicitly includes backpack transport. [https://reforger.armaplatform.com/news/dev-report-17 Dev Report 17]
+Small quantities can also be carried in a compatible backpack through the player's inventory. Backpack transport was outlined in [https://reforger.armaplatform.com/news/dev-report-17 Dev Report 17 (17 May 2023)] and explained by MarioE during the October 2023 Experimental overhaul. [https://discord.com/channels/105462288051380224/1162201046974738472/1162202414242332713 MarioE: moving supplies into a backpack (13 October 2023)]
 
 # Open inventory within reach of the source store or vehicle.
 # Transfer the supply resource into the equipped backpack's available storage, choosing the quantity offered by the interface.
@@ -225,8 +225,12 @@ These reports discuss limitations or proposals; a feature request is not a descr
 
 === Official Arma Discord community ===
 * [https://discord.com/channels/105462288051380224/976019350651813948 Arma Discord: #reforger_conflict] (Discord access/sign-in required).
-* [https://discord.com/channels/105462288051380224/1162201046974738472 Logistics Overhaul discussion].
-* [https://discord.com/channels/105462288051380224/1165895691055403088/1165895691055403088 Hidden supplies in buildings: historical discussion].
+* [https://discord.com/channels/105462288051380224/1162201046974738472 Logistics Overhaul]: Experimental discussion from October 2023, including replies by MarioE.
+* [https://discord.com/channels/105462288051380224/1162201046974738472/1162202182733541466 MarioE on inventory transfers] and [https://discord.com/channels/105462288051380224/1162201046974738472/1162202414242332713 backpack storage] (13 October 2023).
+* [https://discord.com/channels/105462288051380224/1163460024035725382 New supply system]: community collection of explanations and discussion from the October 2023 Experimental overhaul.
+* [https://discord.com/channels/105462288051380224/1165895691055403088/1165895691055403088 Hidden supplies in buildings: historical discussion] (October 2023).
+
+These discussions describe the Experimental system at that time. Old bug reports and numerical settings should be read in that context.
 
 <!-- DISCORD LINKS TO ADD:
 Supply delivery XP and cooperative loading: paste a verified message or thread URL here.
