@@ -1,0 +1,210 @@
+'''Supplies and logistics''' support construction, vehicles, equipment and deployment in [[Arma Reforger:Conflict|Conflict]]. This guide focuses on unmodified '''Conflict HQC''', with practical transfer methods, storage planning and cooperative delivery XP.
+
+Server settings and scenario variants can change resource values and rewards. The detailed XP section documents the published '''1.9.0.42''' scripts; its examples are derived from that implementation.
+
+== First supply run ==
+# Pick a destination that needs supplies and has room to accept them.
+# Check the source's stock and select a suitable vehicle.
+# Load, travel to the destination and unload into available storage.
+# Check how much the destination actually accepted before starting the next run.
+
+If delivery XP matters, also check the conditions in [[#Supply delivery XP|Supply delivery XP]] before loading. A completed transfer and a credited delivery are separate outcomes.
+
+== Sources and storage ==
+* '''Main Operating Base:''' generates supplies in HQC when storage space is available.
+* '''Harbours and airports:''' can receive recurring supply shipments.
+* '''Supply caches:''' provide stock that can be exhausted.
+* '''Captured locations and enemy vehicles:''' can contain usable supplies.
+* '''Decommissioning:''' returns part of an asset's value.
+
+See [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Boot Camp: Supplies & Logistics] for the official overview.
+
+'''Stock''' is the quantity available now; '''capacity''' is the maximum that storage can hold. Increasing capacity creates room for deliveries. It does not fill the new space.
+
+For example, storage containing 200 supplies with a capacity of 1,200 has room for 1,000 more. If a truck carries 1,500, check whether another accessible store or destination can accept the remaining 500. Use the quantity shown in the transfer interface to confirm what will move.
+
+=== Choosing a vehicle ===
+Capacity depends on the exact variant. Selected examples from [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics the official vehicle-capacity list]:
+
+{| class="wikitable"
+! Vehicle !! Variant !! Supplies
+|-
+| M923A1 || Transport || 1,500
+|-
+| Ural-4320 || Transport || 1,500
+|-
+| M998 || Canopy || 315
+|-
+| UAZ-452A || Cargo || 800
+|-
+| UH-1H || Transport, US || 300
+|-
+| Mi-8MT || Transport || 1,000
+|}
+
+Choose a load that the destination can use and accept. A smaller delivery that arrives before a base runs dry can be more useful than a larger delivery arriving later.
+
+== Loading and unloading ==
+=== Vehicle action ===
+The vehicle's supply interaction provides load and unload actions. The official guide also supports transfers through the inventory interface. [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Transfer methods]
+
+In 1.9, the vehicle load action's storage search range was increased to '''25 m''', and the unload action's range to '''40 m'''. These are action search ranges, not a promise that a storage sign will appear in the player's nearby inventory at those distances. [https://reforger.armaplatform.com/news/changelog-november-4-2026 1.9 transfer-range changes]
+
+=== Practical tip: use the sign and inventory ===
+The nearby-inventory method can reduce the time spent walking around a vehicle and repeating its supply action.
+
+# Pull alongside the supply access sign, with the '''occupied seat close to the sign'''. Merely placing the front bumper near it may leave the player too far away.
+# Open inventory. On the default PC keyboard layout this is '''Tab'''; use the equivalent inventory control on other platforms or layouts.
+# If the left pane shows only the vehicle's inventory, close or leave that container view to return to the nearby/vicinity list.
+# When both the storage and the vehicle are available, drag the supply stack from storage to vehicle to load, or from vehicle to storage to unload.
+# Select or confirm the quantity offered by the interface. Check the resulting stock before driving away.
+
+If the nearby storage is unavailable from the seat, get out and stand between the sign and the vehicle, then use its inventory interaction. The player must be within interaction range, and the receiving storage must have room.
+
+This seated workflow is described in [https://steamcommunity.com/app/1874880/discussions/6/4145068512474498468/?l=koreana the community discussion about transfers from the driver's seat]. Inventory transfers are also covered by [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics the official supplies guide]. Exact UI labels can differ between versions and platforms.
+
+Using inventory does not remove delivery XP conditions. A bulk transfer is still checked against the selected loading record; see [[#Shared loading and transfer size|Shared loading and transfer size]].
+
+=== Practical tip: use the logistics role ===
+Update 1.8 introduced faster load and unload actions for '''logistics personnel, the driver role in a transport squad'''. If that role is available, use it for repeated supply runs. The update also gives other specialist roles bonuses to their own tasks. [https://reforger.armaplatform.com/news/changelog-august-13-2026 Official specialist-role changes]
+
+== Supply delivery XP ==
+'''Version scope:''' the rules and examples below describe the published '''1.9.0.42''' script implementation. Mission and server settings can change award rates and assistance coefficients.
+
+=== Eligibility ===
+* The saved loading position and unloading position must be '''strictly more than 200 m apart horizontally'''. Exactly 200 m does not qualify.
+* Unloading must occur inside the radius of an '''initialized military base'''.
+* The selected loading record must still identify the vehicle, and the transfer must not exceed its recorded remaining quantity.
+
+The distance check uses horizontal displacement, not road distance. Driving a long loop and unloading 100 m from the source does not qualify. Beyond the threshold, extra distance does not increase the quantity-based delivery reward. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L807-L839 Eligibility and award calculation]
+
+=== Who receives the reward? ===
+The saved '''loader''' receives the normal delivery award. If a different player performs the unloading, that player can receive an '''additional assistance award'''. Unloading one's own recorded cargo does not add that assistance award. The driver's seat, vehicle ownership and who drove the route do not determine the main recipient. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L839 Loader and assistant selection]
+
+The base assistance coefficient is '''0.5'''. A scenario can override <code>m_fSupplyOffloadAssistanceReward</code>; zero disables the assistance award. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L50-L51 Base coefficient] [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L1884-L1913 Mission override]
+
+For an illustrative normal award of '''100 XP''' and an assistance coefficient of '''0.5''':
+* The loader unloading alone receives 100 XP.
+* A teammate unloading a valid recorded load can give the loader 100 XP and receive another 50 XP.
+
+The actual award depends on quantity, configured rewards, multipliers and integer rounding. The example is not a fixed XP rate per truck. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerXPHandlerComponent.c#L477-L513 XP calculation and rounding]
+
+=== Practical tip: unload each other's trucks ===
+Two players can cooperate so that each receives a normal delivery award and an assistance award.
+
+# A loads truck A; B loads truck B. Use one loader per vehicle.
+# Both deliver to eligible storage.
+# At the destination, '''B unloads A's truck and A unloads B's truck'''.
+
+If each delivery would normally award 100 XP and the assistance coefficient is 0.5:
+
+{| class="wikitable"
+! Arrangement !! A !! B !! Combined
+|-
+| Each unloads their own truck || 100 XP || 100 XP || 200 XP
+|-
+| Each unloads the other's truck || 150 XP || 150 XP || 300 XP
+|}
+
+This example assumes equal credited quantities and valid loading records for both trucks. Before unloading, both loaders must still be alive and connected, and neither should load another vehicle. The destination must have enough space and satisfy the distance/base checks.
+
+'''Helping to unload adds to the loader's award; it does not split that award.''' Agree who will unload and keep each vehicle's loading history simple. The calculation follows the same [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L839 loader and assistant award logic].
+
+=== One pending vehicle per loader ===
+Each player has one saved loading record. Loading another vehicle replaces it. Unloading the newer truck does not restore an older record. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L768-L807 Loading record and lookup]
+
+Practical consequences:
+* If A loads two trucks before either is delivered, only the most recently recorded truck remains attributable through A.
+* A loader preparing trucks for several drivers should complete each credited unloading before loading the next vehicle.
+* If L loads three trucks before any unloading and their drivers have no matching loading records, only the last truck can be credited through L.
+
+These are consequences of the recorded-vehicle logic. They should not be taken to mean that the physical supplies disappear.
+
+=== Death and disconnection ===
+Death clears the player's saved loading record. Respawning and returning to the same truck does not recreate that record. If the deceased player was the only recorded loader, a teammate cannot obtain assistance credit through that cleared record either. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L1234-L1251 Death handler]
+
+When searching for another loader, the script examines connected players. A loader who is disconnected at unloading time cannot be found by that search. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L805 Connected-player lookup]
+
+The death case is also described in [https://report.bistudio.com/issues/ARGF-961 ARGF-961]. Supplies can still replenish storage even when the original delivery no longer earns XP.
+
+=== Shared loading and transfer size ===
+A loading record stores the '''vehicle's cargo total after loading''', rather than a separate ledger of that player's added quantity. For example, if A loads 500 into an empty truck and B adds 500, A records 500 while B records 1,000. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L768-L770 Saved quantity]
+
+If the unloader has their own matching vehicle record, it takes precedence. Otherwise, the first matching record among connected players is selected. If its validation fails, the search does not retry another loader. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L807 Record selection]
+
+Thus, in the 500 + 500 example, a single 1,000-supply transfer fails if A's 500-supply record is selected, even though B has a matching 1,000-supply record. If B's record is selected and the other conditions pass, B receives the normal award and a different unloader can receive assistance XP.
+
+Successful credit reduces the selected record's remaining amount. Reaching zero does not itself remove the vehicle reference. Smaller transfers can therefore produce a different credit outcome from one large transfer. These are script-derived examples; a transfer's actual size depends on the action, chosen quantity and receiving capacity. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L807-L849 Quantity checks and reset]
+
+For predictable cooperative runs, avoid sharing the loading of the same vehicle until this accounting is revised. Do not assume that another loader's record will rescue an invalid transfer.
+
+=== Vehicle-to-vehicle transfers ===
+Moving supplies directly from one vehicle to another through inventory is excluded from the loading/unloading XP path described here. It is not itself a credited base delivery. [https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770 Inventory transfer handling]
+
+== Spending supplies and keeping a reserve ==
+Construction, vehicle requests, equipment and deployment consume supplies. Living quarters reduce deployment costs; deployment at the Main Operating Base is free. [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Official spending overview]
+
+Plan the next delivery around expected demand. Keep access routes open when placing services, and leave room for trucks to approach supply signs.
+
+For a simple planning example, a stock of 800 supplies at an assumed consumption of 200 per minute lasts four minutes. If a truck needs six minutes to arrive, another response is needed before that delivery. The numbers are illustrative: match consumption changes with player activity.
+
+Decommissioning unwanted vehicles can recover supplies. Update 1.9 raised the refund to '''up to 70%''' of the original price; decommissioning vehicles is restricted to friendly bases. [https://reforger.armaplatform.com/news/changelog-november-4-2026 Refund changes] [https://reforger.armaplatform.com/news/changelog-august-13-2026 Friendly-base restriction]
+
+=== Personal allocation and MSAR ===
+MSAR (Military Supply Allocation by Rank) is a personal allocation related to rank. It is separate from the stock held by the base. An unavailable item can involve rank requirements, the player's available allocation or the base's supply stock. [https://reforger.armaplatform.com/news/update-november-21-2025 Official explanation of MSAR]
+
+HQC also refills available allocated supplies on a supply delivery XP award. A transfer that gives no delivery XP does not trigger that particular refill. [https://reforger.armaplatform.com/news/update-december-11-2025 Delivery XP and allocated supplies]
+
+== HQC commander and AI logistics ==
+At the '''Logistics''' station, the commander selects source bases, destination priorities and supply limits. Falling below a limit creates a resupply task. AI selection considers priority, distance and destination stock. [https://reforger.armaplatform.com/news/boot-camp-hq-commander Boot Camp: HQ Commander]
+
+When a logistics group waits:
+* '''Empty truck:''' check its source's stock and whether a shipment is due.
+* '''Full truck:''' check for a destination task and free receiving capacity.
+* '''More groups than tasks:''' an additional group may wait because AI groups do not share tasks.
+* '''Blocked route:''' inspect the road and clear obstructions or threats.
+
+These checks help identify the cause of waiting before replacing a vehicle or adding more logistics groups. [https://reforger.armaplatform.com/news/boot-camp-hq-commander Official AI-logistics guidance]
+
+== Troubleshooting ==
+{| class="wikitable"
+! Symptom !! Check
+|-
+| Storage is missing from nearby inventory || Move the occupied seat closer to the sign, return to the nearby-container view, or try on foot.
+|-
+| Only part of a load moves || Check the source amount, vehicle capacity, selected quantity and receiving free space.
+|-
+| Storage receives supplies but no XP appears || Check horizontal distance, base radius, loader survival/connection and the recorded vehicle.
+|-
+| Another player's unload gives no assistance XP || Check the loader's valid record and the scenario's assistance coefficient.
+|-
+| A reserved truck earns no XP after another delivery || The loader may have overwritten its record by loading a different vehicle.
+|-
+| An AI truck waits with cargo || Check resupply tasks and destination capacity.
+|}
+
+== Feedback and community discussions ==
+These reports discuss limitations or proposals; a feature request is not a description of an implemented feature.
+* [https://report.bistudio.com/issues/ARGF-961 ARGF-961: delivery XP after respawning].
+* [https://report.bistudio.com/issues/ARGF-973 ARGF-973: XP attribution during cooperative logistics].
+* [https://report.bistudio.com/issues/ARGF-1009 ARGF-1009: proposed cumulative achievement for loading supplies].
+
+=== Official Arma Discord community ===
+* [https://discord.com/channels/105462288051380224/976019350651813948 Arma Discord: #reforger_conflict] (Discord access/sign-in required).
+
+<!-- DISCORD LINKS TO ADD:
+Supply delivery XP and cooperative loading: paste a verified message or thread URL here.
+Inventory transfers using a supply sign: paste a verified message or thread URL here.
+Supply-loading achievement, ARGF-1009: paste a verified message or thread URL here.
+Wiki article discussion: paste a verified message or thread URL here.
+Use links to specific messages or threads. Identify developer/staff replies separately from community suggestions.
+Do not present a suggestion as an implemented rule.
+-->
+
+== Further reading ==
+* [https://reforger.armaplatform.com/news/boot-camp-supplies-and-logistics Boot Camp: Supplies & Logistics].
+* [https://reforger.armaplatform.com/news/boot-camp-hq-commander Boot Camp: HQ Commander].
+* [https://reforger.armaplatform.com/news/boot-camp Boot Camp gameplay resource hub].
+* [[Arma Reforger:Conflict|Conflict overview]].
+
+[[Category:Arma Reforger/Content]]
