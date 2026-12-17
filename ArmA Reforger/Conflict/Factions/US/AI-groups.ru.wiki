@@ -4,7 +4,7 @@
 
 '''Группы ИИ армии США в Conflict''' — состав, задачи и особенности групп ботов армии США в ''Arma Reforger''. Отряды игроков описаны на странице {{Link|Arma Reforger:Conflict/Factions/US#Отряды игроков|Армия США в Conflict}}.
 
-Условия найма, управление, лимиты и удаление бойцов в HQC и Legacy описаны в разделе {{Link|Arma Reforger:Conflict/Factions#Найм ботов (HQC и Legacy)|Найм ботов}}.
+Условия найма, управление, лимиты и удаление бойцов в HQC описаны в разделе {{Link|Arma Reforger:Conflict/Factions#Найм ботов|Найм ботов}}.
 
 {{TOC|subtoc
 |title= Оглавление
@@ -14,8 +14,6 @@
 *** {{Link|#Отряды командира стороны|Отряды командира стороны}}
 *** {{Link|#Группы для найма|Группы для найма}}
 * {{Link|#Legacy|Legacy}}
-** {{Link|#Группы строительства и отличия от HQC|Группы строительства и отличия от HQC}}
-** {{Link|#Сценарные патрули|Сценарные патрули}}
 * {{Link|#Источники|Источники}}
 }}
 
@@ -34,7 +32,7 @@
 
 ==== Отряды командира стороны ====
 
-'''Предупреждение: бойцов этих групп нельзя нанять в отряд игрока.'''
+{{Feature|important|2=Бойцов этих групп нельзя нанять в отряд игрока.}}
 
 Логистической группе нужны отдельно предоставленный грузовик снабжения, база-источник и задача снабжения, настроенная через интерфейс Logistics командующего.
 
@@ -186,114 +184,7 @@ Static resource/script analysis only; live menus, recruitment and specialist beh
 
 == Legacy ==
 
-Раздел относится к штатной конфигурации '''Legacy на Эвероне и Арланде''' в '''Arma Reforger 1.9.0.42'''. Данные получены из ресурсов и скриптов; меню и поведение в запущенном Legacy ещё нужно проверить. Настройки сценария и моды могут менять эти правила.
-
-=== Группы строительства и отличия от HQC ===
-
-Фракция США в Legacy использует те же '''11 шаблонов групп строительства''', что и HQC. Их бойцы, вооружение и снаряжение совпадают, поэтому штатный состав описан в {{Link|#Группы ИИ|таблицах групп HQC}}.
-
-{| class="wikitable"
-! Механика
-! Legacy
-! HQC
-|-
-| Каталог строительства
-| Те же 11 шаблонов групп с тем же штатным составом.
-| 11 шаблонов групп, перечисленных выше.
-|-
-| Малые казармы
-| Записи огневой группы защитников и логистической группы.
-| Огневая группа защитников и логистическая группа.
-|-
-| Большие казармы
-| Открывают остальные девять шаблонов групп.
-| Открывают остальные девять шаблонов групп.
-|-
-| Найм
-| По умолчанию до четырёх нанятых ботов на отряд игрока. Бойцов Guard Fire Team и водителей Logistics Team нанимать нельзя.
-| Тот же штатный лимит и ограничения найма.
-|-
-| Интерфейс командующего
-| Штатная конфигурация миссий Legacy отключает роль командующего и его интерфейсы Operations/Logistics. Группы размещаются через локальное строительство.
-| Командующий также может создавать группы удалённо через Operations и управлять снабжением через Logistics.
-|-
-| Автоматическая перевозка припасов
-| Logistics Team присутствует в каталоге, но интерфейс Logistics из HQC недоступен. Автоматические доставки в стандартном Legacy ещё нужно проверить в игре.
-| Командующий назначает базы-источники и настраивает задачи снабжения через Logistics.
-|}
-
-=== Сценарные патрули ===
-
-Отдельные точки появления, управляемые сценарием, могут выбирать из '''пяти шаблонов патрулей США'''. Сценарий задаёт размещение, фракцию, маршрут и настройки повторного появления; это не пять дополнительных групп для покупки игроком. Шаблоны входят в общий каталог США и не являются исключительной особенностью Legacy. Патрули следуют точкам маршрута сценария; если маршрута нет, используется точка обороны.
-
-{| class="wikitable"
-! №
-! Группа
-! Численность ИИ
-! Состав
-|-
-| 1
-| '''Fire Team'''
-| 4
-|
-* 1× Командир группы (M16A2)
-* 1× Стрелок-пулеметчик (M249)
-* 1× Гренадер (M16A2 + M203)
-* 1× Легкий бронебойщик (M16A2 + M72A3 LAW)
-|-
-| 2
-| '''Machine Gun Team'''
-| 2
-|
-* 1× Пулеметчик (M60 + M9)
-* 1× Помощник пулеметчика (M16A2)
-|-
-| 3
-| '''Rifle Squad'''
-| 9
-|
-* 1× Командир отделения (M16A2)
-* 2× Командир группы (M16A2)
-* 2× Стрелок-пулеметчик (M249)
-* 2× Гренадер (M16A2 + M203)
-* 2× Легкий бронебойщик (M16A2 + M72A3 LAW)
-|-
-| 4
-| '''Patrol Team'''
-| 2
-|
-* 2× Стрелок (M16A2)
-|-
-| 5
-| '''Light Anti-Tank Team'''
-| 4
-|
-* 1× Командир группы (M16A2)
-* 1× Стрелок-пулеметчик (M249)
-* 2× Легкий бронебойщик (M16A2 + M72A3 LAW)
-|}
-
-Помощник пулемётчика в Machine Gun Team также несёт дополнительные ленты M60.
-
-<!-- Legacy AI research, 1.9.0.42. Scope: the standard Everon and Arland Legacy mission
-headers (Missions/23_Campaign.conf and 23_Campaign_Arland.conf), GameMode_Campaign.et and
-CampaignOriginalFactionManager.et -> US_Campaign_Original.conf -> US.conf.
-The compiled Everon/Arland worlds contain GameMode_Campaign1 and CampaignOriginalFactionManager1
-names. These binary-world identifiers were cross-checked, not decoded as full world overrides.
-Resolved original/current US faction catalogues have identical 11 BUILDING-enabled entries
-and five SCR_EntityCatalogAmbientPatrolData entries. Membership is inherited from group prefabs.
-The shared small/large PersonnelService providers expose GROUPTYPE_ESSENTIAL / ENTITYTYPE_GROUP.
-SCR_CatalogEntitySpawnerComponent and SCR_DefenderSpawnerComponent in those personnel prefabs
-are disabled; their old respawn timers do not establish active barracks behaviour in this configuration.
-GameMode_Campaign and SCR_MissionHeaderCampaign default m_bCommanderRoleEnabled to 0;
-SCR_FactionCommanderOpenMapUserAction hides the command map when this flag is off.
-GameMode_CampaignHQC adds SCR_ResupplyTaskCreator; GameMode_Campaign does not configure it.
-Both game modes resolve m_iMaxAIPerGroup=4; SCR_RecruitAIGroupCommand enforces the limit.
-SCR_AmbientPatrolSpawnPointComponent.SpawnPatrol/Update selects ambient entries from the
-spawnpoint's faction, assigns scenario waypoints, and falls back to a defend waypoint.
-Patrol types are shared faction resources, not exclusive to Legacy and not additional building cards.
-No live Legacy menu, recruitment, supply-delivery or specialist-behaviour test was performed.
--->
+{{Wiki|TODO}}
 
 == Источники ==
 
