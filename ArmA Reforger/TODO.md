@@ -16,7 +16,8 @@
 
 ## Режимы и специальные ивенты
 
-- [ ] Описать режим Capture & Hold: правила, цели сторон и условия победы.
+- [ ] На странице [Game Modes](https://community.bistudio.com/wiki/Category:Arma_Reforger/Content/Game_Modes) описать режим Capture & Hold: правила, цели сторон и условия победы.
+- [ ] На странице [Game Modes](https://community.bistudio.com/wiki/Category:Arma_Reforger/Content/Game_Modes) описать режим Combat Ops: правила, задачи игроков и условия завершения операции.
 - [ ] Описать рождественский ивент: правила, особенности и доступность.
 - [ ] Описать первоапрельский ивент с битвой солдатиками: правила, особенности и доступность.
 
