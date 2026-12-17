@@ -28,3 +28,9 @@ README внутри папки каждой статьи содержит её �
 Внешние ссылки в исходниках статей оформляем через `{{Link|URL|подпись}}`, в том числе внутри сносок `<ref>`. Пример: `{{Link|https://reforger.armaplatform.com/news/partisan-update|Update 1.7}}`.
 
 Справка и примеры: [Template:Link](https://community.bistudio.com/wiki/Template:Link). В README и других файлах Markdown используется разметка ссылок Markdown.
+
+## Оглавление MediaWiki
+
+Для оглавления в рамке внутри статьи используем `{{TOC|subtoc}}` с параметрами `title= Contents` (или «Оглавление» для русского текста) и `content=` со списком ссылок `{{Link|#Заголовок|Подпись}}`. Перед блоком ставим `__NOTOC__`, чтобы использовать только подготовленное оглавление. При переименовании разделов обновляем ссылки в обеих языковых версиях.
+
+Справка и примеры: [Template:TOC](https://community.bistudio.com/wiki/Template:TOC).
