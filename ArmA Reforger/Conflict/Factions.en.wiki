@@ -10,6 +10,9 @@ __TOC__
 <!-- Record the tested game version, platform, scenario and server settings.
 Distinguish Conflict HQC, Legacy Conflict and smaller scenarios. Separate default
 gameplay from server customisation and mods. Cite sources for each documented mechanic.
+Investigate differences between HQC and Legacy in faction availability, squads, roles,
+objectives, supplies and spawning. Document confirmed differences separately and clearly
+label which rules apply to HQC and which apply to Legacy.
 The 1.7 references below describe that update; check later changes before adding current instructions.
 -->
 
