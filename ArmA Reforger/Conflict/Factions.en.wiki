@@ -317,7 +317,7 @@ The tables below describe the standard preset loadouts in '''Arma Reforger 1.9.0
 
 Each weapon lists its preset installed magazine/belt or loaded projectile, including underbarrel launchers. Spare magazines and belts are listed separately. Magazine types distinguish ammunition variants even when their in-game display names are identical. Clothing and load-bearing equipment are listed as assembled items, with usable contents counted separately. Scenario-generated documents are not included.
 
-Magazine capacities and compositions below describe a '''full configured magazine''', not a verified remaining-round counter after spawning. The M9, M16 variants, M21 and M203 prefabs request chambered ammunition; the M249 and M60 have {{hl|ChamberedAmmo}} set to {{hl|0}}. The exact magazine/chamber split after initialisation still needs an in-game check. The installed container is not counted again in the spare inventory.
+Magazine names are followed by their ammunition designation to distinguish variants with identical names. Capacities in these names are nominal; the exact remaining ammunition after spawning still needs an in-game check. The installed container is not counted again in the spare inventory.
 
 Installed magazines are resolved through {{hl|MagazineTemplate}}; ammunition is resolved through {{hl|AmmoConfig}} and {{hl|AmmoMapping}}.<ref name="hqc-magazine-components">{{Link|Arma Reforger:Weapon Components|Weapon Components}}, Bohemia Interactive.</ref><ref name="hqc-magazine-mapping">{{Link|Arma Reforger:Weapon Modding|Weapon Modding}}, Bohemia Interactive.</ref>
 
@@ -341,52 +341,36 @@ and SF Recon leader (6 ball-only spares). These differences are not confirmed bu
 '''Magazine and belt types'''
 
 {| class="wikitable" style="width: 100%"
-! Type
-! Capacity
-! Full-load ammunition composition
-! Configured sequence
+! In-game name
+! Ammunition type
 ! Prefab
 |-
-| <span id="us-hqc-mag-stanag-m855"></span>5.56×45mm 30rnd STANAG — M855 ball
-| 30
-| 30× M855 ball
-| No tracer rounds.
+| <span id="us-hqc-mag-stanag-m855"></span>5.56×45mm 30rnd STANAG Mag (M855)
+| M855 ball
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Magazine_556x45_STANAG_30rnd_M855_Ball.et}}
 |-
-| <span id="us-hqc-mag-stanag-m855-m856"></span>5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer
-| 30
-| 25× M855 ball + 5× M856 tracer
-| First 25: M855; final 5: M856 tracer.
+| <span id="us-hqc-mag-stanag-m855-m856"></span>5.56×45mm 30rnd STANAG Mag (M855/M856)
+| M855 ball / M856 tracer
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et}}
 |-
-| <span id="us-hqc-mag-stanag-m856"></span>5.56×45mm 30rnd STANAG — M856 tracer
-| 30
-| 30× M856 tracer
-| All tracer.
+| <span id="us-hqc-mag-stanag-m856"></span>5.56×45mm 30rnd STANAG Tracer Mag (M856)
+| M856 tracer
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M856_Tracer.et|Magazine_556x45_STANAG_30rnd_M856_Tracer.et}}
 |-
-| <span id="us-hqc-mag-m9-m882"></span>9×19mm 15rnd M9 — M882 ball
-| 15
-| 15× M882 ball
-| No tracer rounds.
+| <span id="us-hqc-mag-m9-m882"></span>9×19mm 15rnd M9 Mag (M882)
+| M882 ball
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Magazine_9x19_M9_15rnd_Ball.et}}
 |-
-| <span id="us-hqc-mag-m14-m118"></span>7.62×51mm 20rnd M14 — M118 Special Ball
-| 20
-| 20× M118 ball
-| No tracer rounds.
+| <span id="us-hqc-mag-m14-m118"></span>7.62×51mm 20rnd M14 SB Mag (M118)
+| M118 ball
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x51_M14_20rnd_SpecialBall.et|Magazine_762x51_M14_20rnd_SpecialBall.et}}
 |-
-| <span id="us-hqc-mag-m249-m855-m856"></span>5.56×45mm 200rnd M249 belt — M855/M856
-| 200
-| 156× M855 ball + 44× M856 tracer
-| First 195: 4 ball + 1 tracer, repeated; final 5: all tracer.
+| <span id="us-hqc-mag-m249-m855-m856"></span>5.56×45mm 200rnd M249 Belt (M855/M856)
+| M855 ball / M856 tracer
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|Box_556x45_M249_200rnd_4Ball_1Tracer.et}}
 |-
-| <span id="us-hqc-mag-m60-m80-m62"></span>7.62×51mm 100rnd M60 belt — M80/M62
-| 100
-| 76× M80 ball + 24× M62 tracer
-| First 95: 4 ball + 1 tracer, repeated; final 5: all tracer.
+| <span id="us-hqc-mag-m60-m80-m62"></span>7.62×51mm 100rnd M60 Belt (M80/M62)
+| M80 ball / M62 tracer
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|Box_762x51_M60_100rnd_4Ball_1Tracer.et}}
 |}
 
@@ -408,10 +392,10 @@ The faction commander's preset loadout. Commander selection and responsibilities
 |
 '''Equipped weapons and loaded ammunition'''
 * M9
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Spare magazines and belts'''
-* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -456,10 +440,10 @@ A general-purpose infantry role for assaults, defence and other combat tasks.
 '''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -507,10 +491,10 @@ A role for transporting players and supplies. Transport squad membership provide
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 2&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 2&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 |
 * Patrol Cap
 * BDU Blouse - Rolled-up
@@ -551,10 +535,10 @@ An infantry role with an underslung grenade launcher for supporting the squad.
 ** A2 Flash Hider
 ** M203
 *** Loaded projectile (preset): 1&times; 40mm M433 HEDP Grenade
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -604,10 +588,10 @@ A light machine-gun role for suppressing the enemy and covering the squad's move
 |
 '''Equipped weapons and loaded ammunition'''
 * M249 SAW
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 belt — M855/M856}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 Belt (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 belt — M855/M856}}
+* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 Belt (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -654,10 +638,10 @@ A role for maintaining radio communications with other squads and command.
 '''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -706,13 +690,13 @@ A role for observation and precision fire against distant targets.
 '''Equipped weapons and loaded ammunition'''
 * M21 SWS
 ** ART II Scope
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m14-m118|7.62×51mm 20rnd M14 — M118 Special Ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m14-m118|7.62×51mm 20rnd M14 SB Mag (M118)}}
 * M9
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Spare magazines and belts'''
-* 4&times; {{Link|#us-hqc-mag-m14-m118|7.62×51mm 20rnd M14 — M118 Special Ball}}
-* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+* 4&times; {{Link|#us-hqc-mag-m14-m118|7.62×51mm 20rnd M14 SB Mag (M118)}}
+* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -760,10 +744,10 @@ The Assault squad's medical role, supporting wounded squad members during combat
 '''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -812,10 +796,10 @@ A reconnaissance role for observation and radio communication with command and f
 '''Equipped weapons and loaded ammunition'''
 * M16A2 - Olive
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -864,10 +848,10 @@ A role for observation, locating enemy forces and reporting intelligence.
 '''Equipped weapons and loaded ammunition'''
 * M16A2 - Olive
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -915,12 +899,12 @@ An infantry role with light anti-tank weapons for engaging vehicles and supporti
 '''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 * M72A3 LAW
 ** Loaded projectile (preset): 1&times; 66mm HEAT M72A3 Rocket
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -968,10 +952,10 @@ An engineering role for construction, dismantling structures and other engineeri
 '''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1022,13 +1006,13 @@ A Machine Gun squad role for sustained fire support and suppression.
 |
 '''Equipped weapons and loaded ammunition'''
 * M60
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 belt — M80/M62}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 Belt (M80/M62)}}
 * M9
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Spare magazines and belts'''
-* 1&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 belt — M80/M62}}
-* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+* 1&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 Belt (M80/M62)}}
+* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1075,11 +1059,11 @@ A supporting role for supplying the machine-gunner with ammunition, observing ta
 '''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
-* 4&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 belt — M80/M62}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
+* 4&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 Belt (M80/M62)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1128,10 +1112,10 @@ The Medic squad's preset role for treating and assisting casualties. Its loadout
 '''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1180,10 +1164,10 @@ A role for flying helicopters on transport, resupply, evacuation and fire-suppor
 |
 '''Equipped weapons and loaded ammunition'''
 * M9
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Spare magazines and belts'''
-* 3&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+* 3&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Other carried weapons and ammunition'''
 * Flare Launcher - Red
@@ -1228,10 +1212,10 @@ A helicopter crew role for onboard duties and vehicle servicing.
 |
 '''Equipped weapons and loaded ammunition'''
 * M9
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Spare magazines and belts'''
-* 3&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+* 3&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 Mag (M882)}}
 
 '''Other carried weapons and ammunition'''
 * Flare Launcher - Red
@@ -1277,10 +1261,10 @@ A role for operating and servicing ground vehicles. It provides faster repairs, 
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 |
 * DH-132A Helmet
 * CVC Coveralls
@@ -1321,10 +1305,10 @@ A role for deploying and operating a mortar, engaging designated targets and res
 '''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1376,10 +1360,10 @@ The Special Forces Assault squad's basic infantry role.
 * M16 Carbine - Camouflaged
 ** A2 Flash Hider
 ** Carry Handle Red Dot Sight - Camouflaged
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1431,10 +1415,10 @@ A Special Forces Assault role with an underslung grenade launcher for fire suppo
 ** A2 Flash Hider
 ** M203
 *** Loaded projectile (preset): 1&times; 40mm M433 HEDP Grenade
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1486,10 +1470,10 @@ The Special Forces Assault squad's machine-gun role for suppression and covering
 |
 '''Equipped weapons and loaded ammunition'''
 * M249 SAW
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 belt — M855/M856}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 Belt (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 belt — M855/M856}}
+* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 Belt (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1537,10 +1521,10 @@ The Special Forces Assault squad's medical role for assisting wounded squad memb
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Olive
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1590,10 +1574,10 @@ A Special Forces Assault role for maintaining radio communications within the sq
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Olive
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1643,12 +1627,12 @@ The Special Forces Assault squad's engineering role.
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** A2 Flash Hider
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 * M72A3 LAW
 ** Loaded projectile (preset): 1&times; 66mm HEAT M72A3 Rocket
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1703,10 +1687,10 @@ A Special Forces Assault role for observation and precision fire against distant
 * M16A2 - Camouflaged
 ** A2 Flash Hider
 ** 4×20 Carry Handle Scope - Olive
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1757,11 +1741,11 @@ The Special Forces Assault squad's leader loadout. Selecting this loadout and be
 ** A2 Flash Hider
 ** M203
 *** Loaded projectile (preset): 1&times; 40mm M433 HEDP Grenade
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
 
 '''Spare magazines and belts'''
-* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
-* 3&times; {{Link|#us-hqc-mag-stanag-m856|5.56×45mm 30rnd STANAG — M856 tracer}}
+* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG Mag (M855/M856)}}
+* 3&times; {{Link|#us-hqc-mag-stanag-m856|5.56×45mm 30rnd STANAG Tracer Mag (M856)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1816,10 +1800,10 @@ The Special Forces Recon squad's basic infantry role.
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
 ** Carry Handle Red Dot Sight - Camouflaged
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1871,10 +1855,10 @@ The reconnaissance variant of the Special Forces Grenadier role.
 ** Mark 3 Suppressor - Camouflaged
 ** M203
 *** Loaded projectile (preset): 1&times; 40mm M433 HEDP Grenade
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1927,10 +1911,10 @@ The Special Forces Recon squad's medical role for assisting wounded squad member
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -1981,10 +1965,10 @@ The reconnaissance variant of the Special Forces Radio Operator role, used for r
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -2034,12 +2018,12 @@ The Special Forces Recon squad's engineering role.
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 * M72A3 LAW
 ** Loaded projectile (preset): 1&times; 66mm HEAT M72A3 Rocket
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -2094,10 +2078,10 @@ The reconnaissance variant of the Special Forces Sharpshooter role, used for obs
 * M16A2 - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
 ** 4×20 Carry Handle Scope - Camouflaged
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
@@ -2146,10 +2130,10 @@ The Special Forces Recon squad's leader loadout. Selecting this loadout and bein
 '''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
-** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Spare magazines and belts'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG Mag (M855)}}
 
 '''Other carried weapons and ammunition'''
 * M9 Bayonet
