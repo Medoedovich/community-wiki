@@ -22,3 +22,9 @@ README внутри папки каждой статьи содержит её �
 - `{{Wiki|TODO}}` — страницу или конкретный раздел ещё предстоит написать либо обновить. Подробные задачи можно оставить рядом в скрытом комментарии `<!-- ... -->`.
 
 Справка и примеры: [Template:Wiki](https://community.bistudio.com/wiki/Template:Wiki). Эти шаблоны можно использовать и в следующих материалах репозитория.
+
+## Ссылки MediaWiki
+
+Внешние ссылки в исходниках статей оформляем через `{{Link|URL|подпись}}`, в том числе внутри сносок `<ref>`. Пример: `{{Link|https://reforger.armaplatform.com/news/partisan-update|Update 1.7}}`.
+
+Справка и примеры: [Template:Link](https://community.bistudio.com/wiki/Template:Link). В README и других файлах Markdown используется разметка ссылок Markdown.

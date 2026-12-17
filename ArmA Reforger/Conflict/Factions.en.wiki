@@ -1,6 +1,6 @@
 {{Wiki|WIP}}
 
-'''Factions in Conflict''' covers the US Army, the Soviet Army (USSR) and FIA in ''Arma Reforger''. [https://reforger.armaplatform.com/news/partisan-update Update 1.7] introduced FIA as a playable faction alongside the US and USSR armies.
+'''Factions in Conflict''' covers the US Army, the Soviet Army (USSR) and FIA in ''Arma Reforger''. {{Link|https://reforger.armaplatform.com/news/partisan-update|Update 1.7}} introduced FIA as a playable faction alongside the US and USSR armies.
 
 __TOC__
 
@@ -16,7 +16,7 @@ label which rules apply to HQC and which apply to Legacy.
 The 1.7 references below describe that update; check later changes before adding current instructions.
 -->
 
-FIA availability must be checked for the selected scenario. The 1.7.0.41 changelog lists playable FIA for HQC and Legacy Conflict, excluding smaller Conflict scenarios, and configurable FIA player slots.<ref name="changelog-1-7">[https://reforger.armaplatform.com/news/changelog-may-28-2026 1.7.0.41 Changelog], Bohemia Interactive.</ref>
+FIA availability must be checked for the selected scenario. The 1.7.0.41 changelog lists playable FIA for HQC and Legacy Conflict, excluding smaller Conflict scenarios, and configurable FIA player slots.<ref name="changelog-1-7">{{Link|https://reforger.armaplatform.com/news/changelog-may-28-2026|1.7.0.41 Changelog}}, Bohemia Interactive.</ref>
 
 == Factions, squads and roles ==
 
@@ -60,7 +60,7 @@ For squad listings, record: name; members and roles; functions; availability; di
 
 == FIA ==
 
-The 1.7 update describes FIA gameplay built around limited starting equipment, hidden weapon caches and deployable hideouts. Caches and hideouts use supplies.<ref name="partisan-update">[https://reforger.armaplatform.com/news/partisan-update 1.7 Update], Bohemia Interactive.</ref>
+The 1.7 update describes FIA gameplay built around limited starting equipment, hidden weapon caches and deployable hideouts. Caches and hideouts use supplies.<ref name="partisan-update">{{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 Update}}, Bohemia Interactive.</ref>
 
 {{Wiki|TODO}}
 

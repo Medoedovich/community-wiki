@@ -1,6 +1,6 @@
 {{Wiki|WIP}}
 
-'''Фракции в Conflict''' — США, Советская армия (СССР) и FIA в ''Arma Reforger''. В [https://reforger.armaplatform.com/news/partisan-update обновлении 1.7] FIA стала игровой фракцией наряду с армиями США и СССР.
+'''Фракции в Conflict''' — США, Советская армия (СССР) и FIA в ''Arma Reforger''. В {{Link|https://reforger.armaplatform.com/news/partisan-update|обновлении 1.7}} FIA стала игровой фракцией наряду с армиями США и СССР.
 
 __TOC__
 
@@ -16,7 +16,7 @@ __TOC__
 Источники об обновлении 1.7 описывают именно его; перед добавлением актуальных инструкций проверить последующие изменения.
 -->
 
-Доступность FIA необходимо проверять для выбранного сценария. В списке изменений 1.7.0.41 игровая FIA указана для Conflict HQC и Legacy, за исключением малых сценариев Conflict; число мест для игроков FIA настраивается.<ref name="changelog-1-7">[https://reforger.armaplatform.com/news/changelog-may-28-2026 1.7.0.41 Changelog], Bohemia Interactive.</ref>
+Доступность FIA необходимо проверять для выбранного сценария. В списке изменений 1.7.0.41 игровая FIA указана для Conflict HQC и Legacy, за исключением малых сценариев Conflict; число мест для игроков FIA настраивается.<ref name="changelog-1-7">{{Link|https://reforger.armaplatform.com/news/changelog-may-28-2026|1.7.0.41 Changelog}}, Bohemia Interactive.</ref>
 
 == Фракции, отряды и роли ==
 
@@ -60,7 +60,7 @@ __TOC__
 
 == FIA ==
 
-В описании обновления 1.7 игра за FIA строится вокруг ограниченного начального снаряжения, скрытых тайников с оружием и развёртываемых укрытий. Тайники и укрытия используют припасы.<ref name="partisan-update">[https://reforger.armaplatform.com/news/partisan-update 1.7 Update], Bohemia Interactive.</ref>
+В описании обновления 1.7 игра за FIA строится вокруг ограниченного начального снаряжения, скрытых тайников с оружием и развёртываемых укрытий. Тайники и укрытия используют припасы.<ref name="partisan-update">{{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 Update}}, Bohemia Interactive.</ref>
 
 {{Wiki|TODO}}
 
