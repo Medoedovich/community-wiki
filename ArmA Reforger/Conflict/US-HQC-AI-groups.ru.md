@@ -43,7 +43,7 @@
 - Special Forces Recon Team: `Group_US_GreenBeret_ReconTeam.et`.
 - Special Forces Recon Squad: `Group_US_GreenBeret_ReconSquad.et`.
 
-Отдельный служебный шаблон `Prefabs/Groups/Campaign/Group_US_Defenders.et` содержит три Campaign_US_AI и используется механизмом гарнизонов. Он не входит в эти 11 покупаемых шаблонов и не добавлен как двенадцатая группа. Варианты AmbientPatrols и сценарные OmegaGroups также не включены.
+Отдельный служебный шаблон `Prefabs/Groups/Campaign/Group_US_Defenders.et` содержит три Campaign_US_AI и указан в поле `m_DefendersGroupPrefab` конфигурации фракции. Он не входит в эти 11 шаблонов строительства и не добавлен как двенадцатая группа. Варианты AmbientPatrols и сценарные OmegaGroups также не включены в таблицу строительства. Пять шаблонов AmbientPatrols отдельно исследованы в [проверке Legacy](US-Legacy-AI-groups.ru.md); они входят в общий каталог США.
 
 ## Предстоящая проверка в игре
 

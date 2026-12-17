@@ -10,6 +10,8 @@
 * {{Link|#HQC|HQC}}
 ** {{Link|#AI groups|AI groups}}
 * {{Link|#Legacy|Legacy}}
+** {{Link|#Construction groups and differences from HQC|Construction groups and differences from HQC}}
+** {{Link|#Scenario patrols|Scenario patrols}}
 * {{Link|#References|References}}
 }}
 
@@ -187,8 +189,123 @@ Static resource/script analysis only; live menus, recruitment and specialist beh
 
 == Legacy ==
 
-{{Wiki|TODO}}
-<!-- Check Legacy AI groups and document confirmed differences from HQC. -->
+This section covers the standard '''Everon and Arland Legacy''' configuration in '''Arma Reforger 1.9.0.42'''. It is based on game resources and scripts; the live Legacy menus and behaviour still need verification. Scenario settings and mods can change these rules.
+
+=== Construction groups and differences from HQC ===
+
+The Legacy US faction registers the same '''11 construction-group templates''' as HQC. Their personnel, weapons and equipment are the same, so the {{Link|#AI groups|table above}} also describes their configured composition.
+
+{| class="wikitable"
+! Mechanic
+! Legacy
+! HQC
+|-
+| Construction catalogue
+| The same 11 group templates and preset compositions.
+| 11 group templates, listed above.
+|-
+| Small Living Quarters
+| Defender Fire Team and Logistics Team entries.
+| Defender Fire Team and Logistics Team.
+|-
+| Large Living Quarters
+| Unlock the remaining nine group templates.
+| Unlock the remaining nine group templates.
+|-
+| Recruitment
+| Up to four recruited AI per player group by default. Guard Fire Team soldiers and Logistics Team drivers are not recruitable.
+| The same default limit and recruitment restrictions.
+|-
+| Commander interface
+| The standard Legacy mission configuration disables the player commander role and its Operations/Logistics interfaces. Use local construction to place groups.
+| The commander can also spawn groups remotely through Operations and manage supply transport through Logistics.
+|-
+| Automated supply transport
+| The Logistics Team entry is present, but the HQC Logistics interface is unavailable. Automated deliveries in standard Legacy still need in-game verification.
+| The commander assigns source bases and configures resupply tasks through Logistics.
+|}
+
+=== Scenario patrols ===
+
+Separate scenario-controlled spawnpoints can select from '''five US patrol templates'''. The scenario determines their placement, faction, waypoints and respawn settings; this is not a list of five additional groups that players can purchase. These templates also belong to the shared US faction catalogue and are not exclusive to Legacy. Patrols follow the scenario's waypoints; a defend waypoint is used when no route is supplied.
+
+{| class="wikitable"
+! No.
+! Group
+! AI count
+! Composition
+! Features
+|-
+| 1
+| '''Fire Team'''
+| 4
+|
+* 1× Team Leader
+* 1× Automatic Rifleman
+* 1× Grenadier
+* 1× Light AT Rifleman
+|
+* M249, M203 and M72A3 LAW.
+|-
+| 2
+| '''Machine Gun Team'''
+| 2
+|
+* 1× Machine-Gunner
+* 1× Machine-Gunner Assistant
+|
+* M60; the assistant carries additional belts.
+|-
+| 3
+| '''Rifle Squad'''
+| 9
+|
+* 1× Squad Leader
+* 2× Team Leader
+* 2× Automatic Rifleman
+* 2× Grenadier
+* 2× Light AT Rifleman
+|
+* Two M249s, two M203s and two M72A3 LAW launchers.
+|-
+| 4
+| '''Patrol Team'''
+| 2
+|
+* 2× Rifleman
+|
+* Two riflemen with M16A2 rifles.
+|-
+| 5
+| '''Light Anti-Tank Team'''
+| 4
+|
+* 1× Team Leader
+* 1× Automatic Rifleman
+* 2× Light AT Rifleman
+|
+* Two M72A3 LAW launchers and one M249.
+|}
+
+<!-- Legacy AI research, 1.9.0.42. Scope: the standard Everon and Arland Legacy mission
+headers (Missions/23_Campaign.conf and 23_Campaign_Arland.conf), GameMode_Campaign.et and
+CampaignOriginalFactionManager.et -> US_Campaign_Original.conf -> US.conf.
+The compiled Everon/Arland worlds contain GameMode_Campaign1 and CampaignOriginalFactionManager1
+names. These binary-world identifiers were cross-checked, not decoded as full world overrides.
+Resolved original/current US faction catalogues have identical 11 BUILDING-enabled entries
+and five SCR_EntityCatalogAmbientPatrolData entries. Membership is inherited from group prefabs.
+The shared small/large PersonnelService providers expose GROUPTYPE_ESSENTIAL / ENTITYTYPE_GROUP.
+SCR_CatalogEntitySpawnerComponent and SCR_DefenderSpawnerComponent in those personnel prefabs
+are disabled; their old respawn timers do not establish active barracks behaviour in this configuration.
+GameMode_Campaign and SCR_MissionHeaderCampaign default m_bCommanderRoleEnabled to 0;
+SCR_FactionCommanderOpenMapUserAction hides the command map when this flag is off.
+GameMode_CampaignHQC adds SCR_ResupplyTaskCreator; GameMode_Campaign does not configure it.
+Both game modes resolve m_iMaxAIPerGroup=4; SCR_RecruitAIGroupCommand enforces the limit.
+SCR_AmbientPatrolSpawnPointComponent.SpawnPatrol/Update selects ambient entries from the
+spawnpoint's faction, assigns scenario waypoints, and falls back to a defend waypoint.
+Patrol types are shared faction resources, not exclusive to Legacy and not additional building cards.
+No live Legacy menu, recruitment, supply-delivery or specialist-behaviour test was performed.
+-->
 
 == References ==
 
