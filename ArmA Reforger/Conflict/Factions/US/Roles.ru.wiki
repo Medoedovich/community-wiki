@@ -9,40 +9,6 @@
 |content=
 * {{Link|#HQC|HQC}}
 ** {{Link|#Роли игроков|Роли игроков}}
-*** {{Link|#us-hqc-role-officer|Офицер}}
-*** {{Link|#us-hqc-role-rifleman|Стрелок}}
-*** {{Link|#us-hqc-role-driver|Водитель}}
-*** {{Link|#us-hqc-role-grenadier|Гренадер}}
-*** {{Link|#us-hqc-role-automatic-rifleman|Стрелок-пулемётчик}}
-*** {{Link|#us-hqc-role-rto|Связист}}
-*** {{Link|#us-hqc-role-sniper|Снайпер}}
-*** {{Link|#us-hqc-role-combat-medic|Боевой медик}}
-*** {{Link|#us-hqc-role-scout-rto|Радист-разведчик}}
-*** {{Link|#us-hqc-role-scout|Разведчик}}
-*** {{Link|#us-hqc-role-light-at|Лёгкий бронебойщик}}
-*** {{Link|#us-hqc-role-sapper|Сапёр}}
-*** {{Link|#us-hqc-role-machine-gunner|Пулемётчик}}
-*** {{Link|#us-hqc-role-machine-gunner-assistant|Помощник пулемётчика}}
-*** {{Link|#us-hqc-role-medic|Врач}}
-*** {{Link|#us-hqc-role-helicopter-pilot|Пилот вертолёта}}
-*** {{Link|#us-hqc-role-helicopter-crew|Экипаж вертолёта}}
-*** {{Link|#us-hqc-role-crewman|Член экипажа}}
-*** {{Link|#us-hqc-role-mortar-operator|Миномётчик}}
-*** {{Link|#us-hqc-role-sf-rifleman|Спецназ}}
-*** {{Link|#us-hqc-role-sf-grenadier|Гранатомётчик спецназа}}
-*** {{Link|#us-hqc-role-sf-machine-gunner|Пулемётчик спецназа}}
-*** {{Link|#us-hqc-role-sf-medic|Врач спецназа}}
-*** {{Link|#us-hqc-role-sf-rto|Радист спецназа}}
-*** {{Link|#us-hqc-role-sf-sapper|Сапёр спецназа}}
-*** {{Link|#us-hqc-role-sf-sharpshooter|Снайпер спецназа}}
-*** {{Link|#us-hqc-role-sf-squad-leader|Командир спецназа}}
-*** {{Link|#us-hqc-role-sfr-rifleman|Боец спецназа (разведка)}}
-*** {{Link|#us-hqc-role-sfr-grenadier|Гранатомётчик спецназа (разведка)}}
-*** {{Link|#us-hqc-role-sfr-medic|Врач спецназа (разведка)}}
-*** {{Link|#us-hqc-role-sfr-rto|Радист спецназа (разведка)}}
-*** {{Link|#us-hqc-role-sfr-sapper|Сапёр спецназа (разведка)}}
-*** {{Link|#us-hqc-role-sfr-sharpshooter|Снайпер спецназа (разведка)}}
-*** {{Link|#us-hqc-role-sfr-squad-leader|Командир спецназа (разведка)}}
 * {{Link|#Legacy|Legacy}}
 * {{Link|#Источники|Источники}}
 }}
@@ -51,11 +17,7 @@
 
 === Роли игроков ===
 
-Таблицы описывают штатные готовые комплекты '''Arma Reforger 1.9.0.42'''. Сценарий, моды и сохранённое снаряжение могут менять состав. Общий каталог игровых объектов: {{Link|Arma Reforger:Assets|Assets}}.
-
-Магазины, ленты и выстрелы под оружием установлены или заряжены в него. Запасные магазины и ленты перечислены отдельно.
-
-Ссылки ''Prefab'' открывают соответствующего персонажа кампании в Arma Reforger Tools через протокол {{hl|enfusion://}}.
+Общие пояснения к таблицам и область описания находятся в статье {{Link|Arma Reforger:Conflict/Factions#Как читать таблицы|Фракции в Conflict}}.
 
 <!-- Состав получен по prefab персонажей кампании 1.9.0.42 с учётом наследования,
 экипированных предметов и содержимого разгрузочных систем. Отключённые слоты исключены.
@@ -72,21 +34,161 @@ TODO: Проверить фактические счётчики и распре
 SF Recon (6 запасных без трассеров). Эти различия не являются подтверждёнными багами.
 -->
 
+'''Доступные роли: 34'''
+
+{| class="wikitable" style="width: 100%"
+! №
+! Название
+! Prefab
+|-
+| 1
+| {{Link|#us-hqc-role-officer|Офицер}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Officer.et|Campaign_US_Player_Officer.et}}
+|-
+| 2
+| {{Link|#us-hqc-role-rifleman|Стрелок}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Rifleman.et|Campaign_US_Player_Rifleman.et}}
+|-
+| 3
+| {{Link|#us-hqc-role-driver|Водитель}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Driver.et|Campaign_US_Player_Driver.et}}
+|-
+| 4
+| {{Link|#us-hqc-role-grenadier|Гренадер}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_GL.et|Campaign_US_Player_GL.et}}
+|-
+| 5
+| {{Link|#us-hqc-role-automatic-rifleman|Стрелок-пулемётчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AR.et|Campaign_US_Player_AR.et}}
+|-
+| 6
+| {{Link|#us-hqc-role-rto|Связист}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_RTO.et|Campaign_US_Player_RTO.et}}
+|-
+| 7
+| {{Link|#us-hqc-role-sniper|Снайпер}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sniper.et|Campaign_US_Player_Sniper.et}}
+|-
+| 8
+| {{Link|#us-hqc-role-combat-medic|Боевой медик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_CombatMedic.et|Campaign_US_Player_CombatMedic.et}}
+|-
+| 9
+| {{Link|#us-hqc-role-scout-rto|Радист-разведчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout_RTO.et|Campaign_US_Player_Scout_RTO.et}}
+|-
+| 10
+| {{Link|#us-hqc-role-scout|Разведчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout.et|Campaign_US_Player_Scout.et}}
+|-
+| 11
+| {{Link|#us-hqc-role-light-at|Лёгкий бронебойщик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_LAT.et|Campaign_US_Player_LAT.et}}
+|-
+| 12
+| {{Link|#us-hqc-role-sapper|Сапёр}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sapper.et|Campaign_US_Player_Sapper.et}}
+|-
+| 13
+| {{Link|#us-hqc-role-machine-gunner|Пулемётчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MG.et|Campaign_US_Player_MG.et}}
+|-
+| 14
+| {{Link|#us-hqc-role-machine-gunner-assistant|Помощник пулемётчика}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AMG.et|Campaign_US_Player_AMG.et}}
+|-
+| 15
+| {{Link|#us-hqc-role-medic|Врач}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Medic.et|Campaign_US_Player_Medic.et}}
+|-
+| 16
+| {{Link|#us-hqc-role-helicopter-pilot|Пилот вертолёта}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliPilot.et|Campaign_US_Player_HeliPilot.et}}
+|-
+| 17
+| {{Link|#us-hqc-role-helicopter-crew|Экипаж вертолёта}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliCrew.et|Campaign_US_Player_HeliCrew.et}}
+|-
+| 18
+| {{Link|#us-hqc-role-crewman|Член экипажа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Crew.et|Campaign_US_Player_Crew.et}}
+|-
+| 19
+| {{Link|#us-hqc-role-mortar-operator|Миномётчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MortarCrew.et|Campaign_US_Player_MortarCrew.et}}
+|-
+| 20
+| {{Link|#us-hqc-role-sf-rifleman|Спецназ}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Rifleman.et|Campaign_US_Player_SF_Rifleman.et}}
+|-
+| 21
+| {{Link|#us-hqc-role-sf-grenadier|Гранатомётчик спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_GL.et|Campaign_US_Player_SF_GL.et}}
+|-
+| 22
+| {{Link|#us-hqc-role-sf-machine-gunner|Пулемётчик спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_LMG.et|Campaign_US_Player_SF_LMG.et}}
+|-
+| 23
+| {{Link|#us-hqc-role-sf-medic|Врач спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Medic.et|Campaign_US_Player_SF_Medic.et}}
+|-
+| 24
+| {{Link|#us-hqc-role-sf-rto|Радист спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_RTO.et|Campaign_US_Player_SF_RTO.et}}
+|-
+| 25
+| {{Link|#us-hqc-role-sf-sapper|Сапёр спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sapper.et|Campaign_US_Player_SF_Sapper.et}}
+|-
+| 26
+| {{Link|#us-hqc-role-sf-sharpshooter|Снайпер спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sharpshooter.et|Campaign_US_Player_SF_Sharpshooter.et}}
+|-
+| 27
+| {{Link|#us-hqc-role-sf-squad-leader|Командир спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_SL.et|Campaign_US_Player_SF_SL.et}}
+|-
+| 28
+| {{Link|#us-hqc-role-sfr-rifleman|Боец спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Rifleman_S.et|Campaign_US_Player_SF_Rifleman_S.et}}
+|-
+| 29
+| {{Link|#us-hqc-role-sfr-grenadier|Гранатомётчик спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_GL_S.et|Campaign_US_Player_SF_GL_S.et}}
+|-
+| 30
+| {{Link|#us-hqc-role-sfr-medic|Врач спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Medic_S.et|Campaign_US_Player_SF_Medic_S.et}}
+|-
+| 31
+| {{Link|#us-hqc-role-sfr-rto|Радист спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_RTO_S.et|Campaign_US_Player_SF_RTO_S.et}}
+|-
+| 32
+| {{Link|#us-hqc-role-sfr-sapper|Сапёр спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sapper_S.et|Campaign_US_Player_SF_Sapper_S.et}}
+|-
+| 33
+| {{Link|#us-hqc-role-sfr-sharpshooter|Снайпер спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sharpshooter_S.et|Campaign_US_Player_SF_Sharpshooter_S.et}}
+|-
+| 34
+| {{Link|#us-hqc-role-sfr-squad-leader|Командир спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_SL_S.et|Campaign_US_Player_SF_SL_S.et}}
+|}
+
 <span id="us-hqc-role-officer"></span>
 ==== Офицер ====
 
 Готовый комплект группы командующего фракцией. Порядок назначения и возможности командующего описаны в руководстве {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander}}.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Офицер
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Officer.et|Campaign_US_Player_Officer.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M9
@@ -125,15 +227,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Базовая стрелковая роль для наступления, обороны и выполнения общих боевых задач.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Стрелок
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Rifleman.et|Campaign_US_Player_Rifleman.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -176,15 +274,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль для перевозки игроков и припасов. В транспортном отряде предусмотрен бонус скорости погрузки и выгрузки припасов.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Водитель
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Driver.et|Campaign_US_Player_Driver.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16
@@ -218,15 +312,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Стрелковая роль с подствольным гранатомётом для огневой поддержки отряда.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Гренадер
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_GL.et|Campaign_US_Player_GL.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -274,15 +364,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль с ручным пулемётом для подавления противника и поддержки перемещения своего отряда.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Стрелок-пулемётчик
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AR.et|Campaign_US_Player_AR.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M249 SAW
@@ -323,15 +409,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль для поддержания радиосвязи отряда с другими подразделениями и командованием.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Связист
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_RTO.et|Campaign_US_Player_RTO.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -375,15 +457,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль для наблюдения и прицельного огня по удалённым целям.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Снайпер
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sniper.et|Campaign_US_Player_Sniper.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M21 SWS
@@ -429,15 +507,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Медицинская роль штурмового отряда для помощи раненым во время совместных боевых действий.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Боевой медик
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_CombatMedic.et|Campaign_US_Player_CombatMedic.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -481,15 +555,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Разведывательная роль для наблюдения и поддержания радиосвязи с командованием и огневыми подразделениями.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Радист-разведчик
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout_RTO.et|Campaign_US_Player_Scout_RTO.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2 (оливковый)
@@ -533,15 +603,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль для наблюдения, поиска противника и передачи разведывательных сведений.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Разведчик
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout.et|Campaign_US_Player_Scout.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2 (оливковый)
@@ -584,15 +650,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Стрелковая роль с лёгким противотанковым вооружением для борьбы с техникой и поддержки пехоты.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Лёгкий бронебойщик
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_LAT.et|Campaign_US_Player_LAT.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -637,15 +699,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Инженерная роль для строительства, разборки сооружений и выполнения инженерных задач. Предусмотрены бонусы скорости профильных строительных действий и ремонта.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Сапёр
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sapper.et|Campaign_US_Player_Sapper.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -692,15 +750,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль пулемётного отряда для продолжительной огневой поддержки и подавления противника.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Пулемётчик
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MG.et|Campaign_US_Player_MG.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M60
@@ -744,15 +798,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Вспомогательная роль пулемётного отряда для снабжения пулемётчика боеприпасами, наблюдения и прикрытия.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Помощник пулемётчика
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AMG.et|Campaign_US_Player_AMG.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -797,15 +847,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Штатная роль медицинского отряда для лечения и помощи раненым. Отличается от готового комплекта «Боевой медик» штурмового отряда.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Врач
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Medic.et|Campaign_US_Player_Medic.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -850,15 +896,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль для управления вертолётом при перевозке, снабжении, эвакуации и выполнении задач огневой поддержки.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Пилот вертолёта
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliPilot.et|Campaign_US_Player_HeliPilot.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M9
@@ -898,15 +940,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль члена вертолётного экипажа для работы на борту и обслуживания техники.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Экипаж вертолёта
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliCrew.et|Campaign_US_Player_HeliCrew.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M9
@@ -946,15 +984,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль для применения и обслуживания наземной техники. Предусмотрены бонусы скорости ремонта, заправки и пополнения боекомплекта техники.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Член экипажа
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Crew.et|Campaign_US_Player_Crew.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16
@@ -990,15 +1024,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль для развёртывания и применения миномёта, ведения огня по целеуказанию и выполнения запросов огневой поддержки.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Миномётчик
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MortarCrew.et|Campaign_US_Player_MortarCrew.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2
@@ -1044,15 +1074,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Базовая стрелковая роль штурмового спецназа.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Спецназ
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Rifleman.et|Campaign_US_Player_SF_Rifleman.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
@@ -1098,15 +1124,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль штурмового спецназа с подствольным гранатомётом для огневой поддержки.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Гранатомётчик спецназа
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_GL.et|Campaign_US_Player_SF_GL.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
@@ -1156,15 +1178,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Пулемётная роль штурмового спецназа для подавления противника и прикрытия отряда.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Пулемётчик спецназа
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_LMG.et|Campaign_US_Player_SF_LMG.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M249 SAW
@@ -1206,15 +1224,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Медицинская роль штурмового спецназа для помощи раненым бойцам.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Врач спецназа
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Medic.et|Campaign_US_Player_SF_Medic.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (оливковый)
@@ -1259,15 +1273,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль штурмового спецназа для поддержания связи внутри отряда и с другими подразделениями.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Радист спецназа
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_RTO.et|Campaign_US_Player_SF_RTO.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (оливковый)
@@ -1312,15 +1322,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Инженерная роль штурмового спецназа для выполнения инженерных задач в составе отряда.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Сапёр спецназа
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sapper.et|Campaign_US_Player_SF_Sapper.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
@@ -1371,15 +1377,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Роль штурмового спецназа для наблюдения и прицельного огня по удалённым целям.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Снайпер спецназа
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sharpshooter.et|Campaign_US_Player_SF_Sharpshooter.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2 (камуфляж)
@@ -1424,15 +1426,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Готовый командирский комплект штурмового спецназа. Выбор комплекта и назначение игрока командиром отряда рассматриваются отдельно.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Командир спецназа
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_SL.et|Campaign_US_Player_SF_SL.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
@@ -1484,15 +1482,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Базовая стрелковая роль разведывательного спецназа.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Боец спецназа (разведка)
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Rifleman_S.et|Campaign_US_Player_SF_Rifleman_S.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
@@ -1538,15 +1532,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Разведывательный вариант роли гранатомётчика спецназа.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Гранатомётчик спецназа (разведка)
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_GL_S.et|Campaign_US_Player_SF_GL_S.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2 (камуфляж)
@@ -1596,15 +1586,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Медицинская роль разведывательного спецназа для помощи раненым в составе отряда.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Врач спецназа (разведка)
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Medic_S.et|Campaign_US_Player_SF_Medic_S.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
@@ -1650,15 +1636,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Разведывательный вариант роли радиста спецназа для передачи сведений и поддержания связи.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Радист спецназа (разведка)
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_RTO_S.et|Campaign_US_Player_SF_RTO_S.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
@@ -1703,15 +1685,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Инженерная роль разведывательного спецназа.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Сапёр спецназа (разведка)
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sapper_S.et|Campaign_US_Player_SF_Sapper_S.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
@@ -1762,15 +1740,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Разведывательный вариант роли снайпера спецназа для наблюдения и прицельного огня.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Снайпер спецназа (разведка)
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sharpshooter_S.et|Campaign_US_Player_SF_Sharpshooter_S.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * M16A2 (камуфляж)
@@ -1815,15 +1789,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 Готовый командирский комплект разведывательного спецназа. Выбор комплекта и назначение игрока командиром отряда рассматриваются отдельно.
 
 {| class="wikitable valign-top" style="width: 100%"
-! Название
-! Prefab
 ! Оружие и боеприпасы
 ! Снаряжение
 ! Медицина
 ! Остальное
 |-
-| Командир спецназа (разведка)
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_SL_S.et|Campaign_US_Player_SF_SL_S.et}}
 |
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)

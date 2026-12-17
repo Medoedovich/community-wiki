@@ -8,6 +8,7 @@
 * {{Link|#Scope and version|Scope and version}}
 * {{Link|#Factions, squads and roles|Factions, squads and roles}}
 ** {{Link|#HQC|HQC}}
+*** {{Link|#Reading the tables|Reading the tables}}
 * {{Link|#US Army|US Army}}
 * {{Link|#Soviet Army (USSR)|Soviet Army (USSR)}}
 * {{Link|#FIA|FIA}}
@@ -16,6 +17,8 @@
 }}
 
 == Scope and version ==
+
+The squad and role tables currently document the standard HQC configuration in '''Arma Reforger 1.9.0.42'''. Scenario settings, mods and saved loadouts can change their contents and limits.
 
 {{Wiki|TODO}}
 <!-- Record the tested game version, platform, scenario and server settings.
@@ -39,8 +42,6 @@ For squad listings, record: name; members and roles; functions; availability; di
 
 === HQC ===
 
-The following describes the standard HQC configuration in '''Arma Reforger 1.9.0.42'''. Scenarios and server settings can change these limits.
-
 ==== Creating player squads ====
 
 '''Creating new squads.''' In addition to rank, the game checks the occupancy of existing public groups of the same type. With the default setting, creating another group is blocked when two or more such groups are no more than half full. A group stops counting towards this restriction when it is '''strictly more than 50% full''': 4 players for a 6-player limit, 3 for a 4-player limit, and 2 for a 3-player or 2-player limit. Private groups are excluded from this check. The faction commander is exempt from the occupancy check.
@@ -50,6 +51,18 @@ The following describes the standard HQC configuration in '''Arma Reforger 1.9.0
 ==== Roles and loadouts ====
 
 '''Player limit''' is the maximum number of players in the group. '''Available roles''' lists preset loadouts, rather than a mandatory distribution of roles among players. Creation requirements apply to normal player-created squads; an empty cell indicates no additional rank requirement. Individual loadouts may have further rank requirements. Loadout selection, squad-leader appointment and saved loadouts are separate mechanics.
+
+==== Reading the tables ====
+
+Starting groups are listed first, in their initial group-list order, followed by the remaining squad types. During a match, newly created groups are appended to the list; their creation order can vary.
+
+The ''Features'' column lists gameplay abilities and bonuses associated with the squad type or its preset roles.
+
+Magazines, belts and projectiles listed beneath a weapon are fitted to or loaded into it. Spare magazines and belts are listed separately.
+
+The ''Prefab'' links open the corresponding campaign character in Arma Reforger Tools through the {{hl|enfusion://}} protocol.
+
+For the general asset catalogue, see {{Link|Arma Reforger:Assets|Assets}}.
 
 == US Army ==
 

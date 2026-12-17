@@ -24,13 +24,7 @@ Detailed preset loadouts are listed on {{Link|Arma Reforger:Conflict/Factions/US
 
 ==== Player squads ====
 
-The following describes the standard HQC configuration in '''Arma Reforger 1.9.0.42'''. Scenarios and server settings can change these limits.
-
 For shared squad-creation rules and role selection, see {{Link|Arma Reforger:Conflict/Factions#HQC|HQC squad and role rules}}.
-
-Starting groups are listed first, in their initial group-list order, followed by the remaining squad types. During a match, newly created groups are appended to the list; their creation order can vary.
-
-The ''Features'' column lists gameplay abilities and bonuses associated with the squad type or its preset roles.
 
 '''The following groups are created when the scenario starts:'''
 # Commander
