@@ -36,7 +36,7 @@
 
 ## Conflict: Factions — комплекты ролей
 
-Для таблиц ролей в [статье об армии США](Conflict/README.md): [English](Conflict/Factions/US.en.wiki), [Русский](Conflict/Factions/US.ru.wiki).
+Для таблиц ролей в [статье о ролях армии США](Conflict/README.md): [English](Conflict/Factions/US/Roles.en.wiki), [Русский](Conflict/Factions/US/Roles.ru.wiki).
 
 - [x] По конфигурациям **1.9.0.42** определить для всех 34 ролей US в HQC штатные установленные магазины и заряженные выстрелы, включая M203 и M72A3. Показать их отдельно от запасных магазинов и боеприпасов.
 - [x] Уточнить семь типов установленных и запасных магазинов и лент US: игровые названия, prefab и типы боеприпасов, включая M855/M856, M80/M62, M118 и M882. Зафиксировать различия Scout/Scout Radio Operator и двух вариантов командира спецназа. Результаты: [проверка магазинов US в HQC](Conflict/US-HQC-ammunition.ru.md).

@@ -1,0 +1,1877 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions/US|← Армия США в Conflict}}
+
+'''Роли армии США в Conflict''' — роли игроков и штатные комплекты армии США в ''Arma Reforger''. Типы отрядов и доступные им роли перечислены в статье {{Link|Arma Reforger:Conflict/Factions/US#Отряды игроков|Армия США в Conflict}}. Общие правила создания отрядов и выбора комплектов находятся в статье {{Link|Arma Reforger:Conflict/Factions#HQC|Фракции в Conflict}}.
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Роли игроков|Роли игроков}}
+*** {{Link|#us-hqc-role-officer|Офицер}}
+*** {{Link|#us-hqc-role-rifleman|Стрелок}}
+*** {{Link|#us-hqc-role-driver|Водитель}}
+*** {{Link|#us-hqc-role-grenadier|Гренадер}}
+*** {{Link|#us-hqc-role-automatic-rifleman|Стрелок-пулемётчик}}
+*** {{Link|#us-hqc-role-rto|Связист}}
+*** {{Link|#us-hqc-role-sniper|Снайпер}}
+*** {{Link|#us-hqc-role-combat-medic|Боевой медик}}
+*** {{Link|#us-hqc-role-scout-rto|Радист-разведчик}}
+*** {{Link|#us-hqc-role-scout|Разведчик}}
+*** {{Link|#us-hqc-role-light-at|Лёгкий бронебойщик}}
+*** {{Link|#us-hqc-role-sapper|Сапёр}}
+*** {{Link|#us-hqc-role-machine-gunner|Пулемётчик}}
+*** {{Link|#us-hqc-role-machine-gunner-assistant|Помощник пулемётчика}}
+*** {{Link|#us-hqc-role-medic|Врач}}
+*** {{Link|#us-hqc-role-helicopter-pilot|Пилот вертолёта}}
+*** {{Link|#us-hqc-role-helicopter-crew|Экипаж вертолёта}}
+*** {{Link|#us-hqc-role-crewman|Член экипажа}}
+*** {{Link|#us-hqc-role-mortar-operator|Миномётчик}}
+*** {{Link|#us-hqc-role-sf-rifleman|Спецназ}}
+*** {{Link|#us-hqc-role-sf-grenadier|Гранатомётчик спецназа}}
+*** {{Link|#us-hqc-role-sf-machine-gunner|Пулемётчик спецназа}}
+*** {{Link|#us-hqc-role-sf-medic|Врач спецназа}}
+*** {{Link|#us-hqc-role-sf-rto|Радист спецназа}}
+*** {{Link|#us-hqc-role-sf-sapper|Сапёр спецназа}}
+*** {{Link|#us-hqc-role-sf-sharpshooter|Снайпер спецназа}}
+*** {{Link|#us-hqc-role-sf-squad-leader|Командир спецназа}}
+*** {{Link|#us-hqc-role-sfr-rifleman|Боец спецназа (разведка)}}
+*** {{Link|#us-hqc-role-sfr-grenadier|Гранатомётчик спецназа (разведка)}}
+*** {{Link|#us-hqc-role-sfr-medic|Врач спецназа (разведка)}}
+*** {{Link|#us-hqc-role-sfr-rto|Радист спецназа (разведка)}}
+*** {{Link|#us-hqc-role-sfr-sapper|Сапёр спецназа (разведка)}}
+*** {{Link|#us-hqc-role-sfr-sharpshooter|Снайпер спецназа (разведка)}}
+*** {{Link|#us-hqc-role-sfr-squad-leader|Командир спецназа (разведка)}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Роли игроков ===
+
+Таблицы описывают штатные готовые комплекты '''Arma Reforger 1.9.0.42'''. Сценарий, моды и сохранённое снаряжение могут менять состав. Общий каталог игровых объектов: {{Link|Arma Reforger:Assets|Assets}}.
+
+Магазины, ленты и выстрелы под оружием установлены или заряжены в него. Запасные магазины и ленты перечислены отдельно.
+
+Ссылки ''Prefab'' открывают соответствующего персонажа кампании в Arma Reforger Tools через протокол {{hl|enfusion://}}.
+
+<!-- Состав получен по prefab персонажей кампании 1.9.0.42 с учётом наследования,
+экипированных предметов и содержимого разгрузочных систем. Отключённые слоты исключены.
+Повторные запросы начального заполнения уже занятого слота с тем же предметом
+не увеличивают количество. Полная проверка в запущенной игре ещё не проведена.
+Существующие якоря us-hqc-role-* сохранены. Сворачиваемый Details/спойлер не используется.
+Порядок прочих предметов: бинокль M22, часы, AN/PRC-68, компас, карта НАТО,
+лопатка M1967, фонарик, дополнительные предметы; фляжка всегда последняя.
+Установленные магазины и выстрелы определены по MagazineTemplate / AmmoTemplate,
+состав полного магазина — по AmmoConfig + AmmoMapping с учётом наследования.
+TODO: Проверить фактические счётчики и распределение магазин/патронник при появлении.
+Сверить Scout и Scout RTO (установлен смешанный STANAG, запасные без трассеров),
+командира SF Assault (3 смешанных + 3 трассирующих запасных магазина) и командира
+SF Recon (6 запасных без трассеров). Эти различия не являются подтверждёнными багами.
+-->
+
+<span id="us-hqc-role-officer"></span>
+==== Офицер ====
+
+Готовый комплект группы командующего фракцией. Порядок назначения и возможности командующего описаны в руководстве {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander}}.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Офицер
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Officer.et|Campaign_US_Player_Officer.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M9
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+|
+* Кепи
+* Куртка BDU (с закатанными рукавами)
+* Брюки BDU
+* Армейские ботинки (США)
+* ALICE — офицер
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* Фляжка
+|}
+
+<span id="us-hqc-role-rifleman"></span>
+==== Стрелок ====
+
+Базовая стрелковая роль для наступления, обороны и выполнения общих боевых задач.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Стрелок
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Rifleman.et|Campaign_US_Player_Rifleman.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Шлем PASGT
+* Куртка BDU
+* Жилет PASGT
+* Брюки BDU
+* Армейские ботинки (США)
+* ALICE (стандарт)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-driver"></span>
+==== Водитель ====
+
+Роль для перевозки игроков и припасов. В транспортном отряде предусмотрен бонус скорости погрузки и выгрузки припасов.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Водитель
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Driver.et|Campaign_US_Player_Driver.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+|
+* Кепи
+* Куртка BDU (с закатанными рукавами)
+* Брюки BDU
+* Армейские ботинки (США)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+|}
+
+<span id="us-hqc-role-grenadier"></span>
+==== Гренадер ====
+
+Стрелковая роль с подствольным гранатомётом для огневой поддержки отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Гренадер
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_GL.et|Campaign_US_Player_GL.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** M203
+*** 1&times; Граната М433 HEDP 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* 3&times; M67
+* Красная сигнальная ракета M662, 40 мм
+* Зеленая сигнальная ракета M661, 40 мм
+* 2&times; Белая сигнальная ракета M583A1, 40 мм
+* 11&times; Граната М433 HEDP 40 мм
+* 2&times; AN-M8 HC
+|
+* Шлем PASGT
+* Куртка BDU
+* Брюки BDU
+* Армейские ботинки (США)
+* ALICE (гренадер)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-automatic-rifleman"></span>
+==== Стрелок-пулемётчик ====
+
+Роль с ручным пулемётом для подавления противника и поддержки перемещения своего отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Стрелок-пулемётчик
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AR.et|Campaign_US_Player_AR.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M249 SAW
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|200 патр., лента для М249, 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|200 патр., лента для М249, 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* AN-M8 HC
+|
+* Шлем PASGT (с очками)
+* Куртка BDU (с закатанными рукавами)
+* Жилет PASGT
+* Брюки BDU
+* Армейские ботинки (США)
+* ALICE (стрелок-пулеметчик)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* Фляжка
+|}
+
+<span id="us-hqc-role-rto"></span>
+==== Связист ====
+
+Роль для поддержания радиосвязи отряда с другими подразделениями и командованием.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Связист
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_RTO.et|Campaign_US_Player_RTO.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Шлем PASGT (камуфляжная сетка)
+* Куртка BDU
+* Жилет M69
+* Брюки BDU
+* Армейские ботинки (США)
+* Радиостанция AN/PRC-77
+* ALICE (стандарт)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sniper"></span>
+==== Снайпер ====
+
+Роль для наблюдения и прицельного огня по удалённым целям.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Снайпер
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sniper.et|Campaign_US_Player_Sniper.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M21 SWS
+** Оптический прицел ART II
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x51_M14_20rnd_SpecialBall.et|Магазин для М14 на 20 патр. SB, 7,62×51 мм}}
+* M9
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x51_M14_20rnd_SpecialBall.et|Магазин для М14 на 20 патр. SB, 7,62×51 мм}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* AN-M8 HC
+* M67
+|
+* Панама
+* Куртка BDU
+* Брюки BDU
+* Ботинки для джунглей
+* ALICE (снайпер)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-combat-medic"></span>
+==== Боевой медик ====
+
+Медицинская роль штурмового отряда для помощи раненым во время совместных боевых действий.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Боевой медик
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_CombatMedic.et|Campaign_US_Player_CombatMedic.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* AN-M8 HC
+|
+* Шлем PASGT (с очками)
+* Куртка BDU (с закатанными рукавами)
+* Жилет M69
+* Брюки BDU
+* Армейские ботинки (США)
+* Медицинский рюкзак М5
+* ALICE (стандарт)
+|
+* 8&times; Бинт
+* 7&times; Жгут
+* 7&times; Инъекция морфина
+* 6&times; Физраствор
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-scout-rto"></span>
+==== Радист-разведчик ====
+
+Разведывательная роль для наблюдения и поддержания радиосвязи с командованием и огневыми подразделениями.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Радист-разведчик
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout_RTO.et|Campaign_US_Player_Scout_RTO.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2 (оливковый)
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Панама
+* Куртка BDU
+* Брюки BDU
+* Армейские ботинки (США)
+* Радиостанция AN/PRC-77
+* ALICE (стандарт)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-scout"></span>
+==== Разведчик ====
+
+Роль для наблюдения, поиска противника и передачи разведывательных сведений.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Разведчик
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout.et|Campaign_US_Player_Scout.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2 (оливковый)
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Кепи
+* Куртка BDU
+* Брюки BDU
+* Армейские ботинки (США)
+* ALICE (стандарт)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-light-at"></span>
+==== Лёгкий бронебойщик ====
+
+Стрелковая роль с лёгким противотанковым вооружением для борьбы с техникой и поддержки пехоты.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Лёгкий бронебойщик
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_LAT.et|Campaign_US_Player_LAT.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+* M72A3 LAW
+** 1&times; Реактивная граната М72А3 HEAT 66 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Шлем PASGT
+* Куртка BDU
+* Жилет PASGT
+* Брюки BDU
+* Армейские ботинки (США)
+* ALICE (стандарт)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sapper"></span>
+==== Сапёр ====
+
+Инженерная роль для строительства, разборки сооружений и выполнения инженерных задач. Предусмотрены бонусы скорости профильных строительных действий и ремонта.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Сапёр
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sapper.et|Campaign_US_Player_Sapper.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* M67
+* 2&times; AN-M8 HC
+* 5&times; Блочный подрывной заряд M112
+|
+* Шлем PASGT
+* Куртка BDU
+* Жилет PASGT
+* Брюки BDU
+* Армейские ботинки (США)
+* Средний рюкзак ALICE
+* ALICE (стандарт)
+* Гаечный ключ
+* Подрывная машинка М34
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-machine-gunner"></span>
+==== Пулемётчик ====
+
+Роль пулемётного отряда для продолжительной огневой поддержки и подавления противника.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Пулемётчик
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MG.et|Campaign_US_Player_MG.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M60
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|100 патр., лента для М60, 7,62×51 мм}}
+* M9
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|100 патр., лента для М60, 7,62×51 мм}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* AN-M8 HC
+|
+* Шлем PASGT
+* Куртка BDU (с закатанными рукавами)
+* Жилет M69
+* Брюки BDU
+* Армейские ботинки (США)
+* ALICE (пулеметчик)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-machine-gunner-assistant"></span>
+==== Помощник пулемётчика ====
+
+Вспомогательная роль пулемётного отряда для снабжения пулемётчика боеприпасами, наблюдения и прикрытия.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Помощник пулемётчика
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AMG.et|Campaign_US_Player_AMG.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|100 патр., лента для М60, 7,62×51 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Шлем PASGT
+* Куртка BDU
+* Жилет M69
+* Брюки BDU
+* Армейские ботинки (США)
+* Средний рюкзак ALICE
+* ALICE (стандарт)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-medic"></span>
+==== Врач ====
+
+Штатная роль медицинского отряда для лечения и помощи раненым. Отличается от готового комплекта «Боевой медик» штурмового отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Врач
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Medic.et|Campaign_US_Player_Medic.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* AN-M8 HC
+|
+* Шлем PASGT (с очками)
+* Куртка BDU (с закатанными рукавами)
+* Жилет M69
+* Брюки BDU
+* Армейские ботинки (США)
+* Медицинский рюкзак М5
+* ALICE (стандарт)
+|
+* 5&times; Бинт
+* 3&times; Жгут
+* 7&times; Инъекция морфина
+* Аптечка
+* Физраствор
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-helicopter-pilot"></span>
+==== Пилот вертолёта ====
+
+Роль для управления вертолётом при перевозке, снабжении, эвакуации и выполнении задач огневой поддержки.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Пилот вертолёта
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliPilot.et|Campaign_US_Player_HeliPilot.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M9
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M18 (фиол.)
+|
+* Шлем SPH-4
+* Комбинезон вертолетчика CWU-27/P
+* Армейские ботинки (США)
+* Спасательный жилет SRU-21/P
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* Фляжка
+|}
+
+<span id="us-hqc-role-helicopter-crew"></span>
+==== Экипаж вертолёта ====
+
+Роль члена вертолётного экипажа для работы на борту и обслуживания техники.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Экипаж вертолёта
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliCrew.et|Campaign_US_Player_HeliCrew.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M9
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M18 (фиол.)
+|
+* Шлем SPH-4
+* Комбинезон вертолетчика CWU-27/P
+* Армейские ботинки (США)
+* Спасательный жилет SRU-21/P
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* Фляжка
+|}
+
+<span id="us-hqc-role-crewman"></span>
+==== Член экипажа ====
+
+Роль для применения и обслуживания наземной техники. Предусмотрены бонусы скорости ремонта, заправки и пополнения боекомплекта техники.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Член экипажа
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Crew.et|Campaign_US_Player_Crew.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+|
+* Шлем DH-132A
+* Комбинезон экипажа боевой машины
+* Жилет PASGT
+* Ботинки танкиста
+* Гаечный ключ
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* Фляжка
+|}
+
+<span id="us-hqc-role-mortar-operator"></span>
+==== Миномётчик ====
+
+Роль для развёртывания и применения миномёта, ведения огня по целеуказанию и выполнения запросов огневой поддержки.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Миномётчик
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MortarCrew.et|Campaign_US_Player_MortarCrew.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* 2&times; Сигнальная ракета (бел.)
+* M67
+* 2&times; AN-M8 HC
+* 3&times; Ящик для боеприпасов, 3 заряда миномета 81 мм
+|
+* Шлем PASGT
+* Куртка BDU
+* Жилет M69
+* Брюки BDU
+* Армейские ботинки (США)
+* Средний рюкзак ALICE
+* ALICE (стандарт)
+* Руководство по баллистике минометов США
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sf-rifleman"></span>
+==== Спецназ ====
+
+Базовая стрелковая роль штурмового спецназа.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Спецназ
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Rifleman.et|Campaign_US_Player_SF_Rifleman.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Пламегаситель A2
+** Коллиматорный прицел, устанавливаемый на рукоятку для переноски (камуфляж)
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+* 2&times; Блочный подрывной заряд M112
+|
+* Вязаная шапка (черная)
+* Куртка BDU
+* Брюки BDU
+* Ботинки для джунглей
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sf-grenadier"></span>
+==== Гранатомётчик спецназа ====
+
+Роль штурмового спецназа с подствольным гранатомётом для огневой поддержки.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Гранатомётчик спецназа
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_GL.et|Campaign_US_Player_SF_GL.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Пламегаситель A2
+** M203
+*** 1&times; Граната М433 HEDP 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 3&times; M67
+* 2&times; AN-M8 HC
+* Красная сигнальная ракета M662, 40 мм
+* Зеленая сигнальная ракета M661, 40 мм
+* 2&times; Белая сигнальная ракета M583A1, 40 мм
+* 11&times; Граната М433 HEDP 40 мм
+|
+* Панама
+* Куртка BDU (с закатанными рукавами)
+* Брюки BDU
+* Ботинки для джунглей
+* ALICE (гренадер)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sf-machine-gunner"></span>
+==== Пулемётчик спецназа ====
+
+Пулемётная роль штурмового спецназа для подавления противника и прикрытия отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Пулемётчик спецназа
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_LMG.et|Campaign_US_Player_SF_LMG.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M249 SAW
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|200 патр., лента для М249, 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|200 патр., лента для М249, 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* AN-M8 HC
+|
+* Панама
+* Куртка BDU (с закатанными рукавами)
+* Брюки BDU
+* Ботинки для джунглей
+* ALICE (стрелок-пулеметчик)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* Фляжка
+|}
+
+<span id="us-hqc-role-sf-medic"></span>
+==== Врач спецназа ====
+
+Медицинская роль штурмового спецназа для помощи раненым бойцам.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Врач спецназа
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Medic.et|Campaign_US_Player_SF_Medic.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (оливковый)
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* AN-M8 HC
+|
+* Кепи
+* Куртка BDU
+* Брюки BDU
+* Ботинки для джунглей
+* Медицинский рюкзак М5
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 8&times; Бинт
+* 7&times; Жгут
+* 7&times; Инъекция морфина
+* 6&times; Физраствор
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sf-rto"></span>
+==== Радист спецназа ====
+
+Роль штурмового спецназа для поддержания связи внутри отряда и с другими подразделениями.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Радист спецназа
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_RTO.et|Campaign_US_Player_SF_RTO.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (оливковый)
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Вязаная шапка (черная)
+* Куртка BDU
+* Брюки BDU
+* Ботинки для джунглей
+* Радиостанция AN/PRC-77
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sf-sapper"></span>
+==== Сапёр спецназа ====
+
+Инженерная роль штурмового спецназа для выполнения инженерных задач в составе отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Сапёр спецназа
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sapper.et|Campaign_US_Player_SF_Sapper.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Пламегаситель A2
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+* M72A3 LAW
+** 1&times; Реактивная граната М72А3 HEAT 66 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+* 5&times; Блочный подрывной заряд M112
+* 5&times; Противопехотная мина M14
+|
+* Панама
+* Куртка BDU
+* Брюки BDU
+* Ботинки для джунглей
+* Средний рюкзак ALICE
+* ALICE (стандарт)
+* Перчатки пилота
+* Гаечный ключ
+* Подрывная машинка М34
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sf-sharpshooter"></span>
+==== Снайпер спецназа ====
+
+Роль штурмового спецназа для наблюдения и прицельного огня по удалённым целям.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Снайпер спецназа
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sharpshooter.et|Campaign_US_Player_SF_Sharpshooter.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2 (камуфляж)
+** Пламегаситель A2
+** Прицел 4×20, устанавливаемый на рукоятку для переноски (оливковый)
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Вязаная шапка (черная)
+* Куртка BDU
+* Брюки BDU
+* Ботинки для джунглей
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sf-squad-leader"></span>
+==== Командир спецназа ====
+
+Готовый командирский комплект штурмового спецназа. Выбор комплекта и назначение игрока командиром отряда рассматриваются отдельно.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Командир спецназа
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_SL.et|Campaign_US_Player_SF_SL.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Пламегаситель A2
+** M203
+*** 1&times; Граната М433 HEDP 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M856_Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм (трасс.)}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* M18 (зел.)
+* M18 (красн.)
+* Красная сигнальная ракета M662, 40 мм
+* Зеленая сигнальная ракета M661, 40 мм
+* 2&times; Белая сигнальная ракета M583A1, 40 мм
+* 11&times; Граната М433 HEDP 40 мм
+|
+* Кепи
+* Куртка BDU (с закатанными рукавами)
+* Брюки BDU
+* Ботинки для джунглей
+* ALICE (гренадер)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sfr-rifleman"></span>
+==== Боец спецназа (разведка) ====
+
+Базовая стрелковая роль разведывательного спецназа.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Боец спецназа (разведка)
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Rifleman_S.et|Campaign_US_Player_SF_Rifleman_S.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Глушитель Mark 3 (с камуфляжем)
+** Коллиматорный прицел, устанавливаемый на рукоятку для переноски (камуфляж)
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+* 2&times; Блочный подрывной заряд M112
+|
+* Вязаная шапка (черная)
+* Полевая куртка M65 (тигровые полосы)
+* Штаны M65 (тигровые полосы)
+* Ботинки для джунглей
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sfr-grenadier"></span>
+==== Гранатомётчик спецназа (разведка) ====
+
+Разведывательный вариант роли гранатомётчика спецназа.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Гранатомётчик спецназа (разведка)
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_GL_S.et|Campaign_US_Player_SF_GL_S.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2 (камуфляж)
+** Глушитель Mark 3 (с камуфляжем)
+** M203
+*** 1&times; Граната М433 HEDP 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 3&times; M67
+* 2&times; AN-M8 HC
+* Красная сигнальная ракета M662, 40 мм
+* Зеленая сигнальная ракета M661, 40 мм
+* 2&times; Белая сигнальная ракета M583A1, 40 мм
+* 11&times; Граната М433 HEDP 40 мм
+|
+* Панама (тигровые полосы)
+* Полевая куртка M65 (тигровые полосы, с закатанными рукавами)
+* Штаны M65 (тигровые полосы)
+* Ботинки для джунглей
+* ALICE (гренадер)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sfr-medic"></span>
+==== Врач спецназа (разведка) ====
+
+Медицинская роль разведывательного спецназа для помощи раненым в составе отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Врач спецназа (разведка)
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Medic_S.et|Campaign_US_Player_SF_Medic_S.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Глушитель Mark 3 (с камуфляжем)
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* AN-M8 HC
+|
+* Кепи — оливковая
+* Полевая куртка M65 (тигровые полосы)
+* Штаны M65
+* Ботинки для джунглей
+* Медицинский рюкзак М5
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 8&times; Бинт
+* 7&times; Жгут
+* 7&times; Инъекция морфина
+* 6&times; Физраствор
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sfr-rto"></span>
+==== Радист спецназа (разведка) ====
+
+Разведывательный вариант роли радиста спецназа для передачи сведений и поддержания связи.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Радист спецназа (разведка)
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_RTO_S.et|Campaign_US_Player_SF_RTO_S.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Глушитель Mark 3 (с камуфляжем)
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Вязаная шапка (черная)
+* Полевая куртка M65 (тигровые полосы)
+* Штаны M65
+* Ботинки для джунглей
+* Радиостанция AN/PRC-77
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sfr-sapper"></span>
+==== Сапёр спецназа (разведка) ====
+
+Инженерная роль разведывательного спецназа.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Сапёр спецназа (разведка)
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sapper_S.et|Campaign_US_Player_SF_Sapper_S.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Глушитель Mark 3 (с камуфляжем)
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+* M72A3 LAW
+** 1&times; Реактивная граната М72А3 HEAT 66 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+* 5&times; Блочный подрывной заряд M112
+* 5&times; Противопехотная мина M14
+|
+* Панама — оливковая
+* Полевая куртка M65 (тигровые полосы)
+* Штаны M65
+* Ботинки для джунглей
+* Средний рюкзак ALICE
+* ALICE (стандарт)
+* Перчатки пилота
+* Гаечный ключ
+* Подрывная машинка М34
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sfr-sharpshooter"></span>
+==== Снайпер спецназа (разведка) ====
+
+Разведывательный вариант роли снайпера спецназа для наблюдения и прицельного огня.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Снайпер спецназа (разведка)
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sharpshooter_S.et|Campaign_US_Player_SF_Sharpshooter_S.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* M16A2 (камуфляж)
+** Глушитель Mark 3 (с камуфляжем)
+** Прицел 4×20, устанавливаемый на рукоятку для переноски (камуфляж)
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* 2&times; AN-M8 HC
+|
+* Вязаная шапка (черная)
+* Полевая куртка M65 (тигровые полосы)
+* Штаны M65 (тигровые полосы)
+* Ботинки для джунглей
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+<span id="us-hqc-role-sfr-squad-leader"></span>
+==== Командир спецназа (разведка) ====
+
+Готовый командирский комплект разведывательного спецназа. Выбор комплекта и назначение игрока командиром отряда рассматриваются отдельно.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Название
+! Prefab
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+| Командир спецназа (разведка)
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_SL_S.et|Campaign_US_Player_SF_SL_S.et}}
+|
+'''Оружие и заряженные боеприпасы'''
+* Карабин M16 (камуфляж)
+** Глушитель Mark 3 (с камуфляжем)
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Штык М9
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* M67
+* M18 (зел.)
+* M18 (красн.)
+|
+* Патрульная кепка (тигровые полосы)
+* Полевая куртка M65 (тигровые полосы, с закатанными рукавами)
+* Штаны M65 (тигровые полосы)
+* Ботинки для джунглей
+* ALICE (стандарт)
+* Перчатки пилота
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль М22
+* Наручные часы
+* Радиостанция AN/PRC-68
+* Компас
+* Карта (НАТО)
+* Саперная лопатка M1967
+* Фонарик
+* 2&times; Фляжка
+|}
+
+== Legacy ==
+
+{{Wiki|TODO}}
+<!-- Проверить роли игроков и штатные комплекты в Legacy; описать подтверждённые отличия от HQC. -->
+
+== Источники ==
+
+<references />
+
+* {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|Руководство HQ Commander}}.
+* {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|Список изменений обновления 1.8}}.
+
+[[Category:Arma Reforger/Content]]
