@@ -4,6 +4,8 @@
 
 '''US Army AI groups in Conflict''' describes the composition, tasks and features of US Army AI groups in ''Arma Reforger''. For player squads, see {{Link|Arma Reforger:Conflict/Factions/US#Player squads|US Army in Conflict}}.
 
+For recruitment requirements, controls, limits and removing soldiers in HQC and Legacy, see {{Link|Arma Reforger:Conflict/Factions#Recruiting AI (HQC and Legacy)|Recruiting AI}}.
+
 {{TOC|subtoc
 |title= Contents
 |content=
@@ -188,7 +190,7 @@ This section covers the standard '''Everon and Arland Legacy''' configuration in
 
 === Construction groups and differences from HQC ===
 
-The Legacy US faction registers the same '''11 construction-group templates''' as HQC. Their personnel, weapons and equipment are the same, so the {{Link|#AI groups|HQC group tables}} also describes their configured composition.
+The Legacy US faction registers the same '''11 construction-group templates''' as HQC. Their personnel, weapons and equipment are the same, so the {{Link|#AI groups|HQC group tables}} also describe their configured composition.
 
 {| class="wikitable"
 ! Mechanic

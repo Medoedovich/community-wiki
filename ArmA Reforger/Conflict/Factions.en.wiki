@@ -9,6 +9,7 @@
 * {{Link|#Factions, squads and roles|Factions, squads and roles}}
 ** {{Link|#HQC|HQC}}
 *** {{Link|#Starting squads|Starting squads}}
+** {{Link|#Recruiting AI (HQC and Legacy)|Recruiting AI (HQC and Legacy)}}
 * {{Link|#US Army|US Army}}
 * {{Link|#Soviet Army (USSR)|Soviet Army (USSR)}}
 * {{Link|#FIA|FIA}}
@@ -18,7 +19,7 @@
 
 == Scope and version ==
 
-These articles describe the standard HQC configuration in '''Arma Reforger 1.9.0.42'''. Scenario settings and mods can change gameplay rules; saved loadouts can change role equipment.
+These articles describe standard Conflict configurations in '''Arma Reforger 1.9.0.42'''. Each section identifies whether it covers HQC, Legacy or both. Scenario settings and mods can change gameplay rules; saved loadouts can change role equipment.
 
 {{Wiki|TODO}}
 <!-- Record the tested game version, platform, scenario and server settings.
@@ -67,6 +68,59 @@ Configs/Factions/USSR_Campaign.conf, m_aPredefinedGroups, base-game 1.9.0.42. --
 ==== Roles and loadouts ====
 
 The available roles represent preset loadouts rather than a required squad composition. Some loadouts require a certain rank. Selecting a loadout does not automatically appoint the player as squad leader.
+
+=== Recruiting AI (HQC and Legacy) ===
+
+The following describes the shared default recruitment rules in '''Arma Reforger 1.9.0.42''' for HQC and Legacy. Recruiting assigns an existing soldier to a player group. Creating the AI group first is a separate action with its own availability, rank, supply and building requirements. Scenario settings and mods can change these rules; full in-game verification is still pending.
+
+==== Who can recruit ====
+
+Only the '''current leader of the player group''' can recruit and remove AI. The player must be alive and conscious. Selecting an Officer or Squad Leader loadout does not appoint the player as group leader, and becoming faction commander is not required.
+
+The standard '''Recruit''' command has '''no additional rank requirement'''. Rank requirements for constructing Living Quarters or spawning an AI group apply to those actions separately.
+
+==== How to recruit ====
+
+# Find an available AI soldier from your own faction. At a base, use soldiers from a recruitable group provided by the appropriate Living Quarters.
+# Approach and point the camera at the individual soldier '''before opening the commanding menu'''.
+# Use '''Open commanding menu''' and select '''Recruit'''. The selected soldier is added individually; repeat for each additional recruit.
+# Use '''Follow me''' or another command to give the recruited soldiers their task.
+
+By default, hold the '''~''' key on PC. On a controller, hold the left shoulder button ('''LB/L1''') and '''D-pad Right'''. If controls have been changed, use the binding assigned to ''Open commanding menu''.
+
+==== Limits and unavailable soldiers ====
+
+* The default limit is '''four recruited AI per player group''' in both HQC and Legacy. It is shared by the group, not granted to every player separately.
+* Recruited AI are counted separately from the group's '''Player limit'''. Filling the player places does not use up the four AI places.
+* The soldier must belong to the '''same faction''' and be marked as recruitable. A soldier already recruited by another player group cannot be taken from it.
+* Some scenario units cannot be recruited. For US groups, this includes the {{Link|Arma Reforger:Conflict/Factions/US/AI_groups#Faction commander groups|defender Fire Team and Logistics Team drivers}}.
+* Recruit and removal use the direct commanding menu while targeting a soldier; these commands are not offered in the map commanding menu.
+
+==== Removing and replacing recruits ====
+
+As group leader, point at one of your recruited soldiers, open the commanding menu and select '''Remove from group'''. This removes that individual from the group's recruited AI and frees a place for another recruit. A removed soldier can be recruited again if the normal eligibility checks still pass.
+
+HQC and Legacy use the same recruitment and removal commands and the same default four-AI limit. The faction commander’s ability to create and manage groups in HQC is separate from a player group leader recruiting individual soldiers. For US group availability and Legacy differences, see {{Link|Arma Reforger:Conflict/Factions/US/AI_groups|US Army AI groups}}.
+
+<!-- Recruitment audit, 1.9.0.42:
+GameMode_Campaign.et and GameMode_CampaignHQC.et share Configs/Commanding/Commands.conf,
+m_iMaxAIPerGroup=4 and CommandingMenuActionConfigPairs.conf in the player controller.
+recruitAI/removeAI omit m_eRequiredRank, so SCR_BaseRadialCommand defaults to INVALID.
+SCR_BaseGroupCommand defaults: m_bShowToLeader=1, m_bShowToMember=0, m_bShowOnMap=0,
+m_bUsableWhileDead=0, m_bUsableWhileUncouscious=0.
+SCR_RecruitAIGroupCommand.CanBeShown/CanBeExecuted checks current group leadership,
+same faction, IsRecruitable, IsRecruited/IsAICharacterInAnyGroup and the slave-group AI count.
+RPC_AskAddAIAgent and RPC_AskRemoveAIAgent in SCR_PlayerControllerGroupComponent
+also require group.IsPlayerLeader(playerID); each operation handles one character.
+SCR_AIGroup.IsFull uses m_aPlayerIDs.Count, not the recruited slave-group count.
+SCR_RemoveAIGroupCommand -> RemoveAiFromSlaveGroup -> SetRecruited(false) / list removal.
+Field Manual FM_Commanding.conf and localization keys Commanding_Text_01/02 describe
+approaching a soldier and using the commanding menu for recruitment and removal.
+Default OpenCommandMenu in chimeraInputCommon.conf: hold KC_GRAVE, or left shoulder + D-pad Right.
+No numerical recruitment distance is claimed: targeting uses CameraBase.GetCursorTarget,
+whose raycast implementation is native. Live controls, rank-free recruitment, cap updates,
+removal/re-recruitment and authority changes after death/disconnection remain to be tested.
+-->
 
 == US Army ==
 
