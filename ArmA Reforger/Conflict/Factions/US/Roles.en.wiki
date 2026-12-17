@@ -17,7 +17,7 @@
 
 === Player roles ===
 
-For shared table conventions and version scope, see {{Link|Arma Reforger:Conflict/Factions#Reading the tables|Factions in Conflict}}.
+The ''Prefab'' links open the character in Arma Reforger Tools.
 
 <!-- Inventory tables: resolved from the campaign character prefabs for 1.9.0.42, including
 inherited loadouts, equipped attachment slots and items carried inside load-bearing equipment.
@@ -1840,6 +1840,8 @@ The Special Forces Recon squad's leader loadout. Selecting this loadout and bein
 == References ==
 
 <references />
+
+* {{Link|Arma Reforger:Assets|Assets}}.
 
 * {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}}.
 * {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|1.8 update changelog}}.

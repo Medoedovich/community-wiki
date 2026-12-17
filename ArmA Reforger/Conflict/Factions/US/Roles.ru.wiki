@@ -17,7 +17,7 @@
 
 === Роли игроков ===
 
-Общие пояснения к таблицам и область описания находятся в статье {{Link|Arma Reforger:Conflict/Factions#Как читать таблицы|Фракции в Conflict}}.
+Ссылки ''Prefab'' открывают персонажа в Arma Reforger Tools.
 
 <!-- Состав получен по prefab персонажей кампании 1.9.0.42 с учётом наследования,
 экипированных предметов и содержимого разгрузочных систем. Отключённые слоты исключены.
@@ -1840,6 +1840,8 @@ SF Recon (6 запасных без трассеров). Эти различия
 == Источники ==
 
 <references />
+
+* {{Link|Arma Reforger:Assets|Assets}}.
 
 * {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|Руководство HQ Commander}}.
 * {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|Список изменений обновления 1.8}}.

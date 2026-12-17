@@ -24,16 +24,9 @@ Detailed preset loadouts are listed on {{Link|Arma Reforger:Conflict/Factions/US
 
 ==== Player squads ====
 
-For shared squad-creation rules and role selection, see {{Link|Arma Reforger:Conflict/Factions#HQC|HQC squad and role rules}}.
+For starting squads, group-creation rules and role selection, see {{Link|Arma Reforger:Conflict/Factions#HQC|shared HQC rules}}.
 
-'''The following groups are created when the scenario starts:'''
-# Commander
-# Reserves
-# Assault
-# Recon
-# Anti-Tank
-# Engineer
-# Transport
+An empty creation-requirement cell means that no additional rank is required.
 
 {| class="wikitable"
 ! No.
