@@ -10,6 +10,7 @@
 *** {{Link|#Кто может нанимать|Кто может нанимать}}
 *** {{Link|#Как нанять бойца|Как нанять бойца}}
 *** {{Link|#Ограничения и недоступные бойцы|Ограничения и недоступные бойцы}}
+*** {{Link|#Список отряда и карта|Список отряда и карта}}
 *** {{Link|#Удаление и замена бойцов|Удаление и замена бойцов}}
 * {{Link|#Legacy|Legacy}}
 * {{Link|#Источники|Источники}}
@@ -43,6 +44,18 @@
 * Боец должен быть '''той же фракции''' и доступен для найма. Уже нанятого чужим отрядом бойца забрать нельзя.
 * Сценарий может запрещать найм отдельных бойцов. Для США это, в частности, {{Link|Arma Reforger:Conflict/Factions/US/AI_groups#Отряды командира стороны|огневая группа защитников и водители Logistics Team}}.
 * Найм и удаление выполняются через прямое меню приказов при наведении на бойца; в меню командования на карте этих команд нет.
+
+==== Список отряда и карта ====
+
+{{Feature|important|2=В штатном интерфейсе игрока HQC нанятые боты не отображаются в списке игроков отряда.<ref name="recruited-ai-roster">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupTileButton.c#L677-L697|Заполнение списка отряда}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/DeployMenu/SCR_FactionPlayerList.c#L274-L302|Список игроков группы}}.</ref> Обычные индивидуальные маркеры членов отряда на карте для них также не создаются.<ref name="recruited-ai-map">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Map/Markers/Config/SCR_MapMarkerEntrySquadMember.c#L27-L47|Маркеры членов отряда по ID игрока}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Map/Markers/Objects/SCR_MapMarkerSquadMember.c#L79-L98|Определение цели маркера}}.</ref> Отсутствие в этих интерфейсах не означает, что найм не состоялся. Чтобы подтвердить принадлежность бойца своему отряду, наведитесь на него и проверьте доступность '''Убрать из группы (Remove from group)''' либо отдайте приказ '''За мной (Follow me)''' и проследите за его выполнением.}}
+
+<!-- UI visibility verified against installed 1.9.0.42 scripts and the exact matching
+public Script-Diff snapshot 47ce41bfdd4507030ba3eb34f33b0539c5adef20.
+SCR_GroupTileButton.RefreshPlayers uses player IDs; ShowAIsInGroup is commented out.
+SCR_GroupPlayerList.UpdatePlayerList also uses GetPlayerIDs. SQUAD_MEMBER markers
+are created on player-spawn events and track GetPlayerControlledEntity(playerID).
+This documents the normal player roster / individual player markers, not every map overlay.
+A live UI / screenshot check remains pending. -->
 
 ==== Удаление и замена бойцов ====
 
