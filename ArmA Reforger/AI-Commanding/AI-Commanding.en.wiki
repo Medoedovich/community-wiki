@@ -12,6 +12,7 @@
 *** {{Link|#Limits and unavailable soldiers|Limits and unavailable soldiers}}
 *** {{Link|#Squad list and map|Squad list and map}}
 *** {{Link|#Removing and replacing recruits|Removing and replacing recruits}}
+** {{Link|#Modding notes|Modding notes}}
 * {{Link|#Legacy|Legacy}}
 * {{Link|#References|References}}
 }}
@@ -49,6 +50,8 @@ By default, hold the '''~''' key on PC. On a controller, hold the left shoulder 
 
 {{Feature|important|2=In the standard HQC player interface, recruited AI do not appear in the squad player list.<ref name="recruited-ai-roster">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupTileButton.c#L677-L697|Squad roster population}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/DeployMenu/SCR_FactionPlayerList.c#L274-L302|Group player list}}.</ref> They also do not receive the normal individual squad-member map markers.<ref name="recruited-ai-map">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Map/Markers/Config/SCR_MapMarkerEntrySquadMember.c#L27-L47|Player-based squad-member markers}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Map/Markers/Objects/SCR_MapMarkerSquadMember.c#L79-L98|Marker target lookup}}.</ref> Their absence from these displays does not mean recruitment failed. To confirm that a soldier belongs to your group, target them and check for '''Remove from group''', or issue '''Follow me''' and observe their response.}}
 
+The faction commander's '''Logistics''' map uses separate icons for AI logistics groups. Each icon represents a transport group, with its position normally taken from the group leader; it does not show every driver as an individual squad-member marker.<ref name="ai-logistics-map">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Conflict/SCR_MapUITransportUnit.c#L1-L48|Logistics group map icon}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/SuppliesTransportSystem/SCR_TransportUnitComponent.c#L690-L719|Transport group map position}}.</ref>
+
 <!-- UI visibility verified against installed 1.9.0.42 scripts and the exact matching
 public Script-Diff snapshot 47ce41bfdd4507030ba3eb34f33b0539c5adef20.
 SCR_GroupTileButton.RefreshPlayers uses player IDs; ShowAIsInGroup is commented out.
@@ -83,6 +86,12 @@ whose raycast implementation is native. Live controls, rank-free recruitment, ca
 removal/re-recruitment and authority changes after death/disconnection remain to be tested.
 Legacy applicability is withheld pending completion of the separate research.
 -->
+
+=== Modding notes ===
+
+<code>SCR_GroupTileButton.ShowAIsInGroup()</code> already builds AI rows from <code>group.GetSlave().GetAIMembers()</code>.<ref name="ai-roster-hook">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupTileButton.c#L1315-L1368|Existing AI roster function}}.</ref> Its call in <code>RefreshPlayers()</code> is commented out with a note about AI-group replication problems.<ref name="recruited-ai-roster" /> A mod can use this hook as an experimental starting point, with client data availability and list refreshes requiring validation. <code>SCR_GroupPlayerList.UpdatePlayerList()</code> builds a separate player-ID list and needs its own AI-row handling.<ref name="recruited-ai-roster" />
+
+For map icons, the Logistics implementation provides a useful reference: <code>SCR_MapUITransportUnit</code> reads a group position replicated by the server, including when its soldiers are not streamed to the client.<ref name="ai-logistics-position">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/SuppliesTransportSystem/SCR_TransportUnitComponent.c#L51-L54|Replicated logistics map position}}.</ref> Showing individual recruits requires their own entity-based icons and position updates. These notes identify implementation points; a working multiplayer modification has not been tested.
 
 == Legacy ==
 

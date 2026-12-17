@@ -12,6 +12,7 @@
 *** {{Link|#Ограничения и недоступные бойцы|Ограничения и недоступные бойцы}}
 *** {{Link|#Список отряда и карта|Список отряда и карта}}
 *** {{Link|#Удаление и замена бойцов|Удаление и замена бойцов}}
+** {{Link|#Заметки для моддеров|Заметки для моддеров}}
 * {{Link|#Legacy|Legacy}}
 * {{Link|#Источники|Источники}}
 }}
@@ -49,6 +50,8 @@
 
 {{Feature|important|2=В штатном интерфейсе игрока HQC нанятые боты не отображаются в списке игроков отряда.<ref name="recruited-ai-roster">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupTileButton.c#L677-L697|Заполнение списка отряда}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/DeployMenu/SCR_FactionPlayerList.c#L274-L302|Список игроков группы}}.</ref> Обычные индивидуальные маркеры членов отряда на карте для них также не создаются.<ref name="recruited-ai-map">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Map/Markers/Config/SCR_MapMarkerEntrySquadMember.c#L27-L47|Маркеры членов отряда по ID игрока}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Map/Markers/Objects/SCR_MapMarkerSquadMember.c#L79-L98|Определение цели маркера}}.</ref> Отсутствие в этих интерфейсах не означает, что найм не состоялся. Чтобы подтвердить принадлежность бойца своему отряду, наведитесь на него и проверьте доступность '''Убрать из группы (Remove from group)''' либо отдайте приказ '''За мной (Follow me)''' и проследите за его выполнением.}}
 
+Карта '''Логистика''' командующего фракции использует отдельные значки групп ИИ-логистов. Каждый значок обозначает транспортную группу, а его позиция обычно берётся у её командира; отдельного маркера члена отряда для каждого водителя здесь нет.<ref name="ai-logistics-map">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Conflict/SCR_MapUITransportUnit.c#L1-L48|Значок группы логистов на карте}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/SuppliesTransportSystem/SCR_TransportUnitComponent.c#L690-L719|Позиция транспортной группы на карте}}.</ref>
+
 <!-- UI visibility verified against installed 1.9.0.42 scripts and the exact matching
 public Script-Diff snapshot 47ce41bfdd4507030ba3eb34f33b0539c5adef20.
 SCR_GroupTileButton.RefreshPlayers uses player IDs; ShowAIsInGroup is commented out.
@@ -80,6 +83,12 @@ OpenCommandMenu в chimeraInputCommon.conf: удержание KC_GRAVE или �
 повторный найм и смену полномочий после смерти/отключения командира.
 Применимость к Legacy не публикуется до завершения отдельного исследования.
 -->
+
+=== Заметки для моддеров ===
+
+В <code>SCR_GroupTileButton.ShowAIsInGroup()</code> уже есть создание строк ИИ из <code>group.GetSlave().GetAIMembers()</code>.<ref name="ai-roster-hook">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupTileButton.c#L1315-L1368|Существующая функция списка ИИ}}.</ref> Её вызов в <code>RefreshPlayers()</code> закомментирован с пояснением о проблемах репликации групп ИИ.<ref name="recruited-ai-roster" /> В моде это можно использовать как экспериментальную точку входа, проверив доступность данных на клиенте и обновление списка. <code>SCR_GroupPlayerList.UpdatePlayerList()</code> строит отдельный список по ID игроков, поэтому для него потребуется собственное добавление строк ИИ.<ref name="recruited-ai-roster" />
+
+Образцом для маркеров может служить Логистика: <code>SCR_MapUITransportUnit</code> читает позицию группы, которую сервер реплицирует, в том числе когда её бойцы не загружены на клиенте.<ref name="ai-logistics-position">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/SuppliesTransportSystem/SCR_TransportUnitComponent.c#L51-L54|Репликация позиции для карты Логистика}}.</ref> Для отдельных нанятых бойцов нужны собственные значки, привязанные к персонажам, и обновление их координат. Здесь указаны точки реализации; работа готовой модификации в сетевой игре ещё не проверена.
 
 == Legacy ==
 
