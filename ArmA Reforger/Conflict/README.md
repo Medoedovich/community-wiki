@@ -7,12 +7,14 @@
 - Общая статья: [English](Factions.en.wiki), [Русский](Factions.ru.wiki).
 - Армия США: [English](Factions/US.en.wiki), [Русский](Factions/US.ru.wiki).
 - Роли армии США: [English](Factions/US/Roles.en.wiki), [Русский](Factions/US/Roles.ru.wiki).
+- Группы ИИ армии США: [English](Factions/US/AI-groups.en.wiki), [Русский](Factions/US/AI-groups.ru.wiki).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
 - [Статья Community Wiki](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions).
 - Страница US: [Arma Reforger:Conflict/Factions/US](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/US).
 - Адрес новой страницы Roles: [Arma Reforger:Conflict/Factions/US/Roles](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/US/Roles).
+- Адрес новой страницы групп ИИ: [Arma Reforger:Conflict/Factions/US/AI groups](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/US/AI_groups).
 
 ## Редакции
 
@@ -34,7 +36,9 @@
 
 **Общая статья Factions** содержит введение, область описания и версию данных, общий для US и USSR список стартовых групп HQC, правила создания отрядов и выбора ролей, ссылку на US, текущие заготовки СССР и FIA и раздел сравнения фракций. Пояснения к оформлению удалённых таблиц здесь не приводятся. Материалы СССР и FIA пока остаются здесь; их можно вынести по тому же образцу позже.
 
-**Страница Factions/US** содержит HQC → Squads and roles: 14 типов отрядов игроков, лимиты и звания, особенности и доступные роли. Ссылки каждой роли ведут на соответствующий раздел страницы Roles. Стартовые группы и общие правила доступны по ссылке на основную статью; сам список здесь не повторяется. Рядом с таблицей поясняется только значение пустой ячейки требований к званию. В AI groups добавлена отдельная нумерованная таблица 11 групп ботов: численность, состав, задачи и особенности. Указаны доступность через малые/большие казармы и ограничения найма. Legacy остаётся заготовкой.
+**Страница Factions/US** содержит HQC → Squads and roles: 14 типов отрядов игроков, лимиты и звания, особенности и доступные роли. Ссылки каждой роли ведут на соответствующий раздел страницы Roles. Стартовые группы и общие правила доступны по ссылке на основную статью; сам список здесь не повторяется. Рядом с таблицей поясняется только значение пустой ячейки требований к званию. Раздел AI groups содержит краткую ссылку на отдельную страницу групп ИИ. Legacy остаётся заготовкой.
+
+**Страница Factions/US/AI groups** содержит нумерованную таблицу 11 групп ботов HQC: численность, состав, задачи и особенности. Здесь же находятся условия доступности через малые/большие казармы, ограничения найма и примечания о непроверенном поведении специалистов. Добавлены оглавление, обратная ссылка на US, источники и заготовка Legacy. Состав и содержание перенесённой таблицы сохранены.
 
 **Страница Factions/US/Roles** начинается со сводной таблицы из 34 строк: No., Name и Prefab. Название каждой роли ведёт к её разделу. В индивидуальных таблицах оставлены четыре столбца: Weapons and ammunition, Equipment, Medical supplies и Other items. Name и Prefab вынесены в сводку. Legacy оставлен отдельной заготовкой; обратная ссылка ведёт к отрядам US.
 
@@ -84,3 +88,8 @@
 3. Обновить Arma Reforger:Conflict/Factions/US исходником [US.en.wiki](Factions/US.en.wiki): ссылка на общий список вместо повторения стартовых отрядов.
 
 Сначала публикуются общие игровые правила, затем страницы, которые на них ссылаются. Короткие пояснения к конкретной таблице остаются рядом с ней. Обновление файлов в GitHub само по себе не изменяет страницы вики.
+
+## Публикация страницы групп ИИ
+
+1. Создать Arma Reforger:Conflict/Factions/US/AI groups из [AI-groups.en.wiki](Factions/US/AI-groups.en.wiki). Summary: `Create a dedicated page for US HQC AI groups`.
+2. Обновить Arma Reforger:Conflict/Factions/US из [US.en.wiki](Factions/US.en.wiki), заменив подробный раздел ссылкой. Summary: `Move AI group details to a dedicated subpage`.
