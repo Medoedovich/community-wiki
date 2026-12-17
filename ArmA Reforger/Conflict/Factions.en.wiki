@@ -2,18 +2,7 @@
 
 '''Factions in Conflict''' covers the US Army, the Soviet Army (USSR) and FIA in ''Arma Reforger''. {{Link|https://reforger.armaplatform.com/news/partisan-update|Update 1.7}} introduced FIA as a playable faction alongside the US and USSR armies.
 
-<!-- Keep the Contents links in sync with the top-level section headings. -->
-{{TOC|subtoc
-|title= Contents
-|content=
-* {{Link|#Scope and version|Scope and version}}
-* {{Link|#Factions, squads and roles|Factions, squads and roles}}
-* {{Link|#US Army|US Army}}
-* {{Link|#Soviet Army (USSR)|Soviet Army (USSR)}}
-* {{Link|#FIA|FIA}}
-* {{Link|#Comparing factions|Comparing factions}}
-* {{Link|#References|References}}
-}}
+__TOC__
 
 == Scope and version ==
 
