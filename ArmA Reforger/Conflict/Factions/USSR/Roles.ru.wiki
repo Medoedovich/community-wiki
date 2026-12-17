@@ -1,0 +1,1862 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions/USSR|← Советская армия в Conflict}}
+
+'''Роли советской армии (СССР) в Conflict''' — роли игроков и готовые комплекты советской армии в ''Arma Reforger''. Типы отрядов и доступные роли описаны на странице {{Link|Arma Reforger:Conflict/Factions/USSR#Отряды игроков|Советская армия в Conflict}}. Общие правила находятся в {{Link|Arma Reforger:Conflict/Factions#HQC|Фракции в Conflict}}.
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Роли игроков|Роли игроков}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Роли игроков ===
+
+Таблицы описывают штатные комплекты '''Arma Reforger 1.9.0.42'''. Настройки сценария, моды и сохранённые комплекты могут менять состав. Вложенные под оружием магазины, ленты и выстрелы установлены или заряжены в него; запасные указаны отдельно. Ссылки магазинов сохраняют точный prefab даже при совпадающем игровом названии. Ссылки ''Prefab'' открывают персонажа в Arma Reforger Tools через протокол <code>enfusion://</code>. Общий каталог: {{Link|Arma Reforger:Assets|Assets}}.
+
+<!-- Resolved inherited USSR campaign player prefabs, including clothing storage and attachments.
+35 unique selected roles from effective CampaignFactionManager presets, not every registered loadout.
+Campaign_USSR_Player_AT exists in the loadout manager but is not selected by these HQC presets.
+Other items: B8 Binoculars, Wristwatch, R-148 Radio, Adrianov Compass, Map (Soviet),
+MPL-50 Entrenching Tool, Flashlight, any additional items, Canteen last.
+MagazineTemplate / AmmoTemplate resolved with inheritance; exact spare prefab identity retained.
+No per-bullet breakdown. Counts describe configured containers; live magazine/chamber split pending.
+Disabled slots and duplicate requests for already populated equipment slots are excluded.
+Static data audit only; no complete live spawn verification. -->
+
+'''Доступные роли: 35'''
+
+{| class="wikitable" style="width: 100%"
+! №
+! Название
+! Prefab
+|-
+| 1
+| {{Link|#ussr-hqc-role-officer|Офицер}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_Officer.et|Campaign_USSR_Player_Officer.et}}
+|-
+| 2
+| {{Link|#ussr-hqc-role-rifleman|Стрелок}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_Rifleman.et|Campaign_USSR_Player_Rifleman.et}}
+|-
+| 3
+| {{Link|#ussr-hqc-role-driver|Водитель}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_Driver.et|Campaign_USSR_Player_Driver.et}}
+|-
+| 4
+| {{Link|#ussr-hqc-role-grenadier|Гренадер}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_GL.et|Campaign_USSR_Player_GL.et}}
+|-
+| 5
+| {{Link|#ussr-hqc-role-automatic-rifleman|Стрелок-пулеметчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_AR.et|Campaign_USSR_Player_AR.et}}
+|-
+| 6
+| {{Link|#ussr-hqc-role-rto|Связист}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_RTO.et|Campaign_USSR_Player_RTO.et}}
+|-
+| 7
+| {{Link|#ussr-hqc-role-sharpshooter|Пехотный снайпер}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_Sharpshooter.et|Campaign_USSR_Player_Sharpshooter.et}}
+|-
+| 8
+| {{Link|#ussr-hqc-role-combat-medic|Боевой медик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_CombatMedic.et|Campaign_USSR_Player_CombatMedic.et}}
+|-
+| 9
+| {{Link|#ussr-hqc-role-scout-sharpshooter|Снайпер-разведчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/KLMK/Campaign_USSR_Player_Sharpshooter_KLMK.et|Campaign_USSR_Player_Sharpshooter_KLMK.et}}
+|-
+| 10
+| {{Link|#ussr-hqc-role-scout-rto|Радист-разведчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/KLMK/Campaign_USSR_Player_Scout_RTO.et|Campaign_USSR_Player_Scout_RTO.et}}
+|-
+| 11
+| {{Link|#ussr-hqc-role-scout|Разведчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/KLMK/Campaign_USSR_Player_Scout.et|Campaign_USSR_Player_Scout.et}}
+|-
+| 12
+| {{Link|#ussr-hqc-role-light-at|Легкий бронебойщик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_LAT.et|Campaign_USSR_Player_LAT.et}}
+|-
+| 13
+| {{Link|#ussr-hqc-role-sapper|Сапер}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_Sapper.et|Campaign_USSR_Player_Sapper.et}}
+|-
+| 14
+| {{Link|#ussr-hqc-role-machine-gunner|Пулеметчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_MG.et|Campaign_USSR_Player_MG.et}}
+|-
+| 15
+| {{Link|#ussr-hqc-role-machine-gunner-assistant|Помощник пулеметчика}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_AMG.et|Campaign_USSR_Player_AMG.et}}
+|-
+| 16
+| {{Link|#ussr-hqc-role-medic|Врач}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_Medic.et|Campaign_USSR_Player_Medic.et}}
+|-
+| 17
+| {{Link|#ussr-hqc-role-helicopter-pilot|Пилот вертолета}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_HeliPilot.et|Campaign_USSR_Player_HeliPilot.et}}
+|-
+| 18
+| {{Link|#ussr-hqc-role-helicopter-crew|Экипаж вертолета}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_HeliCrew.et|Campaign_USSR_Player_HeliCrew.et}}
+|-
+| 19
+| {{Link|#ussr-hqc-role-crewman|Член экипажа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_Crew.et|Campaign_USSR_Player_Crew.et}}
+|-
+| 20
+| {{Link|#ussr-hqc-role-mortar-operator|Минометчик}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Regular/Campaign_USSR_Player_MortarCrew.et|Campaign_USSR_Player_MortarCrew.et}}
+|-
+| 21
+| {{Link|#ussr-hqc-role-sf-rifleman|Спецназ}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Campaign_USSR_Player_SF_Rifleman.et|Campaign_USSR_Player_SF_Rifleman.et}}
+|-
+| 22
+| {{Link|#ussr-hqc-role-sf-grenadier|Гранатометчик спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Campaign_USSR_Player_SF_GL.et|Campaign_USSR_Player_SF_GL.et}}
+|-
+| 23
+| {{Link|#ussr-hqc-role-sf-machine-gunner|Пулеметчик спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Campaign_USSR_Player_SF_LMG.et|Campaign_USSR_Player_SF_LMG.et}}
+|-
+| 24
+| {{Link|#ussr-hqc-role-sf-rto|Радист спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Campaign_USSR_Player_SF_RTO.et|Campaign_USSR_Player_SF_RTO.et}}
+|-
+| 25
+| {{Link|#ussr-hqc-role-sf-sharpshooter|Снайпер спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Campaign_USSR_Player_SF_Sharpshooter.et|Campaign_USSR_Player_SF_Sharpshooter.et}}
+|-
+| 26
+| {{Link|#ussr-hqc-role-sf-medic|Врач спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Campaign_USSR_Player_SF_Medic.et|Campaign_USSR_Player_SF_Medic.et}}
+|-
+| 27
+| {{Link|#ussr-hqc-role-sf-sapper|Сапер спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Campaign_USSR_Player_SF_Sapper.et|Campaign_USSR_Player_SF_Sapper.et}}
+|-
+| 28
+| {{Link|#ussr-hqc-role-sf-squad-leader|Командир спецназа}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Campaign_USSR_Player_SF_SL.et|Campaign_USSR_Player_SF_SL.et}}
+|-
+| 29
+| {{Link|#ussr-hqc-role-sfr-rifleman|Боец спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Suppressed/Campaign_USSR_Player_SF_Rifleman_S.et|Campaign_USSR_Player_SF_Rifleman_S.et}}
+|-
+| 30
+| {{Link|#ussr-hqc-role-sfr-grenadier|Гранатометчик спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Suppressed/Campaign_USSR_Player_SF_GL_S.et|Campaign_USSR_Player_SF_GL_S.et}}
+|-
+| 31
+| {{Link|#ussr-hqc-role-sfr-rto|Радист спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Suppressed/Campaign_USSR_Player_SF_RTO_S.et|Campaign_USSR_Player_SF_RTO_S.et}}
+|-
+| 32
+| {{Link|#ussr-hqc-role-sfr-sharpshooter|Снайпер спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Suppressed/Campaign_USSR_Player_SF_Sharpshooter_S.et|Campaign_USSR_Player_SF_Sharpshooter_S.et}}
+|-
+| 33
+| {{Link|#ussr-hqc-role-sfr-medic|Врач спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Suppressed/Campaign_USSR_Player_SF_Medic_S.et|Campaign_USSR_Player_SF_Medic_S.et}}
+|-
+| 34
+| {{Link|#ussr-hqc-role-sfr-sapper|Сапер спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Suppressed/Campaign_USSR_Player_SF_Sapper_S.et|Campaign_USSR_Player_SF_Sapper_S.et}}
+|-
+| 35
+| {{Link|#ussr-hqc-role-sfr-squad-leader|Командир спецназа (разведка)}}
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/OPFOR/USSR_Army/Spetsnaz/Suppressed/Campaign_USSR_Player_SF_SL_S.et|Campaign_USSR_Player_SF_SL_S.et}}
+|}
+
+<span id="ussr-hqc-role-officer"></span>
+==== Офицер ====
+
+Готовый комплект группы командующего фракцией. Порядок назначения и возможности командующего описаны в руководстве {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander}}.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+|
+* Фуражка офицера
+* Куртка М88 (с закатанными рукавами)
+* Брюки М88
+* Армейские ботинки (советские)
+* Разгрузка — офицер
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-rifleman"></span>
+==== Стрелок ====
+
+Базовая стрелковая роль для наступления, обороны и выполнения общих боевых задач.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 2&times; Сигнальная ракета (бел.)
+* 6Х4 (штык)
+* 2&times; РДГ-2
+* РГД-5
+|
+* Шлем СШ-68
+* Куртка М88
+* Жилет 6Б2
+* Брюки М88
+* Армейские ботинки (советские)
+* Лифчик
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-driver"></span>
+==== Водитель ====
+
+Роль для перевозки игроков и припасов. В транспортном отряде предусмотрен бонус скорости погрузки и выгрузки припасов.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* АКС-74У
+** Пламегаситель 6П26
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 2&times; Сигнальная ракета (бел.)
+|
+* Кепи М88
+* Куртка М88 (с закатанными рукавами)
+* Брюки М88
+* Армейские ботинки (советские)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* 2&times; Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+|}
+
+<span id="ussr-hqc-role-grenadier"></span>
+==== Гренадер ====
+
+Стрелковая роль с подствольным гранатомётом для огневой поддержки отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** ГП-25
+*** 1&times; Осколочная граната ВОГ-25 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 2&times; Сигнальная ракета (бел.)
+* 6Х4 (штык)
+* 2&times; РДГ-2
+* 3&times; РГД-5
+* 2&times; 40 мм световая граната ВН-40ОП (белая)
+* 7&times; Осколочная граната ВОГ-25 40 мм
+|
+* Шлем СШ-68 (сетка)
+* Куртка М88 (с закатанными рукавами)
+* Жилет 6Б2
+* Брюки М88
+* Армейские ботинки (советские)
+* Лифчик (гренадер)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-automatic-rifleman"></span>
+==== Стрелок-пулеметчик ====
+
+Роль с ручным пулемётом для подавления противника и поддержки перемещения своего отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* РПК-74
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_RPK_45rnd_4Ball_1Tracer.et|Магазин для РПК-74, 45 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 8&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_RPK_45rnd_4Ball_1Tracer.et|Магазин для РПК-74, 45 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+* РДГ-2
+|
+* Шлем СШ-68 (сетка)
+* Куртка М88
+* Жилет 6Б2
+* Брюки М88
+* Армейские ботинки (советские)
+* Разгрузка (стрелок-пулеметчик)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-rto"></span>
+==== Связист ====
+
+Роль для поддержания радиосвязи отряда с другими подразделениями и командованием.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+* 2&times; РДГ-2
+* РГД-5
+|
+* Шлем СШ-68 (камуфляжный)
+* Куртка М88
+* Брюки М88
+* Армейские ботинки (советские)
+* Радиостанция Р-107М
+* Разгрузка (стандарт)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sharpshooter"></span>
+==== Пехотный снайпер ====
+
+Роль для наблюдения и прицельного огня по удалённым целям.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* СВД
+** Прицел ПСО-1
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_Sniper.et|Магазин СВД, 10 снайпер. патр., 7,62×54 мм R}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_Sniper.et|Магазин СВД, 10 снайпер. патр., 7,62×54 мм R}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+* 2&times; РДГ-2
+* РГД-5
+|
+* Шлем СШ-68 (сетка)
+* Куртка М88
+* Жилет 6Б2
+* Брюки М88
+* Армейские ботинки (советские)
+* Разгрузка (пехотный снайпер)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-combat-medic"></span>
+==== Боевой медик ====
+
+Медицинская роль штурмового отряда для помощи раненым во время совместных боевых действий.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+|
+* Шлем СШ-68
+* Куртка М88
+* Брюки М88
+* Армейские ботинки (советские)
+* Мед. сумка (советсткая)
+* Разгрузка (врач)
+|
+* 8&times; Бинт
+* 7&times; Жгут
+* 7&times; Инъекция морфина
+* 3&times; Физраствор
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-scout-sharpshooter"></span>
+==== Снайпер-разведчик ====
+
+Роль разведывательного отряда для прицельного огня: СВД и обмундирование КЛМК.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* СВД
+** Прицел ПСО-1
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_Sniper.et|Магазин СВД, 10 снайпер. патр., 7,62×54 мм R}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_Sniper.et|Магазин СВД, 10 снайпер. патр., 7,62×54 мм R}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+* 2&times; РДГ-2
+* РГД-5
+|
+* Шлем СШ-68 (КЛМК, сетка)
+* Комбинезон КЛМК
+* Жилет 6Б2
+* Армейские ботинки (советские)
+* Разгрузка (пехотный снайпер)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-scout-rto"></span>
+==== Радист-разведчик ====
+
+Разведывательная роль для наблюдения и поддержания радиосвязи с командованием и огневыми подразделениями.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+|
+* Шлем СШ-68 (КЛМК, сетка)
+* Комбинезон КЛМК
+* Армейские ботинки (советские)
+* Радиостанция Р-107М
+* Лифчик
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-scout"></span>
+==== Разведчик ====
+
+Роль для наблюдения, поиска противника и передачи разведывательных сведений.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+|
+* Шлем СШ-68 (КЛМК)
+* Комбинезон КЛМК
+* Армейские ботинки (советские)
+* Лифчик
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-light-at"></span>
+==== Легкий бронебойщик ====
+
+Стрелковая роль с лёгким противотанковым вооружением для борьбы с техникой и поддержки пехоты.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+* РПГ-22
+** 1&times; Реактивная граната РПГ-22 HEAT, 72,5 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 2&times; Сигнальная ракета (бел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+|
+* Шлем СШ-68 (сетка)
+* Куртка М88
+* Жилет 6Б2
+* Брюки М88
+* Армейские ботинки (советские)
+* Лифчик
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sapper"></span>
+==== Сапер ====
+
+Инженерная роль для строительства, разборки сооружений и выполнения инженерных задач. Предусмотрены бонусы скорости профильных строительных действий и ремонта.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 2&times; Сигнальная ракета (бел.)
+* 6Х4 (штык)
+* 2&times; РДГ-2
+* РГД-5
+* 5&times; Тротиловая шашка, 400 г
+|
+* Шлем СШ-68
+* Куртка М88
+* Жилет 6Б2
+* Брюки М88
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+* Лифчик
+* Гаечный ключ
+* Детонатор КПМ-3У1
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-machine-gunner"></span>
+==== Пулеметчик ====
+
+Роль пулемётного отряда для продолжительной огневой поддержки и подавления противника.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПКМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_4Ball_1Tracer.et|100 патр., лента для ПК, 7,62×54 мм R}}
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_4Ball_1Tracer.et|100 патр., лента для ПК, 7,62×54 мм R}}
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+* РДГ-2
+|
+* Шлем СШ-68
+* Куртка М88
+* Жилет 6Б2
+* Брюки М88
+* Армейские ботинки (советские)
+* Разгрузка (пулеметчик)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-machine-gunner-assistant"></span>
+==== Помощник пулеметчика ====
+
+Вспомогательная роль пулемётного отряда для снабжения пулемётчика боеприпасами, наблюдения и прикрытия.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x54_PK_100rnd_4Ball_1Tracer.et|100 патр., лента для ПК, 7,62×54 мм R}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+* 2&times; РДГ-2
+* РГД-5
+|
+* Шлем СШ-68 (сетка)
+* Куртка М88 (с закатанными рукавами)
+* Брюки М88
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+* Разгрузка (стандарт)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-medic"></span>
+==== Врач ====
+
+Штатная роль медицинского отряда для лечения и помощи раненым. Отличается от готового комплекта «Боевой медик» штурмового отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+* РДГ-2
+|
+* Шлем СШ-68
+* Куртка М88
+* Брюки М88
+* Армейские ботинки (советские)
+* Мед. сумка (советсткая)
+* Разгрузка (врач)
+|
+* 4&times; Бинт
+* 2&times; Жгут
+* 2&times; Инъекция морфина
+* Аптечка
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-helicopter-pilot"></span>
+==== Пилот вертолета ====
+
+Роль для управления вертолётом при перевозке, снабжении, эвакуации и выполнении задач огневой поддержки.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* РДГ-2
+|
+* Шлем ЗШ-5
+* Советская куртка пилота
+* Спасательный жилет пилота
+* Советские штаны летчика
+* Армейские ботинки (советские)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* 2&times; Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-helicopter-crew"></span>
+==== Экипаж вертолета ====
+
+Роль члена вертолётного экипажа для работы на борту и обслуживания техники.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* РДГ-2
+|
+* Шлем ЗШ-5
+* Советская куртка пилота
+* Спасательный жилет пилота
+* Советские штаны летчика
+* Армейские ботинки (советские)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-crewman"></span>
+==== Член экипажа ====
+
+Роль для применения и обслуживания наземной техники. Предусмотрены бонусы скорости ремонта, заправки и пополнения боекомплекта техники.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* АКС-74У
+** Пламегаситель 6П26
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+|
+* Шлем ТШ-4
+* Куртка танкиста
+* Штаны танкиста
+* Армейские ботинки (советские)
+* Разгрузка (стандарт)
+* Гаечный ключ
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-mortar-operator"></span>
+==== Минометчик ====
+
+Роль для развёртывания и применения миномёта, ведения огня по целеуказанию и выполнения запросов огневой поддержки.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* 2&times; Сигнальная ракета (бел.)
+* 3&times; Ящик для боеприпасов, 3 заряда миномета 82 мм
+* 2&times; РДГ-2
+* РГД-5
+|
+* Шлем СШ-68 (сетка)
+* Куртка М88 (с закатанными рукавами)
+* Брюки М88
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+* Разгрузка (стандарт)
+* Руководство по баллистике минометов СССР
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sf-rifleman"></span>
+==== Спецназ ====
+
+Базовая стрелковая роль штурмового спецназа.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74Н
+** Дульный тормоз 6П20
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+* 2&times; Тротиловая шашка, 400 г
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Лифчик
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sf-grenadier"></span>
+==== Гранатометчик спецназа ====
+
+Роль штурмового спецназа с подствольным гранатомётом для огневой поддержки.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74Н
+** Дульный тормоз 6П20
+** ГП-25
+*** 1&times; Осколочная граната ВОГ-25 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* 3&times; РГД-5
+* 2&times; РДГ-2
+* 2&times; 40 мм световая граната ВН-40ОП (белая)
+* 7&times; Осколочная граната ВОГ-25 40 мм
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Лифчик (гренадер)
+* Шерстяные перчатки
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sf-machine-gunner"></span>
+==== Пулеметчик спецназа ====
+
+Пулемётная роль штурмового спецназа для подавления противника и прикрытия отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* РПК-74Н
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_RPK_45rnd_4Ball_1Tracer.et|Магазин для РПК-74, 45 патр., 5,45×39 мм}}
+* Сигнальная ракета (зел.)
+** 1&times; Сигнальная ракета (зел.)
+
+'''Запасные магазины и ленты'''
+* 8&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_RPK_45rnd_4Ball_1Tracer.et|Магазин для РПК-74, 45 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* Сигнальная ракета (красн.)
+* РДГ-2
+|
+* Панамка
+* Водолазка (бежевая)
+* Штаны KZS
+* Армейские ботинки (советские)
+* Разгрузка (стрелок-пулеметчик)
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sf-rto"></span>
+==== Радист спецназа ====
+
+Роль штурмового спецназа для поддержания связи внутри отряда и с другими подразделениями.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* АКС-74УН
+** Пламегаситель 6П26
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+|
+* Панамка
+* Водолазка (бежевая)
+* Штаны KZS
+* Армейские ботинки (советские)
+* Радиостанция Р-107М
+* Лифчик
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sf-sharpshooter"></span>
+==== Снайпер спецназа ====
+
+Роль штурмового спецназа для наблюдения и прицельного огня по удалённым целям.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* СВД
+** Прицел ПСО-1
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_Sniper.et|Магазин СВД, 10 снайпер. патр., 7,62×54 мм R}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x54_SVD_10rnd_Sniper.et|Магазин СВД, 10 снайпер. патр., 7,62×54 мм R}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* 6Х4 (штык)
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 2&times; РДГ-2
+* РГД-5
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Разгрузка (пехотный снайпер)
+* Шерстяные перчатки
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sf-medic"></span>
+==== Врач спецназа ====
+
+Медицинская роль штурмового спецназа для помощи раненым бойцам.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* АКС-74УН
+** Пламегаситель 6П26
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РДГ-2
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Мед. сумка (советсткая)
+* Лифчик
+|
+* 6&times; Бинт
+* 7&times; Жгут
+* 7&times; Инъекция морфина
+* 4&times; Физраствор
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sf-sapper"></span>
+==== Сапер спецназа ====
+
+Инженерная роль штурмового спецназа для выполнения инженерных задач в составе отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* АКС-74УН
+** Пламегаситель 6П26
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+* РПГ-22
+** 1&times; Реактивная граната РПГ-22 HEAT, 72,5 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+* 5&times; Тротиловая шашка, 400 г
+* 5&times; Противопехотная мина ПМН-4
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+* Лифчик
+* Гаечный ключ
+* Детонатор КПМ-3У1
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sf-squad-leader"></span>
+==== Командир спецназа ====
+
+Готовый командирский комплект штурмового спецназа. Выбор комплекта и назначение игрока командиром отряда рассматриваются отдельно.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74Н
+** Дульный тормоз 6П20
+** ГП-25
+*** 1&times; Осколочная граната ВОГ-25 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Last_5Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Tracer.et|Магазин для АК на 30 патр., 5,45×39 мм (трасс.)}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+* 2&times; 40 мм световая граната ВН-40ОП (белая)
+* 7&times; Осколочная граната ВОГ-25 40 мм
+|
+* Кепи М88
+* Водолазка (бежевая)
+* Штаны KZS
+* Армейские ботинки (советские)
+* Лифчик (гренадер)
+* Шерстяные перчатки
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sfr-rifleman"></span>
+==== Боец спецназа (разведка) ====
+
+Базовая стрелковая роль разведывательного спецназа.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74Н
+** Глушитель ПБС-4
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+* 2&times; Тротиловая шашка, 400 г
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Лифчик
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sfr-grenadier"></span>
+==== Гранатометчик спецназа (разведка) ====
+
+Разведывательный вариант роли гранатомётчика спецназа.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74Н
+** Глушитель ПБС-4
+** ГП-25
+*** 1&times; Осколочная граната ВОГ-25 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* 3&times; РГД-5
+* 2&times; РДГ-2
+* 2&times; 40 мм световая граната ВН-40ОП (белая)
+* 7&times; Осколочная граната ВОГ-25 40 мм
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Лифчик (гренадер)
+* Шерстяные перчатки
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sfr-rto"></span>
+==== Радист спецназа (разведка) ====
+
+Разведывательный вариант роли радиста спецназа для передачи сведений и поддержания связи.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* АКС-74УН
+** Глушитель ПБС-4
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+|
+* Панамка
+* Водолазка (бежевая)
+* Штаны KZS
+* Армейские ботинки (советские)
+* Радиостанция Р-107М
+* Лифчик
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sfr-sharpshooter"></span>
+==== Снайпер спецназа (разведка) ====
+
+Разведывательный вариант роли снайпера спецназа для наблюдения и прицельного огня.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74Н
+** Глушитель ПБС-4
+** Прицел 1П29
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Лифчик
+* Шерстяные перчатки
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sfr-medic"></span>
+==== Врач спецназа (разведка) ====
+
+Медицинская роль разведывательного спецназа для помощи раненым в составе отряда.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* АКС-74УН
+** Глушитель ПБС-4
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РДГ-2
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Мед. сумка (советсткая)
+* Лифчик
+|
+* 6&times; Бинт
+* 7&times; Жгут
+* 7&times; Инъекция морфина
+* 4&times; Физраствор
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sfr-sapper"></span>
+==== Сапер спецназа (разведка) ====
+
+Инженерная роль разведывательного спецназа.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* АКС-74УН
+** Глушитель ПБС-4
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+* РПГ-22
+** 1&times; Реактивная граната РПГ-22 HEAT, 72,5 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+* 5&times; Тротиловая шашка, 400 г
+* 5&times; Противопехотная мина ПМН-4
+|
+* Кепи М88
+* Куртка KZS
+* Штаны KZS
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+* Лифчик
+* Гаечный ключ
+* Детонатор КПМ-3У1
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+<span id="ussr-hqc-role-sfr-squad-leader"></span>
+==== Командир спецназа (разведка) ====
+
+Готовый командирский комплект разведывательного спецназа. Выбор комплекта и назначение игрока командиром отряда рассматриваются отдельно.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* AK-74Н
+** Глушитель ПБС-4
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_545x39_AK_30rnd_Ball.et|Магазин для АК на 30 патр., 5,45×39 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* Сигнальная ракета (красн.)
+* Сигнальная ракета (зел.)
+* 6Х4 (штык)
+* РГД-5
+* 2&times; РДГ-2
+|
+* Кепи М88
+* Водолазка (бежевая)
+* Штаны KZS
+* Армейские ботинки (советские)
+* Лифчик
+* Шерстяные перчатки
+|
+* 2&times; Бинт
+* Жгут
+* Инъекция морфина
+|
+* Бинокль Б8
+* Наручные часы
+* Радиостанция Р-148
+* Компас Адрианова
+* Карта (Советский Союз)
+* Саперная лопатка MPL-50
+* Фонарик
+* Фляжка
+|}
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+* {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|Руководство HQ Commander}}.
+
+[[Category:Arma Reforger/Content]]

@@ -79,19 +79,7 @@ For US Army squads, roles and preset loadouts, see {{Link|Arma Reforger:Conflict
 
 == Soviet Army (USSR) ==
 
-{{Wiki|TODO}}
-
-=== Role and objectives ===
-<!-- Describe the faction's objectives and contribution to victory in the tested scenario. -->
-
-=== Squads and roles ===
-<!-- List the available squads, their members and roles, functions and requirements. -->
-
-=== Equipment and vehicles ===
-<!-- Summarise faction-specific equipment and vehicles. Link detailed catalogues when available. -->
-
-=== Distinctive features ===
-<!-- Describe practical strengths, limitations and differences from the other factions. -->
+For Soviet Army squads, roles and preset loadouts, see {{Link|Arma Reforger:Conflict/Factions/USSR|Soviet Army in Conflict}}.
 
 == FIA ==
 

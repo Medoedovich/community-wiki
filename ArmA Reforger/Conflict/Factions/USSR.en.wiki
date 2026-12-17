@@ -1,0 +1,301 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions|← Factions in Conflict}}
+
+'''Soviet Army (USSR) in Conflict''' describes the Soviet Army's squads and role options in ''Arma Reforger''. Shared rules, scenario scope and faction comparisons are covered in {{Link|Arma Reforger:Conflict/Factions|Factions in Conflict}}.
+
+Detailed preset loadouts are listed on {{Link|Arma Reforger:Conflict/Factions/USSR/Roles|Soviet Army (USSR) roles}}.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Squads and roles|Squads and roles}}
+*** {{Link|#Player squads|Player squads}}
+*** {{Link|#Player roles|Player roles}}
+*** {{Link|#AI groups|AI groups}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Squads and roles ===
+
+==== Player squads ====
+
+For starting squads, group-creation rules and role selection, see {{Link|Arma Reforger:Conflict/Factions#HQC|shared HQC rules}}.
+
+An empty creation-requirement cell means that no additional rank is required.
+
+{| class="wikitable"
+! No.
+! Squad
+! Purpose and tasks
+! Player limit
+! Creation requirements
+! Available roles
+! Features
+|-
+| 1
+| '''Commander'''
+|
+* {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|Coordinating the faction's operations}}.
+| 1
+| Created by the scenario
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-officer|Officer}}
+|
+* Players join this group by being elected faction commander.
+|-
+| 2
+| '''Reserves'''
+|
+* A group for players outside specialist squads.
+* Players removed from other squads may be transferred here.
+|
+
+| Created by the scenario; manual creation is disabled
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rifleman|Rifleman}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-driver|Driver}}
+|
+
+|-
+| 3
+| '''Assault'''
+|
+* Attacking and capturing objectives.
+* Defending positions.
+* Reinforcing friendly units.
+| 6
+|
+
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rifleman|Rifleman}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-grenadier|Grenadier}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-automatic-rifleman|Automatic Rifleman}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rto|RTO}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sharpshooter|Sharpshooter}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-combat-medic|Combat Medic}}
+|
+
+|-
+| 4
+| '''Recon'''
+|
+* Locating the enemy.
+* Observation.
+* Reporting intelligence.
+* Conducting sabotage operations.
+| 3
+|
+
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-scout-sharpshooter|Scout Sharpshooter}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-scout-rto|Scout Radio Operator}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-scout|Scout}}
+|
+* Can take the "Recon" order.
+|-
+| 5
+| '''Anti-Tank'''
+|
+* Engaging enemy vehicles.
+* Providing anti-tank support to infantry.
+| 4
+|
+
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-light-at|Light AT Rifleman}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rto|RTO}}
+|
+
+|-
+| 6
+| '''Engineer'''
+|
+* Establishing and developing bases.
+* Dismantling structures.
+* Clearing obstacles.
+* Repairs.
+* Supply support.
+| 2
+|
+
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sapper|Sapper}}
+|
+* Faster construction.
+* Faster dismantling.
+* Faster repairs.
+* "Build" order.
+* "Establish base" order.
+* "Dismantle base" order.
+* "Clear obstacles" order.
+|-
+| 7
+| '''Transport'''
+|
+* Delivering supplies.
+* Transporting players.
+* Responding to transport and ammunition-resupply requests.
+| 2
+|
+
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-driver|Driver}}
+|
+* Faster supply loading and unloading.
+* Faster vehicle repairs.
+* Faster vehicle refuelling.
+* Faster vehicle ammunition resupply.
+|-
+| 8
+| '''Machine Gun'''
+|
+* Infantry fire support.
+* Suppression.
+* Covering approaches.
+| 3
+| Corporal or higher
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-machine-gunner|Machine-Gunner}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-machine-gunner-assistant|Machine-Gunner Assistant}}
+|
+
+|-
+| 9
+| '''Medic'''
+|
+* Treatment.
+* Casualty assistance.
+* Evacuation.
+| 2
+|
+
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-medic|Medic}}
+|
+* Faster casualty examination.
+* Faster treatment.
+* Faster loading of casualties into vehicles.
+|-
+| 10
+| '''Heli Transport'''
+|
+* Air transport of players and supplies.
+* Evacuation.
+* Fire support.
+| 4
+| Sergeant or higher
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-helicopter-pilot|Helicopter Pilot}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-helicopter-crew|Helicopter Crew}}
+|
+* Can respond to "Fire support" requests.
+* Faster vehicle repairs.
+* Faster vehicle refuelling.
+* Faster vehicle ammunition resupply.
+|-
+| 11
+| '''Mechanized'''
+|
+* Operating armoured vehicles.
+* Providing fire support.
+* Transporting infantry.
+| 4
+| Sergeant or higher
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-crewman|Crewman}}
+|
+The preset Crewman role provides:
+* Faster vehicle repairs.
+* Faster vehicle refuelling.
+* Faster vehicle ammunition resupply.
+|-
+| 12
+| '''Mortar'''
+|
+* Mortar support for friendly units.
+* Coordination with observers.
+| 3
+| Corporal or higher
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-mortar-operator|Mortar Operator}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rto|RTO}}
+|
+* Can respond to "Fire support" requests.
+|-
+| 13
+| '''Special Forces Assault'''
+|
+* Assaults.
+* Raids.
+* Capturing objectives.
+* Defending positions.
+| 6
+| Captain or higher
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-rifleman|Special Forces}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-grenadier|Special Forces Grenadier}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-machine-gunner|Special Forces Machine-Gunner}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-rto|Special Forces Radio Operator}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-sharpshooter|Special Forces Sharpshooter}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-medic|Special Forces Medic}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-sapper|Special Forces Sapper}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-squad-leader|Special Forces Squad Leader}}
+|
+
+|-
+| 14
+| '''Special Forces Recon'''
+|
+* Reconnaissance.
+* Observation.
+* Operations behind enemy lines.
+| 6
+| Major or higher
+|
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-rifleman|Special Forces - Recon}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-grenadier|Special Forces Grenadier - Recon}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-rto|Special Forces Radio Operator - Recon}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-sharpshooter|Special Forces Sharpshooter - Recon}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-medic|Special Forces Medic - Recon}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-sapper|Special Forces Sapper - Recon}}
+# {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-squad-leader|Special Forces Squad Leader - Recon}}
+|
+* Can take the "Recon" order.
+|}
+
+Commander selection and orders are explained in the {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}}. Specialist action-speed changes are documented in the {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|1.8 update changelog}}.
+
+<!-- USSR HQC, 1.9.0.42: effective faction presets from CampaignFactionManager.et,
+including inherited USSR_Campaign.conf and Configs/GroupPresets/USSR/*.conf.
+Creation ranks and Transport size use the manager overrides, not standalone presets.
+Role names and affiliation checked against CampaignLoadoutManager.et.
+Shared tasks and action-speed logic are faction-independent; Soviet preset role traits checked separately.
+35 unique preset roles, including separate regular and KLMK sharpshooters.
+Static resource/script audit; USSR group-selection menus and full live loadouts remain to be verified. -->
+
+==== Player roles ====
+
+Preset loadouts for all player roles are listed on {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#HQC|Soviet Army (USSR) roles}}.
+
+==== AI groups ====
+
+For AI group types, composition, tasks and availability, see {{Link|Arma Reforger:Conflict/Factions/USSR/AI_groups#HQC|Soviet Army (USSR) AI groups}}.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+<!-- Check Legacy squads, roles and loadouts, then document confirmed differences from HQC. -->
+
+== References ==
+
+<references />
+
+* {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}}.
+* {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|1.8 update changelog}}.
+
+[[Category:Arma Reforger/Content]]

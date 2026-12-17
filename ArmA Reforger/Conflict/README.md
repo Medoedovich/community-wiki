@@ -8,6 +8,10 @@
 - Армия США: [English](Factions/US.en.wiki), [Русский](Factions/US.ru.wiki).
 - Роли армии США: [English](Factions/US/Roles.en.wiki), [Русский](Factions/US/Roles.ru.wiki).
 - Группы ИИ армии США: [English](Factions/US/AI-groups.en.wiki), [Русский](Factions/US/AI-groups.ru.wiki).
+- Советская армия (СССР): [English](Factions/USSR.en.wiki), [Русский](Factions/USSR.ru.wiki).
+- Роли СССР: [English](Factions/USSR/Roles.en.wiki), [Русский](Factions/USSR/Roles.ru.wiki).
+- Группы ИИ СССР: [English](Factions/USSR/AI-groups.en.wiki), [Русский](Factions/USSR/AI-groups.ru.wiki).
+- [Проверка конфигураций USSR HQC и отличий от US](USSR-HQC.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -37,7 +41,7 @@
 
 ## Содержание и состояние
 
-**Общая статья Factions** содержит введение, область описания и версию данных, общий для US и USSR список стартовых групп HQC, правила создания отрядов и выбора ролей. В разделе Recruiting AI осталась краткая ссылка на отдельную статью AI Commanding: инструкция найма и удаления, управление и лимиты перенесены туда. Применимость к Legacy не публикуется до завершения исследования. Общая статья также содержит ссылку на US, текущие заготовки СССР и FIA и раздел сравнения фракций. Материалы СССР и FIA пока остаются здесь; их можно вынести по тому же образцу позже.
+**Общая статья Factions** содержит введение, область описания и версию данных, общий для US и USSR список стартовых групп HQC, правила создания отрядов и выбора ролей. В разделе Recruiting AI осталась краткая ссылка на отдельную статью AI Commanding: инструкция найма и удаления, управление и лимиты перенесены туда. Применимость к Legacy не публикуется до завершения исследования. Общая статья также содержит ссылки на US и USSR, заготовку FIA и раздел сравнения фракций. Материалы СССР вынесены на отдельные подстраницы по образцу US; FIA пока остаётся здесь.
 
 **Страница Factions/US** содержит HQC → Squads and roles: 14 типов отрядов игроков, лимиты и звания, особенности и доступные роли. Ссылки каждой роли ведут на соответствующий раздел страницы Roles. Стартовые группы и общие правила доступны по ссылке на основную статью; сам список здесь не повторяется. Рядом с таблицей поясняется только значение пустой ячейки требований к званию. Раздел AI groups содержит краткую ссылку на отдельную страницу групп ИИ. Legacy остаётся заготовкой.
 
@@ -53,7 +57,7 @@
 
 ## Порядок Other items
 
-Во всех таблицах ролей использовать один порядок:
+В таблицах ролей US использовать следующий порядок. Для USSR сохраняется тот же порядок категорий с советскими предметами, перечисленными ниже.
 
 1. M22 Binoculars.
 2. Wristwatch.
@@ -102,3 +106,17 @@
 
 1. Создать Arma Reforger:Conflict/Factions/US/AI groups из [AI-groups.en.wiki](Factions/US/AI-groups.en.wiki). Summary: `Create a dedicated page for US HQC AI groups`.
 2. Обновить Arma Reforger:Conflict/Factions/US из [US.en.wiki](Factions/US.en.wiki), заменив подробный раздел ссылкой. Summary: `Move AI group details to a dedicated subpage`.
+
+
+## USSR: подготовка к публикации
+
+По данным 1.9.0.42 подготовлены 14 типов отрядов игроков, 35 уникальных ролей и 14 шаблонов ИИ (два отряда командира стороны, двенадцать групп для найма). Нумерация, порядок стартовых отрядов, списки задач/особенностей, отдельный столбец требований к созданию и четыре категории инвентаря сохранены по образцу US. Роли и группы ИИ используют собственные советские prefab; прямого переноса американских комплектов нет. Полная проверка в игре остаётся в TODO.
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| [USSR](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/USSR) | [English](Factions/USSR.en.wiki) | `Create Soviet Army HQC squad overview` |
+| [USSR/Roles](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/USSR/Roles) | [English](Factions/USSR/Roles.en.wiki) | `Add 35 Soviet Army HQC role loadouts` |
+| [USSR/AI groups](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/USSR/AI_groups) | [English](Factions/USSR/AI-groups.en.wiki) | `Add Soviet HQC AI groups and recruitment categories` |
+| Factions | [English](Factions.en.wiki) | `Link the Soviet Army faction overview` |
+
+Для Other items СССР используется тот же порядок категорий: B8 Binoculars, Wristwatch, R-148 Radio, Adrianov Compass, Map (Soviet), MPL-50 Entrenching Tool, Flashlight, дополнительные предметы и Canteen последней. Отсутствующие предметы пропускаются, количество сохраняется.
