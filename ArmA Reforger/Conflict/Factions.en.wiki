@@ -1,0 +1,121 @@
+{{Wiki|WIP}}
+
+'''Factions in Conflict''' covers the US Army, the Soviet Army (USSR) and FIA in ''Arma Reforger''. Update 1.7 introduced FIA as a playable faction alongside the US and USSR armies.<ref name="partisan-update">[https://reforger.armaplatform.com/news/partisan-update 1.7 Update], Bohemia Interactive.</ref>
+
+__TOC__
+
+== Scope and version ==
+
+{{Wiki|TODO}}
+<!-- Record the tested game version, platform, scenario and server settings.
+Distinguish Conflict HQC, Legacy Conflict and smaller scenarios. Separate default
+gameplay from server customisation and mods. Cite sources for each documented mechanic.
+The 1.7 references below describe that update; check later changes before adding current instructions.
+-->
+
+FIA availability must be checked for the selected scenario. The 1.7.0.41 changelog lists playable FIA for HQC and Legacy Conflict, excluding smaller Conflict scenarios, and configurable FIA player slots.<ref name="changelog-1-7">[https://reforger.armaplatform.com/news/changelog-may-28-2026 1.7.0.41 Changelog], Bohemia Interactive.</ref>
+
+== Factions, squads and roles ==
+
+{{Wiki|TODO}}
+<!-- Explain faction, player squad, AI group and individual role as separate concepts.
+Use the in-game names. Distinguish squad type, player-selected role and AI group composition.
+For squad listings, record: name; members and roles; functions; availability; distinctive features.
+-->
+
+== US Army ==
+
+{{Wiki|TODO}}
+
+=== Role and objectives ===
+<!-- Describe the faction's objectives and contribution to victory in the tested scenario. -->
+
+=== Squads and roles ===
+<!-- List the available squads, their members and roles, functions and requirements. -->
+
+=== Equipment and vehicles ===
+<!-- Summarise faction-specific equipment and vehicles. Link detailed catalogues when available. -->
+
+=== Distinctive features ===
+<!-- Describe practical strengths, limitations and differences from the other factions. -->
+
+== Soviet Army (USSR) ==
+
+{{Wiki|TODO}}
+
+=== Role and objectives ===
+<!-- Describe the faction's objectives and contribution to victory in the tested scenario. -->
+
+=== Squads and roles ===
+<!-- List the available squads, their members and roles, functions and requirements. -->
+
+=== Equipment and vehicles ===
+<!-- Summarise faction-specific equipment and vehicles. Link detailed catalogues when available. -->
+
+=== Distinctive features ===
+<!-- Describe practical strengths, limitations and differences from the other factions. -->
+
+== FIA ==
+
+The 1.7 update describes FIA gameplay built around limited starting equipment, hidden weapon caches and deployable hideouts. Caches and hideouts use supplies.<ref name="partisan-update" />
+
+{{Wiki|TODO}}
+
+=== Role and objectives ===
+<!-- Explain FIA's role in Conflict and its objectives or victory conditions, if any,
+for the tested version. Distinguish player-controlled FIA from AI defenders and patrols.
+-->
+
+=== Joining FIA ===
+<!-- Explain faction selection, player slots and scenario requirements.
+Document default availability first, then relevant server settings and mods separately.
+-->
+
+=== Squads and roles ===
+<!-- Describe available player squads and roles, their functions and limitations.
+List AI group types separately, with composition and tasks verified in the scenario.
+-->
+
+=== Starting equipment and progression ===
+<!-- Record the initial loadout, ways to obtain equipment, ranks and unlocks.
+Check what is retained or lost after death, respawn or faction changes.
+-->
+
+=== Weapon caches and supplies ===
+<!-- Explain how to find caches, use the shopping list, obtain and spend supplies,
+and replenish caches. Check access conditions and risks if the list is captured.
+-->
+
+=== Spawning and hideouts ===
+<!-- Describe initial spawn and respawn rules, deployable tents, placement and supply
+requirements, destruction, and relevant server settings. Verify costs before adding values.
+-->
+
+=== Weapons, equipment and vehicles ===
+<!-- Distinguish starting equipment, cache items, requisitioned and captured equipment.
+Describe strengths and limitations. Link detailed catalogues when available.
+-->
+
+=== Relations with other factions and Renegade status ===
+<!-- Verify faction relationships, interaction with FIA AI, friendly-fire consequences,
+Renegade status and how to return to FIA. Separate game mechanics from server rules.
+-->
+
+=== Practical tips ===
+<!-- Add tested advice on equipment, concealment, survival, ambushes, captured gear,
+supplies, hideout placement and coordinated squad play. State when each tip applies;
+record the game version and scenario. Do not present unverified exploits as mechanics.
+-->
+
+== Comparing factions ==
+
+{{Wiki|TODO}}
+<!-- Compare the same criteria: objectives, squad options, equipment access, spawning,
+supply use, strengths and limitations. Source each populated table entry.
+-->
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

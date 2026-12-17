@@ -5,6 +5,7 @@
 | Статья | Материалы |
 | --- | --- |
 | Базовые взаимодействия | [Описание](Basic-Interactions/README.md), [English](Basic-Interactions/Basic-Interactions.en.wiki), [Русский](Basic-Interactions/Basic-Interactions.ru.wiki) |
+| Conflict: Factions (WIP) | [Описание и структура](Conflict/README.md), [English](Conflict/Factions.en.wiki), [Русский](Conflict/Factions.ru.wiki) |
 | Supplies and Logistics | [Описание и релизы](Supplies-and-Logistics/README.md), [English](Supplies-and-Logistics/Supplies-and-Logistics.en.wiki), [Русский](Supplies-and-Logistics/Supplies-and-Logistics.ru.wiki) |
 | Vehicle Repair | [Описание и версии](Vehicle-Repair/README.md), [English](Vehicle-Repair/Vehicle-Repair.en.wiki), [Русский](Vehicle-Repair/Vehicle-Repair.ru.wiki) |
 
