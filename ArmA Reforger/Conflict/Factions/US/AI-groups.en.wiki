@@ -9,6 +9,8 @@
 |content=
 * {{Link|#HQC|HQC}}
 ** {{Link|#AI groups|AI groups}}
+*** {{Link|#Faction commander groups|Faction commander groups}}
+*** {{Link|#Recruitable groups|Recruitable groups}}
 * {{Link|#Legacy|Legacy}}
 ** {{Link|#Construction groups and differences from HQC|Construction groups and differences from HQC}}
 ** {{Link|#Scenario patrols|Scenario patrols}}
@@ -21,12 +23,18 @@
 
 The following lists the '''11 US AI group templates''' available through the standard HQC building catalogue in '''Arma Reforger 1.9.0.42'''. The AI count is the group's full preset strength, rather than a player limit. Scenario settings and mods can change availability and composition.
 
-* '''Small Living Quarters''' provide the defender Fire Team and Logistics Team (rows 1–2).
-* '''Large Living Quarters''' unlock the other groups (rows 3–11), whose soldiers can be recruited by player group leaders, subject to recruitment limits.
+* '''Small Living Quarters''' provide the {{Link|#Faction commander groups|faction commander groups}}: the defender Fire Team and Logistics Team.
+* '''Large Living Quarters''' unlock nine {{Link|#Recruitable groups|recruitable groups}}.
 
-The {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}} explains spawning groups through Operations and managing supply transport through Logistics. A Logistics Team needs a suitable supply truck, a source base and a resupply task.
+The {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}} explains spawning groups through Operations and managing supply transport through Logistics.
 
 The tasks below describe uses supported by the groups' equipment. Autonomous specialist actions, including repairs and ammunition sharing, still need in-game verification.
+
+==== Faction commander groups ====
+
+'''Warning: Cannot be recruited into a player squad.'''
+
+A Logistics Team needs a separately provided supply truck, a source base and a resupply task configured through the commander’s Logistics interface.
 
 {| class="wikitable"
 ! No.
@@ -34,139 +42,126 @@ The tasks below describe uses supported by the groups' equipment. Autonomous spe
 ! AI count
 ! Composition
 ! Purpose and tasks
-! Features
 |-
 | 1
 | '''Fire Team (defenders)'''
 | 4
 |
-* 1× Team Leader
-* 1× Automatic Rifleman
-* 1× Grenadier
-* 1× Light AT Rifleman
+* 1× Team Leader (M16A2)
+* 1× Automatic Rifleman (M249)
+* 1× Grenadier (M16A2 + M203)
+* 1× Light AT Rifleman (M16A2 + M72A3 LAW)
 |
 * Base defence.
-|
-* Cannot be recruited into a player squad.
-* M249, M203 and M72A3 LAW.
 |-
 | 2
 | '''Logistics Team'''
 | 2
 |
-* 2× Driver
+* 2× Driver (M16 Carbine)
 |
 * Transporting supplies between bases.
-|
-* Cannot be recruited into a player squad.
-* Uses a separately provided supply truck and the commander’s logistics settings.
+|}
+
+==== Recruitable groups ====
+
+These nine groups become available with Large Living Quarters. Their soldiers can be recruited by player group leaders, subject to recruitment limits.
+
+{| class="wikitable"
+! No.
+! Group
+! AI count
+! Composition
+! Purpose and tasks
 |-
-| 3
+| 1
 | '''Fire Team'''
 | 4
 |
-* 1× Team Leader
-* 1× Automatic Rifleman
-* 1× Grenadier
-* 1× Light AT Rifleman
+* 1× Team Leader (M16A2)
+* 1× Automatic Rifleman (M249)
+* 1× Grenadier (M16A2 + M203)
+* 1× Light AT Rifleman (M16A2 + M72A3 LAW)
 |
 * Attacking and defending positions.
 * Infantry support.
-|
-* M249, M203 and M72A3 LAW.
 |-
-| 4
+| 2
 | '''Light Fire Team'''
 | 4
 |
-* 1× Team Leader
-* 3× Rifleman
+* 1× Team Leader (M16A2)
+* 3× Rifleman (M16A2)
 |
 * Security and infantry support.
-|
-* Rifles only; no machine gun, underbarrel grenade launcher or anti-tank launcher in the preset.
 |-
-| 5
+| 3
 | '''Grenadier Team'''
 | 4
 |
-* 1× Team Leader
-* 1× Automatic Rifleman
-* 2× Grenadier
+* 1× Team Leader (M16A2)
+* 1× Automatic Rifleman (M249)
+* 2× Grenadier (M16A2 + M203)
 |
 * Engaging infantry and covered positions.
 * Fire support.
-|
-* Two M203 grenade launchers and one M249.
 |-
-| 6
+| 4
 | '''Light Anti-Tank Team'''
 | 4
 |
-* 1× Team Leader
-* 1× Automatic Rifleman
-* 2× Light AT Rifleman
+* 1× Team Leader (M16A2)
+* 1× Automatic Rifleman (M249)
+* 2× Light AT Rifleman (M16A2 + M72A3 LAW)
 |
 * Engaging enemy vehicles.
 * Anti-tank support for infantry.
-|
-* Two M72A3 LAW launchers and one M249.
 |-
-| 7
+| 5
 | '''Base of Fire Team'''
 | 4
 |
-* 1× Team Leader
-* 2× Automatic Rifleman
-* 1× Grenadier
+* 1× Team Leader (M16A2)
+* 2× Automatic Rifleman (M249)
+* 1× Grenadier (M16A2 + M203)
 |
 * Suppressing enemy positions.
 * Covering friendly movement.
-|
-* Two M249 machine guns and one M203.
 |-
-| 8
+| 6
 | '''Machine Gun Team'''
 | 2
 |
-* 1× Machine-Gunner
-* 1× Machine-Gunner Assistant
+* 1× Machine-Gunner (M60 + M9)
+* 1× Machine-Gunner Assistant (M16A2)
 |
 * Sustained fire support.
 * Defending approaches.
-|
-* M60 machine gun.
-* The assistant carries additional M60 belts.
+* Carrying additional M60 belts.
 |-
-| 9
+| 7
 | '''Patrol Team'''
 | 2
 |
-* 2× Rifleman
+* 2× Rifleman (M16A2)
 |
 * Patrolling and guarding positions.
-|
-* Two riflemen; no specialist heavy weapon in the preset.
 |-
-| 10
+| 8
 | '''Medical Support Team'''
 | 2
 |
-* 2× Medic
+* 2× Medic (M16A2)
 |
-* Supporting infantry with additional medical supplies.
-|
-* Two M5 Medical Backpacks and additional medical supplies.
+* Supporting infantry with additional medical supplies carried in two M5 Medical Backpacks.
 |-
-| 11
+| 9
 | '''Engineer Team'''
 | 2
 |
-* 2× Sapper
+* 2× Sapper (M16A2)
 |
-* Supporting infantry with repair equipment.
-|
-* Each sapper carries a Repair Tool.
+* Supporting infantry with repair equipment; each sapper carries a Repair Tool.
 |}
 
 <!-- AI groups: 1.9.0.42. US_Campaign.conf inherits the GROUP catalogue from US.conf.
@@ -193,7 +188,7 @@ This section covers the standard '''Everon and Arland Legacy''' configuration in
 
 === Construction groups and differences from HQC ===
 
-The Legacy US faction registers the same '''11 construction-group templates''' as HQC. Their personnel, weapons and equipment are the same, so the {{Link|#AI groups|table above}} also describes their configured composition.
+The Legacy US faction registers the same '''11 construction-group templates''' as HQC. Their personnel, weapons and equipment are the same, so the {{Link|#AI groups|HQC group tables}} also describes their configured composition.
 
 {| class="wikitable"
 ! Mechanic
@@ -234,58 +229,49 @@ Separate scenario-controlled spawnpoints can select from '''five US patrol templ
 ! Group
 ! AI count
 ! Composition
-! Features
 |-
 | 1
 | '''Fire Team'''
 | 4
 |
-* 1× Team Leader
-* 1× Automatic Rifleman
-* 1× Grenadier
-* 1× Light AT Rifleman
-|
-* M249, M203 and M72A3 LAW.
+* 1× Team Leader (M16A2)
+* 1× Automatic Rifleman (M249)
+* 1× Grenadier (M16A2 + M203)
+* 1× Light AT Rifleman (M16A2 + M72A3 LAW)
 |-
 | 2
 | '''Machine Gun Team'''
 | 2
 |
-* 1× Machine-Gunner
-* 1× Machine-Gunner Assistant
-|
-* M60; the assistant carries additional belts.
+* 1× Machine-Gunner (M60 + M9)
+* 1× Machine-Gunner Assistant (M16A2)
 |-
 | 3
 | '''Rifle Squad'''
 | 9
 |
-* 1× Squad Leader
-* 2× Team Leader
-* 2× Automatic Rifleman
-* 2× Grenadier
-* 2× Light AT Rifleman
-|
-* Two M249s, two M203s and two M72A3 LAW launchers.
+* 1× Squad Leader (M16A2)
+* 2× Team Leader (M16A2)
+* 2× Automatic Rifleman (M249)
+* 2× Grenadier (M16A2 + M203)
+* 2× Light AT Rifleman (M16A2 + M72A3 LAW)
 |-
 | 4
 | '''Patrol Team'''
 | 2
 |
-* 2× Rifleman
-|
-* Two riflemen with M16A2 rifles.
+* 2× Rifleman (M16A2)
 |-
 | 5
 | '''Light Anti-Tank Team'''
 | 4
 |
-* 1× Team Leader
-* 1× Automatic Rifleman
-* 2× Light AT Rifleman
-|
-* Two M72A3 LAW launchers and one M249.
+* 1× Team Leader (M16A2)
+* 1× Automatic Rifleman (M249)
+* 2× Light AT Rifleman (M16A2 + M72A3 LAW)
 |}
+
+The Machine Gun Team assistant also carries additional M60 belts.
 
 <!-- Legacy AI research, 1.9.0.42. Scope: the standard Everon and Arland Legacy mission
 headers (Missions/23_Campaign.conf and 23_Campaign_Arland.conf), GameMode_Campaign.et and
