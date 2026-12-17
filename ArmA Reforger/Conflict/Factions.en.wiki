@@ -315,7 +315,11 @@ full in-game testing has not been performed.
 
 The tables below describe the standard preset loadouts in '''Arma Reforger 1.9.0.42'''. Scenario settings, mods and saved loadouts can change their contents. For the general asset catalogue, see {{Link|Arma Reforger:Assets|Assets}}.
 
-Ammunition quantities refer to spare inventory items; magazines and rounds already loaded into weapons are not added to these counts. Equipped weapon attachments are listed under their weapon. Clothing and load-bearing equipment are listed as assembled items, with usable contents counted separately. Scenario-generated documents are not included.
+Each weapon lists its preset installed magazine/belt or loaded projectile, including underbarrel launchers. Spare magazines and belts are listed separately. Magazine types distinguish ammunition variants even when their in-game display names are identical. Clothing and load-bearing equipment are listed as assembled items, with usable contents counted separately. Scenario-generated documents are not included.
+
+Magazine capacities and compositions below describe a '''full configured magazine''', not a verified remaining-round counter after spawning. The M9, M16 variants, M21 and M203 prefabs request chambered ammunition; the M249 and M60 have {{hl|ChamberedAmmo}} set to {{hl|0}}. The exact magazine/chamber split after initialisation still needs an in-game check. The installed container is not counted again in the spare inventory.
+
+Installed magazines are resolved through {{hl|MagazineTemplate}}; ammunition is resolved through {{hl|AmmoConfig}} and {{hl|AmmoMapping}}.<ref name="hqc-magazine-components">{{Link|Arma Reforger:Weapon Components|Weapon Components}}, Bohemia Interactive.</ref><ref name="hqc-magazine-mapping">{{Link|Arma Reforger:Weapon Modding|Weapon Modding}}, Bohemia Interactive.</ref>
 
 The ''Prefab'' links open the corresponding campaign character in Arma Reforger Tools through the {{hl|enfusion://}} protocol.
 
@@ -327,10 +331,64 @@ Quantities describe configured preset contents; a full in-game verification is s
 The existing us-hqc-role-* anchors are preserved. No collapsed Details/spoiler is used.
 Keep Other items in this order: M22 Binoculars, Wristwatch, AN/PRC-68 Radio, Compass,
 Map (NATO), M1967 Entrenching Tool, Flashlight, any additional items, Canteen last.
-TODO: Document installed magazines, their variants and loaded ammunition, including
-chambered rounds, separately from spare inventory. Check tracer ammunition and
-the presence or absence of magazines in squad-leader loadouts against in-game spawning.
+MagazineTemplate / AmmoTemplate and AmmoConfig + AmmoMapping were resolved from inherited
+prefabs. Full-container compositions are separate from chamber settings and live counters.
+TODO: Verify live spawn counters and the magazine/chamber split. Check Scout and Scout RTO
+(mixed installed STANAG, ball-only spares), SF Assault leader (3 mixed + 3 tracer spares),
+and SF Recon leader (6 ball-only spares). These differences are not confirmed bugs.
 -->
+
+'''Magazine and belt types'''
+
+{| class="wikitable" style="width: 100%"
+! Type
+! Capacity
+! Full-load ammunition composition
+! Configured sequence
+! Prefab
+|-
+| <span id="us-hqc-mag-stanag-m855"></span>5.56×45mm 30rnd STANAG — M855 ball
+| 30
+| 30× M855 ball
+| No tracer rounds.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Magazine_556x45_STANAG_30rnd_M855_Ball.et}}
+|-
+| <span id="us-hqc-mag-stanag-m855-m856"></span>5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer
+| 30
+| 25× M855 ball + 5× M856 tracer
+| First 25: M855; final 5: M856 tracer.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et}}
+|-
+| <span id="us-hqc-mag-stanag-m856"></span>5.56×45mm 30rnd STANAG — M856 tracer
+| 30
+| 30× M856 tracer
+| All tracer.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M856_Tracer.et|Magazine_556x45_STANAG_30rnd_M856_Tracer.et}}
+|-
+| <span id="us-hqc-mag-m9-m882"></span>9×19mm 15rnd M9 — M882 ball
+| 15
+| 15× M882 ball
+| No tracer rounds.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Magazine_9x19_M9_15rnd_Ball.et}}
+|-
+| <span id="us-hqc-mag-m14-m118"></span>7.62×51mm 20rnd M14 — M118 Special Ball
+| 20
+| 20× M118 ball
+| No tracer rounds.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x51_M14_20rnd_SpecialBall.et|Magazine_762x51_M14_20rnd_SpecialBall.et}}
+|-
+| <span id="us-hqc-mag-m249-m855-m856"></span>5.56×45mm 200rnd M249 belt — M855/M856
+| 200
+| 156× M855 ball + 44× M856 tracer
+| First 195: 4 ball + 1 tracer, repeated; final 5: all tracer.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|Box_556x45_M249_200rnd_4Ball_1Tracer.et}}
+|-
+| <span id="us-hqc-mag-m60-m80-m62"></span>7.62×51mm 100rnd M60 belt — M80/M62
+| 100
+| 76× M80 ball + 24× M62 tracer
+| First 95: 4 ball + 1 tracer, repeated; final 5: all tracer.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|Box_762x51_M60_100rnd_4Ball_1Tracer.et}}
+|}
 
 <span id="us-hqc-role-officer"></span>
 ====== Officer ======
@@ -348,10 +406,16 @@ The faction commander's preset loadout. Commander selection and responsibilities
 | Officer
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Officer.et|Campaign_US_Player_Officer.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M9
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Spare magazines and belts'''
+* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 2&times; 9×19mm 15rnd M9 Mag
 |
 * Patrol Cap
 * BDU Blouse - Rolled-up
@@ -389,11 +453,17 @@ A general-purpose infantry role for assaults, defence and other combat tasks.
 | Rifleman
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Rifleman.et|Campaign_US_Player_Rifleman.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -434,9 +504,13 @@ A role for transporting players and supplies. Transport squad membership provide
 | Driver
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Driver.et|Campaign_US_Player_Driver.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine
 ** A2 Flash Hider
-* 2&times; 5.56×45mm 30rnd STANAG Mag
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 2&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
 |
 * Patrol Cap
 * BDU Blouse - Rolled-up
@@ -472,12 +546,19 @@ An infantry role with an underslung grenade launcher for supporting the squad.
 | Grenadier
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_GL.et|Campaign_US_Player_GL.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
 ** M203
+*** Loaded projectile (preset): 1&times; 40mm M433 HEDP Grenade
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * 3&times; M67
 * 40mm M662 Red Flare
 * 40mm M661 Green Flare
@@ -521,10 +602,16 @@ A light machine-gun role for suppressing the enemy and covering the squad's move
 | Automatic Rifleman
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AR.et|Campaign_US_Player_AR.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M249 SAW
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 belt — M855/M856}}
+
+'''Spare magazines and belts'''
+* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 belt — M855/M856}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 2&times; 5.56×45mm 200rnd M249 Belt
 * AN-M8 HC
 |
 * PASGT Helmet - Goggles
@@ -564,11 +651,17 @@ A role for maintaining radio communications with other squads and command.
 | RTO
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_RTO.et|Campaign_US_Player_RTO.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -610,15 +703,22 @@ A role for observation and precision fire against distant targets.
 | Sniper
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sniper.et|Campaign_US_Player_Sniper.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M21 SWS
 ** ART II Scope
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m14-m118|7.62×51mm 20rnd M14 — M118 Special Ball}}
 * M9
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Spare magazines and belts'''
+* 4&times; {{Link|#us-hqc-mag-m14-m118|7.62×51mm 20rnd M14 — M118 Special Ball}}
+* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 4&times; 7.62×51mm 20rnd M14 SB Mag
 * AN-M8 HC
-* 2&times; 9×19mm 15rnd M9 Mag
 * M67
 |
 * Boonie Hat
@@ -657,11 +757,17 @@ The Assault squad's medical role, supporting wounded squad members during combat
 | Combat Medic
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_CombatMedic.et|Campaign_US_Player_CombatMedic.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * AN-M8 HC
 |
 * PASGT Helmet - Goggles
@@ -703,12 +809,18 @@ A reconnaissance role for observation and radio communication with command and f
 | Scout Radio Operator
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout_RTO.et|Campaign_US_Player_Scout_RTO.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2 - Olive
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -749,12 +861,18 @@ A role for observation, locating enemy forces and reporting intelligence.
 | Scout
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout.et|Campaign_US_Player_Scout.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2 - Olive
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -794,12 +912,19 @@ An infantry role with light anti-tank weapons for engaging vehicles and supporti
 | Light AT Rifleman
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_LAT.et|Campaign_US_Player_LAT.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
 * M72A3 LAW
+** Loaded projectile (preset): 1&times; 66mm HEAT M72A3 Rocket
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -840,11 +965,17 @@ An engineering role for construction, dismantling structures and other engineeri
 | Sapper
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sapper.et|Campaign_US_Player_Sapper.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 * 5&times; M112 Demolition Block
@@ -889,12 +1020,19 @@ A Machine Gun squad role for sustained fire support and suppression.
 | Machine-Gunner
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MG.et|Campaign_US_Player_MG.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M60
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 belt — M80/M62}}
 * M9
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 belt — M80/M62}}
+* 2&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 7.62×51mm 100rnd M60 Belt
-* 2&times; 9×19mm 15rnd M9 Mag
 * AN-M8 HC
 |
 * PASGT Helmet
@@ -934,14 +1072,20 @@ A supporting role for supplying the machine-gunner with ammunition, observing ta
 | Machine-Gunner Assistant
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AMG.et|Campaign_US_Player_AMG.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 4&times; {{Link|#us-hqc-mag-m60-m80-m62|7.62×51mm 100rnd M60 belt — M80/M62}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
-* 4&times; 7.62×51mm 100rnd M60 Belt
 |
 * PASGT Helmet
 * BDU Blouse
@@ -981,11 +1125,17 @@ The Medic squad's preset role for treating and assisting casualties. Its loadout
 | Medic
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Medic.et|Campaign_US_Player_Medic.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * AN-M8 HC
 |
 * PASGT Helmet - Goggles
@@ -1028,10 +1178,16 @@ A role for flying helicopters on transport, resupply, evacuation and fire-suppor
 | Helicopter Pilot
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliPilot.et|Campaign_US_Player_HeliPilot.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M9
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Spare magazines and belts'''
+* 3&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Other carried weapons and ammunition'''
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 3&times; 9×19mm 15rnd M9 Mag
 * M18 - Purple
 |
 * SPH-4 Helmet
@@ -1070,10 +1226,16 @@ A helicopter crew role for onboard duties and vehicle servicing.
 | Helicopter Crew
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliCrew.et|Campaign_US_Player_HeliCrew.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M9
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Spare magazines and belts'''
+* 3&times; {{Link|#us-hqc-mag-m9-m882|9×19mm 15rnd M9 — M882 ball}}
+
+'''Other carried weapons and ammunition'''
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 3&times; 9×19mm 15rnd M9 Mag
 * M18 - Purple
 |
 * SPH-4 Helmet
@@ -1112,9 +1274,13 @@ A role for operating and servicing ground vehicles. It provides faster repairs, 
 | Crewman
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Crew.et|Campaign_US_Player_Crew.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine
 ** A2 Flash Hider
-* 3&times; 5.56×45mm 30rnd STANAG Mag
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
 |
 * DH-132A Helmet
 * CVC Coveralls
@@ -1152,11 +1318,17 @@ A role for deploying and operating a mortar, engaging designated targets and res
 | Mortar Operator
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MortarCrew.et|Campaign_US_Player_MortarCrew.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * 2&times; Flare Launcher - White
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 * 3&times; Ammo Box 81mm Mortar 3rnd
@@ -1200,13 +1372,19 @@ The Special Forces Assault squad's basic infantry role.
 | Special Forces
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Rifleman.et|Campaign_US_Player_SF_Rifleman.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** A2 Flash Hider
 ** Carry Handle Red Dot Sight - Camouflaged
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 * 2&times; M112 Demolition Block
@@ -1248,13 +1426,20 @@ A Special Forces Assault role with an underslung grenade launcher for fire suppo
 | Special Forces Grenadier
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_GL.et|Campaign_US_Player_SF_GL.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** A2 Flash Hider
 ** M203
+*** Loaded projectile (preset): 1&times; 40mm M433 HEDP Grenade
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * 3&times; M67
 * 2&times; AN-M8 HC
 * 40mm M662 Red Flare
@@ -1299,11 +1484,17 @@ The Special Forces Assault squad's machine-gun role for suppression and covering
 | Special Forces Machine-Gunner
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_LMG.et|Campaign_US_Player_SF_LMG.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M249 SAW
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 belt — M855/M856}}
+
+'''Spare magazines and belts'''
+* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|5.56×45mm 200rnd M249 belt — M855/M856}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 2&times; 5.56×45mm 200rnd M249 Belt
 * AN-M8 HC
 |
 * Boonie Hat
@@ -1343,12 +1534,18 @@ The Special Forces Assault squad's medical role for assisting wounded squad memb
 | Special Forces Medic
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Medic.et|Campaign_US_Player_SF_Medic.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Olive
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * AN-M8 HC
 |
 * Patrol Cap
@@ -1390,12 +1587,18 @@ A Special Forces Assault role for maintaining radio communications within the sq
 | Special Forces Radio Operator
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_RTO.et|Campaign_US_Player_SF_RTO.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Olive
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -1437,13 +1640,20 @@ The Special Forces Assault squad's engineering role.
 | Special Forces Sapper
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sapper.et|Campaign_US_Player_SF_Sapper.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** A2 Flash Hider
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
 * M72A3 LAW
+** Loaded projectile (preset): 1&times; 66mm HEAT M72A3 Rocket
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 * 5&times; M112 Demolition Block
@@ -1489,13 +1699,19 @@ A Special Forces Assault role for observation and precision fire against distant
 | Special Forces Sharpshooter
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sharpshooter.et|Campaign_US_Player_SF_Sharpshooter.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2 - Camouflaged
 ** A2 Flash Hider
 ** 4×20 Carry Handle Scope - Olive
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -1536,15 +1752,22 @@ The Special Forces Assault squad's leader loadout. Selecting this loadout and be
 | Special Forces Squad Leader
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_SL.et|Campaign_US_Player_SF_SL.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** A2 Flash Hider
 ** M203
+*** Loaded projectile (preset): 1&times; 40mm M433 HEDP Grenade
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+
+'''Spare magazines and belts'''
+* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|5.56×45mm 30rnd STANAG — M855/M856, last 5 tracer}}
+* 3&times; {{Link|#us-hqc-mag-stanag-m856|5.56×45mm 30rnd STANAG — M856 tracer}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 3&times; 5.56×45mm 30rnd STANAG Mag
 * M67
-* 3&times; 5.56×45mm 30rnd STANAG Tracer Mag
 * M18 - Green
 * M18 - Red
 * 40mm M662 Red Flare
@@ -1589,13 +1812,19 @@ The Special Forces Recon squad's basic infantry role.
 | Special Forces - Recon
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Rifleman_S.et|Campaign_US_Player_SF_Rifleman_S.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
 ** Carry Handle Red Dot Sight - Camouflaged
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 * 2&times; M112 Demolition Block
@@ -1637,13 +1866,20 @@ The reconnaissance variant of the Special Forces Grenadier role.
 | Special Forces Grenadier - Recon
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_GL_S.et|Campaign_US_Player_SF_GL_S.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2 - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
 ** M203
+*** Loaded projectile (preset): 1&times; 40mm M433 HEDP Grenade
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * 3&times; M67
 * 2&times; AN-M8 HC
 * 40mm M662 Red Flare
@@ -1688,12 +1924,18 @@ The Special Forces Recon squad's medical role for assisting wounded squad member
 | Special Forces Medic - Recon
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Medic_S.et|Campaign_US_Player_SF_Medic_S.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * AN-M8 HC
 |
@@ -1736,12 +1978,18 @@ The reconnaissance variant of the Special Forces Radio Operator role, used for r
 | Special Forces Radio Operator - Recon
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_RTO_S.et|Campaign_US_Player_SF_RTO_S.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -1783,13 +2031,20 @@ The Special Forces Recon squad's engineering role.
 | Special Forces Sapper - Recon
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sapper_S.et|Campaign_US_Player_SF_Sapper_S.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
 * M72A3 LAW
+** Loaded projectile (preset): 1&times; 66mm HEAT M72A3 Rocket
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 * 5&times; M112 Demolition Block
@@ -1835,13 +2090,19 @@ The reconnaissance variant of the Special Forces Sharpshooter role, used for obs
 | Special Forces Sharpshooter - Recon
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sharpshooter_S.et|Campaign_US_Player_SF_Sharpshooter_S.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16A2 - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
 ** 4×20 Carry Handle Scope - Camouflaged
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * 2&times; AN-M8 HC
 |
@@ -1882,12 +2143,18 @@ The Special Forces Recon squad's leader loadout. Selecting this loadout and bein
 | Special Forces Squad Leader - Recon
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_SL_S.et|Campaign_US_Player_SF_SL_S.et}}
 |
+'''Equipped weapons and loaded ammunition'''
 * M16 Carbine - Camouflaged
 ** Mark 3 Suppressor - Camouflaged
+** Installed magazine/belt: 1&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Spare magazines and belts'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|5.56×45mm 30rnd STANAG — M855 ball}}
+
+'''Other carried weapons and ammunition'''
 * M9 Bayonet
 * Flare Launcher - Red
 * Flare Launcher - Green
-* 6&times; 5.56×45mm 30rnd STANAG Mag
 * M67
 * M18 - Green
 * M18 - Red

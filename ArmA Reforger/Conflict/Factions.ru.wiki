@@ -314,7 +314,11 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 
 Таблицы описывают штатные готовые комплекты '''Arma Reforger 1.9.0.42'''. Сценарий, моды и сохранённое снаряжение могут менять состав. Общий каталог игровых объектов: {{Link|Arma Reforger:Assets|Assets}}.
 
-Количество боеприпасов относится к запасу в инвентаре; магазины и выстрелы, уже заряженные в оружие, к нему не прибавляются. Установленные обвесы перечислены под соответствующим оружием. Одежда и разгрузочные системы указаны в сборе, а полезное содержимое их подсумков посчитано отдельно. Документы, создаваемые сценарием, не включены.
+Под каждым оружием указан установленный по prefab магазин или лента либо заряженный выстрел, в том числе у подствольников. Запасные магазины и ленты перечислены отдельно. Варианты магазинов различаются по боеприпасам, даже если их названия в игре совпадают. Одежда и разгрузочные системы указаны в сборе, а полезное содержимое их подсумков посчитано отдельно. Документы, создаваемые сценарием, не включены.
+
+Ёмкость и состав ниже описывают '''полный магазин по конфигурации''', а не проверенный остаток после появления. В prefab M9, вариантов M16, M21 и M203 задано снаряжение патронника; у M249 и M60 параметр {{hl|ChamberedAmmo}} равен {{hl|0}}. Точное распределение патронов между магазином и патронником после инициализации ещё нужно проверить в игре. Установленный магазин повторно не учитывается среди запасных.
+
+Установленные магазины определены через {{hl|MagazineTemplate}}, боеприпасы — через {{hl|AmmoConfig}} и {{hl|AmmoMapping}}.<ref name="hqc-magazine-components">{{Link|Arma Reforger:Weapon Components|Weapon Components}}, Bohemia Interactive.</ref><ref name="hqc-magazine-mapping">{{Link|Arma Reforger:Weapon Modding|Weapon Modding}}, Bohemia Interactive.</ref>
 
 Ссылки ''Prefab'' открывают соответствующего персонажа кампании в Arma Reforger Tools через протокол {{hl|enfusion://}}.
 
@@ -325,10 +329,65 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 Существующие якоря us-hqc-role-* сохранены. Сворачиваемый Details/спойлер не используется.
 Порядок прочих предметов: бинокль M22, часы, AN/PRC-68, компас, карта НАТО,
 лопатка M1967, фонарик, дополнительные предметы; фляжка всегда последняя.
-TODO: Отдельно описать установленные магазины, их варианты и заряженные боеприпасы,
-включая патрон в патроннике. Сверить трассирующие боеприпасы и наличие или отсутствие
-магазинов у командиров отделения с фактическим комплектом при появлении в игре.
+Установленные магазины и выстрелы определены по MagazineTemplate / AmmoTemplate,
+состав полного магазина — по AmmoConfig + AmmoMapping с учётом наследования.
+TODO: Проверить фактические счётчики и распределение магазин/патронник при появлении.
+Сверить Scout и Scout RTO (установлен смешанный STANAG, запасные без трассеров),
+командира SF Assault (3 смешанных + 3 трассирующих запасных магазина) и командира
+SF Recon (6 запасных без трассеров). Эти различия не являются подтверждёнными багами.
 -->
+
+'''Типы магазинов и лент'''
+
+{| class="wikitable" style="width: 100%"
+! Тип
+! Вместимость
+! Состав полного магазина или ленты
+! Последовательность по конфигурации
+! Prefab
+|-
+| <span id="us-hqc-mag-stanag-m855"></span>STANAG, 30 патр., 5,56×45 мм — M855, обычные
+| 30
+| 30× M855 обычных
+| Без трассирующих патронов.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Magazine_556x45_STANAG_30rnd_M855_Ball.et}}
+|-
+| <span id="us-hqc-mag-stanag-m855-m856"></span>STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие
+| 30
+| 25× M855 обычных + 5× M856 трассирующих
+| Первые 25 — M855; последние 5 — трассирующие M856.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et}}
+|-
+| <span id="us-hqc-mag-stanag-m856"></span>STANAG, 30 патр., 5,56×45 мм — M856, трассирующие
+| 30
+| 30× M856 трассирующих
+| Все трассирующие.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M856_Tracer.et|Magazine_556x45_STANAG_30rnd_M856_Tracer.et}}
+|-
+| <span id="us-hqc-mag-m9-m882"></span>М9, 15 патр., 9×19 мм — M882, обычные
+| 15
+| 15× M882 обычных
+| Без трассирующих патронов.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Magazine_9x19_M9_15rnd_Ball.et}}
+|-
+| <span id="us-hqc-mag-m14-m118"></span>М14, 20 патр., 7,62×51 мм — M118 Special Ball
+| 20
+| 20× M118 обычных
+| Без трассирующих патронов.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x51_M14_20rnd_SpecialBall.et|Magazine_762x51_M14_20rnd_SpecialBall.et}}
+|-
+| <span id="us-hqc-mag-m249-m855-m856"></span>Лента М249, 200 патр., 5,56×45 мм — M855/M856
+| 200
+| 156× M855 обычных + 44× M856 трассирующих
+| Первые 195 — повторение 4 обычных + 1 трассирующий; последние 5 — все трассирующие.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|Box_556x45_M249_200rnd_4Ball_1Tracer.et}}
+|-
+| <span id="us-hqc-mag-m60-m80-m62"></span>Лента М60, 100 патр., 7,62×51 мм — M80/M62
+| 100
+| 76× M80 обычных + 24× M62 трассирующих
+| Первые 95 — повторение 4 обычных + 1 трассирующий; последние 5 — все трассирующие.
+| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|Box_762x51_M60_100rnd_4Ball_1Tracer.et}}
+|}
 
 <span id="us-hqc-role-officer"></span>
 ====== Офицер ======
@@ -346,10 +405,16 @@ TODO: Отдельно описать установленные магазин�
 | Офицер
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Officer.et|Campaign_US_Player_Officer.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M9
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 2&times; Магазин для М9 на 15 патр., 9×19 мм
 |
 * Кепи
 * Куртка BDU (с закатанными рукавами)
@@ -387,11 +452,17 @@ TODO: Отдельно описать установленные магазин�
 | Стрелок
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Rifleman.et|Campaign_US_Player_Rifleman.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -432,9 +503,13 @@ TODO: Отдельно описать установленные магазин�
 | Водитель
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Driver.et|Campaign_US_Player_Driver.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16
 ** Пламегаситель A2
-* 2&times; Магазин STANAG, 30 патр., 5,56×45 мм
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
 |
 * Кепи
 * Куртка BDU (с закатанными рукавами)
@@ -470,12 +545,19 @@ TODO: Отдельно описать установленные магазин�
 | Гренадер
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_GL.et|Campaign_US_Player_GL.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
 ** M203
+*** Заряженный выстрел (по prefab): 1&times; Граната М433 HEDP 40 мм
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * 3&times; M67
 * Красная сигнальная ракета M662, 40 мм
 * Зеленая сигнальная ракета M661, 40 мм
@@ -519,10 +601,16 @@ TODO: Отдельно описать установленные магазин�
 | Стрелок-пулемётчик
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AR.et|Campaign_US_Player_AR.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M249 SAW
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|Лента М249, 200 патр., 5,56×45 мм — M855/M856}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|Лента М249, 200 патр., 5,56×45 мм — M855/M856}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 2&times; 200 патр., лента для М249, 5,56×45 мм
 * AN-M8 HC
 |
 * Шлем PASGT (с очками)
@@ -562,11 +650,17 @@ TODO: Отдельно описать установленные магазин�
 | Связист
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_RTO.et|Campaign_US_Player_RTO.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -608,15 +702,22 @@ TODO: Отдельно описать установленные магазин�
 | Снайпер
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sniper.et|Campaign_US_Player_Sniper.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M21 SWS
 ** Оптический прицел ART II
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m14-m118|М14, 20 патр., 7,62×51 мм — M118 Special Ball}}
 * M9
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Запасные магазины и ленты'''
+* 4&times; {{Link|#us-hqc-mag-m14-m118|М14, 20 патр., 7,62×51 мм — M118 Special Ball}}
+* 2&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 4&times; Магазин для М14 на 20 патр. SB, 7,62×51 мм
 * AN-M8 HC
-* 2&times; Магазин для М9 на 15 патр., 9×19 мм
 * M67
 |
 * Панама
@@ -655,11 +756,17 @@ TODO: Отдельно описать установленные магазин�
 | Боевой медик
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_CombatMedic.et|Campaign_US_Player_CombatMedic.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * AN-M8 HC
 |
 * Шлем PASGT (с очками)
@@ -701,12 +808,18 @@ TODO: Отдельно описать установленные магазин�
 | Радист-разведчик
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout_RTO.et|Campaign_US_Player_Scout_RTO.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2 (оливковый)
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -747,12 +860,18 @@ TODO: Отдельно описать установленные магазин�
 | Разведчик
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Scout.et|Campaign_US_Player_Scout.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2 (оливковый)
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -792,12 +911,19 @@ TODO: Отдельно описать установленные магазин�
 | Лёгкий бронебойщик
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_LAT.et|Campaign_US_Player_LAT.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
 * M72A3 LAW
+** Заряженный выстрел (по prefab): 1&times; Реактивная граната М72А3 HEAT 66 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -838,11 +964,17 @@ TODO: Отдельно описать установленные магазин�
 | Сапёр
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Sapper.et|Campaign_US_Player_Sapper.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 * 5&times; Блочный подрывной заряд M112
@@ -887,12 +1019,19 @@ TODO: Отдельно описать установленные магазин�
 | Пулемётчик
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MG.et|Campaign_US_Player_MG.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M60
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m60-m80-m62|Лента М60, 100 патр., 7,62×51 мм — M80/M62}}
 * M9
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|#us-hqc-mag-m60-m80-m62|Лента М60, 100 патр., 7,62×51 мм — M80/M62}}
+* 2&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 100 патр., лента lkz М60, 7,62×51 мм
-* 2&times; Магазин для М9 на 15 патр., 9×19 мм
 * AN-M8 HC
 |
 * Шлем PASGT
@@ -932,14 +1071,20 @@ TODO: Отдельно описать установленные магазин�
 | Помощник пулемётчика
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_AMG.et|Campaign_US_Player_AMG.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+* 4&times; {{Link|#us-hqc-mag-m60-m80-m62|Лента М60, 100 патр., 7,62×51 мм — M80/M62}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
-* 4&times; 100 патр., лента lkz М60, 7,62×51 мм
 |
 * Шлем PASGT
 * Куртка BDU
@@ -979,11 +1124,17 @@ TODO: Отдельно описать установленные магазин�
 | Врач
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Medic.et|Campaign_US_Player_Medic.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * AN-M8 HC
 |
 * Шлем PASGT (с очками)
@@ -1026,10 +1177,16 @@ TODO: Отдельно описать установленные магазин�
 | Пилот вертолёта
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliPilot.et|Campaign_US_Player_HeliPilot.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M9
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 3&times; Магазин для М9 на 15 патр., 9×19 мм
 * M18 (фиол.)
 |
 * Шлем SPH-4
@@ -1068,10 +1225,16 @@ TODO: Отдельно описать установленные магазин�
 | Экипаж вертолёта
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_HeliCrew.et|Campaign_US_Player_HeliCrew.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M9
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|#us-hqc-mag-m9-m882|М9, 15 патр., 9×19 мм — M882, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 3&times; Магазин для М9 на 15 патр., 9×19 мм
 * M18 (фиол.)
 |
 * Шлем SPH-4
@@ -1110,9 +1273,13 @@ TODO: Отдельно описать установленные магазин�
 | Член экипажа
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_Crew.et|Campaign_US_Player_Crew.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16
 ** Пламегаситель A2
-* 3&times; Магазин STANAG, 30 патр., 5,56×45 мм
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
 |
 * Шлем DH-132A
 * Комбинезон экипажа боевой машины
@@ -1150,11 +1317,17 @@ TODO: Отдельно описать установленные магазин�
 | Миномётчик
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/Regular/Campaign_US_Player_MortarCrew.et|Campaign_US_Player_MortarCrew.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * 2&times; Сигнальная ракета (бел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 * 3&times; Ящик для боеприпасов, 3 заряда миномета 81 мм
@@ -1198,13 +1371,19 @@ TODO: Отдельно описать установленные магазин�
 | Спецназ
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Rifleman.et|Campaign_US_Player_SF_Rifleman.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Пламегаситель A2
 ** Коллиматорный прицел, устанавливаемый на рукоятку для переноски (камуфляж)
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 * 2&times; Блочный подрывной заряд M112
@@ -1246,13 +1425,20 @@ TODO: Отдельно описать установленные магазин�
 | Гранатомётчик спецназа
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_GL.et|Campaign_US_Player_SF_GL.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Пламегаситель A2
 ** M203
+*** Заряженный выстрел (по prefab): 1&times; Граната М433 HEDP 40 мм
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * 3&times; M67
 * 2&times; AN-M8 HC
 * Красная сигнальная ракета M662, 40 мм
@@ -1297,11 +1483,17 @@ TODO: Отдельно описать установленные магазин�
 | Пулемётчик спецназа
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_LMG.et|Campaign_US_Player_SF_LMG.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M249 SAW
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|Лента М249, 200 патр., 5,56×45 мм — M855/M856}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|Лента М249, 200 патр., 5,56×45 мм — M855/M856}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 2&times; 200 патр., лента для М249, 5,56×45 мм
 * AN-M8 HC
 |
 * Панама
@@ -1341,12 +1533,18 @@ TODO: Отдельно описать установленные магазин�
 | Врач спецназа
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Medic.et|Campaign_US_Player_SF_Medic.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (оливковый)
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * AN-M8 HC
 |
 * Кепи
@@ -1388,12 +1586,18 @@ TODO: Отдельно описать установленные магазин�
 | Радист спецназа
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_RTO.et|Campaign_US_Player_SF_RTO.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (оливковый)
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -1435,13 +1639,20 @@ TODO: Отдельно описать установленные магазин�
 | Сапёр спецназа
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sapper.et|Campaign_US_Player_SF_Sapper.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Пламегаситель A2
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
 * M72A3 LAW
+** Заряженный выстрел (по prefab): 1&times; Реактивная граната М72А3 HEAT 66 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 * 5&times; Блочный подрывной заряд M112
@@ -1487,13 +1698,19 @@ TODO: Отдельно описать установленные магазин�
 | Снайпер спецназа
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_Sharpshooter.et|Campaign_US_Player_SF_Sharpshooter.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2 (камуфляж)
 ** Пламегаситель A2
 ** Прицел 4×20, устанавливаемый на рукоятку для переноски (оливковый)
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -1534,15 +1751,22 @@ TODO: Отдельно описать установленные магазин�
 | Командир спецназа
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Campaign_US_Player_SF_SL.et|Campaign_US_Player_SF_SL.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Пламегаситель A2
 ** M203
+*** Заряженный выстрел (по prefab): 1&times; Граната М433 HEDP 40 мм
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|STANAG, 30 патр., 5,56×45 мм — M855/M856, последние 5 трассирующие}}
+* 3&times; {{Link|#us-hqc-mag-stanag-m856|STANAG, 30 патр., 5,56×45 мм — M856, трассирующие}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 3&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
-* 3&times; Магазин STANAG, 30 патр., 5,56×45 мм (трасс.)
 * M18 (зел.)
 * M18 (красн.)
 * Красная сигнальная ракета M662, 40 мм
@@ -1587,13 +1811,19 @@ TODO: Отдельно описать установленные магазин�
 | Боец спецназа (разведка)
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Rifleman_S.et|Campaign_US_Player_SF_Rifleman_S.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
 ** Коллиматорный прицел, устанавливаемый на рукоятку для переноски (камуфляж)
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 * 2&times; Блочный подрывной заряд M112
@@ -1635,13 +1865,20 @@ TODO: Отдельно описать установленные магазин�
 | Гранатомётчик спецназа (разведка)
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_GL_S.et|Campaign_US_Player_SF_GL_S.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
 ** M203
+*** Заряженный выстрел (по prefab): 1&times; Граната М433 HEDP 40 мм
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * 3&times; M67
 * 2&times; AN-M8 HC
 * Красная сигнальная ракета M662, 40 мм
@@ -1686,12 +1923,18 @@ TODO: Отдельно описать установленные магазин�
 | Врач спецназа (разведка)
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Medic_S.et|Campaign_US_Player_SF_Medic_S.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * AN-M8 HC
 |
@@ -1734,12 +1977,18 @@ TODO: Отдельно описать установленные магазин�
 | Радист спецназа (разведка)
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_RTO_S.et|Campaign_US_Player_SF_RTO_S.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -1781,13 +2030,20 @@ TODO: Отдельно описать установленные магазин�
 | Сапёр спецназа (разведка)
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sapper_S.et|Campaign_US_Player_SF_Sapper_S.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
 * M72A3 LAW
+** Заряженный выстрел (по prefab): 1&times; Реактивная граната М72А3 HEAT 66 мм
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 * 5&times; Блочный подрывной заряд M112
@@ -1833,13 +2089,19 @@ TODO: Отдельно описать установленные магазин�
 | Снайпер спецназа (разведка)
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_Sharpshooter_S.et|Campaign_US_Player_SF_Sharpshooter_S.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * M16A2 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
 ** Прицел 4×20, устанавливаемый на рукоятку для переноски (камуфляж)
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * 2&times; AN-M8 HC
 |
@@ -1880,12 +2142,18 @@ TODO: Отдельно описать установленные магазин�
 | Командир спецназа (разведка)
 | style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/BLUFOR/US_army/GreenBerets/Suppressed/Campaign_US_Player_SF_SL_S.et|Campaign_US_Player_SF_SL_S.et}}
 |
+'''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
+** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Запасные магазины и ленты'''
+* 6&times; {{Link|#us-hqc-mag-stanag-m855|STANAG, 30 патр., 5,56×45 мм — M855, обычные}}
+
+'''Прочее носимое оружие и боеприпасы'''
 * Штык М9
 * Сигнальная ракета (красн.)
 * Сигнальная ракета (зел.)
-* 6&times; Магазин STANAG, 30 патр., 5,56×45 мм
 * M67
 * M18 (зел.)
 * M18 (красн.)
