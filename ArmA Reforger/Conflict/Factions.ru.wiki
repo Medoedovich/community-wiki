@@ -314,11 +314,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 
 Таблицы описывают штатные готовые комплекты '''Arma Reforger 1.9.0.42'''. Сценарий, моды и сохранённое снаряжение могут менять состав. Общий каталог игровых объектов: {{Link|Arma Reforger:Assets|Assets}}.
 
-Под каждым оружием указан установленный по prefab магазин или лента либо заряженный выстрел, в том числе у подствольников. Запасные магазины и ленты перечислены отдельно. Варианты магазинов различаются по боеприпасам, даже если их названия в игре совпадают. Одежда и разгрузочные системы указаны в сборе, а полезное содержимое их подсумков посчитано отдельно. Документы, создаваемые сценарием, не включены.
-
-После игрового названия магазина указано обозначение боеприпасов, чтобы различать варианты с одинаковым названием. Ёмкость в названии номинальная; точный остаток после появления ещё нужно проверить в игре. Установленный магазин повторно не учитывается среди запасных.
-
-Установленные магазины определены через {{hl|MagazineTemplate}}, боеприпасы — через {{hl|AmmoConfig}} и {{hl|AmmoMapping}}.<ref name="hqc-magazine-components">{{Link|Arma Reforger:Weapon Components|Weapon Components}}, Bohemia Interactive.</ref><ref name="hqc-magazine-mapping">{{Link|Arma Reforger:Weapon Modding|Weapon Modding}}, Bohemia Interactive.</ref>
+Магазины, ленты и выстрелы под оружием установлены или заряжены в него. Запасные магазины и ленты перечислены отдельно.
 
 Ссылки ''Prefab'' открывают соответствующего персонажа кампании в Arma Reforger Tools через протокол {{hl|enfusion://}}.
 
@@ -336,42 +332,6 @@ TODO: Проверить фактические счётчики и распре
 командира SF Assault (3 смешанных + 3 трассирующих запасных магазина) и командира
 SF Recon (6 запасных без трассеров). Эти различия не являются подтверждёнными багами.
 -->
-
-'''Типы магазинов и лент'''
-
-{| class="wikitable" style="width: 100%"
-! Название в игре
-! Тип боеприпасов
-! Prefab
-|-
-| <span id="us-hqc-mag-stanag-m855"></span>Магазин STANAG, 30 патр., 5,56×45 мм (M855)
-| M855 обычные
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Magazine_556x45_STANAG_30rnd_M855_Ball.et}}
-|-
-| <span id="us-hqc-mag-stanag-m855-m856"></span>Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)
-| M855 обычные / M856 трассирующие
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et}}
-|-
-| <span id="us-hqc-mag-stanag-m856"></span>Магазин STANAG, 30 патр., 5,56×45 мм (трасс.) (M856)
-| M856 трассирующие
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M856_Tracer.et|Magazine_556x45_STANAG_30rnd_M856_Tracer.et}}
-|-
-| <span id="us-hqc-mag-m9-m882"></span>Магазин для М9 на 15 патр., 9×19 мм (M882)
-| M882 обычные
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Magazine_9x19_M9_15rnd_Ball.et}}
-|-
-| <span id="us-hqc-mag-m14-m118"></span>Магазин для М14 на 20 патр. SB, 7,62×51 мм (M118)
-| M118 обычные
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x51_M14_20rnd_SpecialBall.et|Magazine_762x51_M14_20rnd_SpecialBall.et}}
-|-
-| <span id="us-hqc-mag-m249-m855-m856"></span>200 патр., лента для М249, 5,56×45 мм (M855/M856)
-| M855 обычные / M856 трассирующие
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|Box_556x45_M249_200rnd_4Ball_1Tracer.et}}
-|-
-| <span id="us-hqc-mag-m60-m80-m62"></span>100 патр., лента для М60, 7,62×51 мм (M80/M62)
-| M80 обычные / M62 трассирующие
-| style="overflow-wrap: anywhere; font-size: smaller" | {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|Box_762x51_M60_100rnd_4Ball_1Tracer.et}}
-|}
 
 <span id="us-hqc-role-officer"></span>
 ====== Офицер ======
@@ -391,10 +351,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 |
 '''Оружие и заряженные боеприпасы'''
 * M9
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Запасные магазины и ленты'''
-* 2&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -439,10 +399,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -490,10 +450,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 2&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 |
 * Кепи
 * Куртка BDU (с закатанными рукавами)
@@ -533,11 +493,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 * M16A2
 ** Пламегаситель A2
 ** M203
-*** Заряженный выстрел (по prefab): 1&times; Граната М433 HEDP 40 мм
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+*** 1&times; Граната М433 HEDP 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -587,10 +547,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 |
 '''Оружие и заряженные боеприпасы'''
 * M249 SAW
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|200 патр., лента для М249, 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|200 патр., лента для М249, 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|200 патр., лента для М249, 5,56×45 мм (M855/M856)}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|200 патр., лента для М249, 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -637,10 +597,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -689,13 +649,13 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M21 SWS
 ** Оптический прицел ART II
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m14-m118|Магазин для М14 на 20 патр. SB, 7,62×51 мм (M118)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x51_M14_20rnd_SpecialBall.et|Магазин для М14 на 20 патр. SB, 7,62×51 мм}}
 * M9
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Запасные магазины и ленты'''
-* 4&times; {{Link|#us-hqc-mag-m14-m118|Магазин для М14 на 20 патр. SB, 7,62×51 мм (M118)}}
-* 2&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_762x51_M14_20rnd_SpecialBall.et|Магазин для М14 на 20 патр. SB, 7,62×51 мм}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -743,10 +703,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -795,10 +755,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2 (оливковый)
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -847,10 +807,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2 (оливковый)
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -898,12 +858,12 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 * M72A3 LAW
-** Заряженный выстрел (по prefab): 1&times; Реактивная граната М72А3 HEAT 66 мм
+** 1&times; Реактивная граната М72А3 HEAT 66 мм
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -951,10 +911,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1005,13 +965,13 @@ SF Recon (6 запасных без трассеров). Эти различия
 |
 '''Оружие и заряженные боеприпасы'''
 * M60
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m60-m80-m62|100 патр., лента для М60, 7,62×51 мм (M80/M62)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|100 патр., лента для М60, 7,62×51 мм}}
 * M9
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Запасные магазины и ленты'''
-* 1&times; {{Link|#us-hqc-mag-m60-m80-m62|100 патр., лента для М60, 7,62×51 мм (M80/M62)}}
-* 2&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|100 патр., лента для М60, 7,62×51 мм}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1058,11 +1018,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
-* 4&times; {{Link|#us-hqc-mag-m60-m80-m62|100 патр., лента для М60, 7,62×51 мм (M80/M62)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+* 4&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_762x51_M60_100rnd_4Ball_1Tracer.et|100 патр., лента для М60, 7,62×51 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1111,10 +1071,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1163,10 +1123,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 |
 '''Оружие и заряженные боеприпасы'''
 * M9
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Запасные магазины и ленты'''
-* 3&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Сигнальная ракета (красн.)
@@ -1211,10 +1171,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 |
 '''Оружие и заряженные боеприпасы'''
 * M9
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Запасные магазины и ленты'''
-* 3&times; {{Link|#us-hqc-mag-m9-m882|Магазин для М9 на 15 патр., 9×19 мм (M882)}}
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x19_M9_15rnd_Ball.et|Магазин для М9 на 15 патр., 9×19 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Сигнальная ракета (красн.)
@@ -1260,10 +1220,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 |
 * Шлем DH-132A
 * Комбинезон экипажа боевой машины
@@ -1304,10 +1264,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * M16A2
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1359,10 +1319,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 * Карабин M16 (камуфляж)
 ** Пламегаситель A2
 ** Коллиматорный прицел, устанавливаемый на рукоятку для переноски (камуфляж)
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1413,11 +1373,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 * Карабин M16 (камуфляж)
 ** Пламегаситель A2
 ** M203
-*** Заряженный выстрел (по prefab): 1&times; Граната М433 HEDP 40 мм
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+*** 1&times; Граната М433 HEDP 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1469,10 +1429,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 |
 '''Оружие и заряженные боеприпасы'''
 * M249 SAW
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-m249-m855-m856|200 патр., лента для М249, 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|200 патр., лента для М249, 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 2&times; {{Link|#us-hqc-mag-m249-m855-m856|200 патр., лента для М249, 5,56×45 мм (M855/M856)}}
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et|200 патр., лента для М249, 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1520,10 +1480,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (оливковый)
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1573,10 +1533,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (оливковый)
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1626,12 +1586,12 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Пламегаситель A2
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 * M72A3 LAW
-** Заряженный выстрел (по prefab): 1&times; Реактивная граната М72А3 HEAT 66 мм
+** 1&times; Реактивная граната М72А3 HEAT 66 мм
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1686,10 +1646,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 * M16A2 (камуфляж)
 ** Пламегаситель A2
 ** Прицел 4×20, устанавливаемый на рукоятку для переноски (оливковый)
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1739,12 +1699,12 @@ SF Recon (6 запасных без трассеров). Эти различия
 * Карабин M16 (камуфляж)
 ** Пламегаситель A2
 ** M203
-*** Заряженный выстрел (по prefab): 1&times; Граната М433 HEDP 40 мм
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
+*** 1&times; Граната М433 HEDP 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 3&times; {{Link|#us-hqc-mag-stanag-m855-m856|Магазин STANAG, 30 патр., 5,56×45 мм (M855/M856)}}
-* 3&times; {{Link|#us-hqc-mag-stanag-m856|Магазин STANAG, 30 патр., 5,56×45 мм (трасс.) (M856)}}
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_M856_Last_5Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M856_Tracer.et|Магазин STANAG, 30 патр., 5,56×45 мм (трасс.)}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1799,10 +1759,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
 ** Коллиматорный прицел, устанавливаемый на рукоятку для переноски (камуфляж)
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1853,11 +1813,11 @@ SF Recon (6 запасных без трассеров). Эти различия
 * M16A2 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
 ** M203
-*** Заряженный выстрел (по prefab): 1&times; Граната М433 HEDP 40 мм
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+*** 1&times; Граната М433 HEDP 40 мм
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1910,10 +1870,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -1964,10 +1924,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -2017,12 +1977,12 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 * M72A3 LAW
-** Заряженный выстрел (по prefab): 1&times; Реактивная граната М72А3 HEAT 66 мм
+** 1&times; Реактивная граната М72А3 HEAT 66 мм
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -2077,10 +2037,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 * M16A2 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
 ** Прицел 4×20, устанавливаемый на рукоятку для переноски (камуфляж)
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
@@ -2129,10 +2089,10 @@ SF Recon (6 запасных без трассеров). Эти различия
 '''Оружие и заряженные боеприпасы'''
 * Карабин M16 (камуфляж)
 ** Глушитель Mark 3 (с камуфляжем)
-** Установленный магазин/лента: 1&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Запасные магазины и ленты'''
-* 6&times; {{Link|#us-hqc-mag-stanag-m855|Магазин STANAG, 30 патр., 5,56×45 мм (M855)}}
+* 6&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_556x45_STANAG_30rnd_M855_Ball.et|Магазин STANAG, 30 патр., 5,56×45 мм}}
 
 '''Прочее носимое оружие и боеприпасы'''
 * Штык М9
