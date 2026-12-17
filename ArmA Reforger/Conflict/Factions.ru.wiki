@@ -1,6 +1,6 @@
 {{Wiki|WIP}}
 
-'''Фракции в Conflict''' — США, Советская армия (СССР) и FIA в ''Arma Reforger''. В обновлении 1.7 FIA стала игровой фракцией наряду с армиями США и СССР.<ref name="partisan-update">[https://reforger.armaplatform.com/news/partisan-update 1.7 Update], Bohemia Interactive.</ref>
+'''Фракции в Conflict''' — США, Советская армия (СССР) и FIA в ''Arma Reforger''. В [https://reforger.armaplatform.com/news/partisan-update обновлении 1.7] FIA стала игровой фракцией наряду с армиями США и СССР.
 
 __TOC__
 
@@ -60,7 +60,7 @@ __TOC__
 
 == FIA ==
 
-В описании обновления 1.7 игра за FIA строится вокруг ограниченного начального снаряжения, скрытых тайников с оружием и развёртываемых укрытий. Тайники и укрытия используют припасы.<ref name="partisan-update" />
+В описании обновления 1.7 игра за FIA строится вокруг ограниченного начального снаряжения, скрытых тайников с оружием и развёртываемых укрытий. Тайники и укрытия используют припасы.<ref name="partisan-update">[https://reforger.armaplatform.com/news/partisan-update 1.7 Update], Bohemia Interactive.</ref>
 
 {{Wiki|TODO}}
 

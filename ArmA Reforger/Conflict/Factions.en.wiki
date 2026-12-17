@@ -1,6 +1,6 @@
 {{Wiki|WIP}}
 
-'''Factions in Conflict''' covers the US Army, the Soviet Army (USSR) and FIA in ''Arma Reforger''. Update 1.7 introduced FIA as a playable faction alongside the US and USSR armies.<ref name="partisan-update">[https://reforger.armaplatform.com/news/partisan-update 1.7 Update], Bohemia Interactive.</ref>
+'''Factions in Conflict''' covers the US Army, the Soviet Army (USSR) and FIA in ''Arma Reforger''. [https://reforger.armaplatform.com/news/partisan-update Update 1.7] introduced FIA as a playable faction alongside the US and USSR armies.
 
 __TOC__
 
@@ -60,7 +60,7 @@ For squad listings, record: name; members and roles; functions; availability; di
 
 == FIA ==
 
-The 1.7 update describes FIA gameplay built around limited starting equipment, hidden weapon caches and deployable hideouts. Caches and hideouts use supplies.<ref name="partisan-update" />
+The 1.7 update describes FIA gameplay built around limited starting equipment, hidden weapon caches and deployable hideouts. Caches and hideouts use supplies.<ref name="partisan-update">[https://reforger.armaplatform.com/news/partisan-update 1.7 Update], Bohemia Interactive.</ref>
 
 {{Wiki|TODO}}
 
