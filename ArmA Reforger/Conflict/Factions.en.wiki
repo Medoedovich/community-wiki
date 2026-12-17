@@ -66,7 +66,7 @@ Configs/Factions/USSR_Campaign.conf, m_aPredefinedGroups, base-game 1.9.0.42. --
 
 ==== Roles and loadouts ====
 
-A squad's player limit is its maximum number of players. Available roles are preset loadouts, not a mandatory distribution of roles among players. Individual loadouts may have additional rank requirements. Loadout selection, squad-leader appointment and saved loadouts are separate mechanics.
+The available roles represent preset loadouts rather than a required squad composition. Some loadouts require a certain rank. Selecting a loadout does not automatically appoint the player as squad leader.
 
 == US Army ==
 
