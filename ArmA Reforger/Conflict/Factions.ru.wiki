@@ -323,6 +323,11 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 Повторные запросы начального заполнения уже занятого слота с тем же предметом
 не увеличивают количество. Полная проверка в запущенной игре ещё не проведена.
 Существующие якоря us-hqc-role-* сохранены. Сворачиваемый Details/спойлер не используется.
+Порядок прочих предметов: бинокль M22, часы, AN/PRC-68, компас, карта НАТО,
+лопатка M1967, фонарик, дополнительные предметы; фляжка всегда последняя.
+TODO: Отдельно описать установленные магазины, их варианты и заряженные боеприпасы,
+включая патрон в патроннике. Сверить трассирующие боеприпасы и наличие или отсутствие
+магазинов у командиров отделения с фактическим комплектом при появлении в игре.
 -->
 
 <span id="us-hqc-role-officer"></span>
@@ -356,7 +361,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -364,6 +368,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* Фляжка
 |}
 
 <span id="us-hqc-role-rifleman"></span>
@@ -401,7 +406,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -409,6 +413,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-driver"></span>
@@ -442,11 +447,11 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 |
 * Бинокль М22
 * Наручные часы
+* Радиостанция AN/PRC-68
 * Компас
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
-* Радиостанция AN/PRC-68
 |}
 
 <span id="us-hqc-role-grenadier"></span>
@@ -488,7 +493,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -496,6 +500,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-automatic-rifleman"></span>
@@ -531,7 +536,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -539,6 +543,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* Фляжка
 |}
 
 <span id="us-hqc-role-rto"></span>
@@ -577,7 +582,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -585,6 +589,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sniper"></span>
@@ -624,7 +629,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -632,6 +636,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-combat-medic"></span>
@@ -670,7 +675,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * 7&times; Инъекция морфина
 * 6&times; Физраствор
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -678,6 +682,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-scout-rto"></span>
@@ -716,7 +721,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -724,6 +728,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-scout"></span>
@@ -761,7 +766,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -769,6 +773,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-light-at"></span>
@@ -807,7 +812,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -815,6 +819,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sapper"></span>
@@ -856,7 +861,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -864,6 +868,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-machine-gunner"></span>
@@ -901,7 +906,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -909,6 +913,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-machine-gunner-assistant"></span>
@@ -948,7 +953,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -956,6 +960,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-medic"></span>
@@ -995,7 +1000,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Аптечка
 * Физраствор
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1003,6 +1007,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-helicopter-pilot"></span>
@@ -1042,9 +1047,9 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Радиостанция AN/PRC-68
 * Компас
 * Карта (НАТО)
+* Саперная лопатка M1967
 * Фонарик
 * Фляжка
-* Саперная лопатка M1967
 |}
 
 <span id="us-hqc-role-helicopter-crew"></span>
@@ -1084,9 +1089,9 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Радиостанция AN/PRC-68
 * Компас
 * Карта (НАТО)
+* Саперная лопатка M1967
 * Фонарик
 * Фляжка
-* Саперная лопатка M1967
 |}
 
 <span id="us-hqc-role-crewman"></span>
@@ -1167,7 +1172,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1175,6 +1179,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sf-rifleman"></span>
@@ -1215,7 +1220,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1223,6 +1227,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sf-grenadier"></span>
@@ -1266,7 +1271,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1274,6 +1278,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sf-machine-gunner"></span>
@@ -1310,7 +1315,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1318,6 +1322,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* Фляжка
 |}
 
 <span id="us-hqc-role-sf-medic"></span>
@@ -1357,7 +1362,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * 7&times; Инъекция морфина
 * 6&times; Физраствор
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1365,6 +1369,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sf-rto"></span>
@@ -1404,7 +1409,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1412,6 +1416,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sf-sapper"></span>
@@ -1456,7 +1461,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1464,6 +1468,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sf-sharpshooter"></span>
@@ -1503,7 +1508,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1511,6 +1515,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sf-squad-leader"></span>
@@ -1556,7 +1561,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1564,6 +1568,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sfr-rifleman"></span>
@@ -1604,7 +1609,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1612,6 +1616,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sfr-grenadier"></span>
@@ -1655,7 +1660,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1663,6 +1667,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sfr-medic"></span>
@@ -1703,7 +1708,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * 7&times; Инъекция морфина
 * 6&times; Физраствор
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1711,6 +1715,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sfr-rto"></span>
@@ -1750,7 +1755,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1758,6 +1762,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sfr-sapper"></span>
@@ -1802,7 +1807,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1810,6 +1814,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sfr-sharpshooter"></span>
@@ -1849,7 +1854,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1857,6 +1861,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 <span id="us-hqc-role-sfr-squad-leader"></span>
@@ -1896,7 +1901,6 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Жгут
 * Инъекция морфина
 |
-* 2&times; Фляжка
 * Бинокль М22
 * Наручные часы
 * Радиостанция AN/PRC-68
@@ -1904,6 +1908,7 @@ SCR_GroupsManagerComponent.AreAllGroupsMajorityFull; эта проверка п�
 * Карта (НАТО)
 * Саперная лопатка M1967
 * Фонарик
+* 2&times; Фляжка
 |}
 
 == Советская армия (СССР) ==

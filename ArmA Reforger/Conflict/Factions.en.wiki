@@ -325,6 +325,11 @@ Disabled default slots are excluded. Where an equipment attachment slot is alrea
 duplicate initial-inventory requests for that same item are excluded from the count.
 Quantities describe configured preset contents; a full in-game verification is still pending.
 The existing us-hqc-role-* anchors are preserved. No collapsed Details/spoiler is used.
+Keep Other items in this order: M22 Binoculars, Wristwatch, AN/PRC-68 Radio, Compass,
+Map (NATO), M1967 Entrenching Tool, Flashlight, any additional items, Canteen last.
+TODO: Document installed magazines, their variants and loaded ammunition, including
+chambered rounds, separately from spare inventory. Check tracer ammunition and
+the presence or absence of magazines in squad-leader loadouts against in-game spawning.
 -->
 
 <span id="us-hqc-role-officer"></span>
@@ -358,7 +363,6 @@ The faction commander's preset loadout. Commander selection and responsibilities
 * Tourniquet
 * Morphine Injector
 |
-* Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -366,6 +370,7 @@ The faction commander's preset loadout. Commander selection and responsibilities
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* Canteen
 |}
 
 <span id="us-hqc-role-rifleman"></span>
@@ -403,7 +408,6 @@ A general-purpose infantry role for assaults, defence and other combat tasks.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -411,6 +415,7 @@ A general-purpose infantry role for assaults, defence and other combat tasks.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-driver"></span>
@@ -444,11 +449,11 @@ A role for transporting players and supplies. Transport squad membership provide
 |
 * M22 Binoculars
 * Wristwatch
+* AN/PRC-68 Radio
 * Compass
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
-* AN/PRC-68 Radio
 |}
 
 <span id="us-hqc-role-grenadier"></span>
@@ -490,7 +495,6 @@ An infantry role with an underslung grenade launcher for supporting the squad.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -498,6 +502,7 @@ An infantry role with an underslung grenade launcher for supporting the squad.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-automatic-rifleman"></span>
@@ -533,7 +538,6 @@ A light machine-gun role for suppressing the enemy and covering the squad's move
 * Tourniquet
 * Morphine Injector
 |
-* Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -541,6 +545,7 @@ A light machine-gun role for suppressing the enemy and covering the squad's move
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* Canteen
 |}
 
 <span id="us-hqc-role-rto"></span>
@@ -579,7 +584,6 @@ A role for maintaining radio communications with other squads and command.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -587,6 +591,7 @@ A role for maintaining radio communications with other squads and command.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sniper"></span>
@@ -626,7 +631,6 @@ A role for observation and precision fire against distant targets.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -634,6 +638,7 @@ A role for observation and precision fire against distant targets.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-combat-medic"></span>
@@ -672,7 +677,6 @@ The Assault squad's medical role, supporting wounded squad members during combat
 * 7&times; Morphine Injector
 * 6&times; Saline Solution
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -680,6 +684,7 @@ The Assault squad's medical role, supporting wounded squad members during combat
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-scout-rto"></span>
@@ -718,7 +723,6 @@ A reconnaissance role for observation and radio communication with command and f
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -726,6 +730,7 @@ A reconnaissance role for observation and radio communication with command and f
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-scout"></span>
@@ -763,7 +768,6 @@ A role for observation, locating enemy forces and reporting intelligence.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -771,6 +775,7 @@ A role for observation, locating enemy forces and reporting intelligence.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-light-at"></span>
@@ -809,7 +814,6 @@ An infantry role with light anti-tank weapons for engaging vehicles and supporti
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -817,6 +821,7 @@ An infantry role with light anti-tank weapons for engaging vehicles and supporti
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sapper"></span>
@@ -858,7 +863,6 @@ An engineering role for construction, dismantling structures and other engineeri
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -866,6 +870,7 @@ An engineering role for construction, dismantling structures and other engineeri
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-machine-gunner"></span>
@@ -903,7 +908,6 @@ A Machine Gun squad role for sustained fire support and suppression.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -911,6 +915,7 @@ A Machine Gun squad role for sustained fire support and suppression.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-machine-gunner-assistant"></span>
@@ -950,7 +955,6 @@ A supporting role for supplying the machine-gunner with ammunition, observing ta
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -958,6 +962,7 @@ A supporting role for supplying the machine-gunner with ammunition, observing ta
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-medic"></span>
@@ -997,7 +1002,6 @@ The Medic squad's preset role for treating and assisting casualties. Its loadout
 * Medical Kit
 * Saline Solution
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1005,6 +1009,7 @@ The Medic squad's preset role for treating and assisting casualties. Its loadout
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-helicopter-pilot"></span>
@@ -1044,9 +1049,9 @@ A role for flying helicopters on transport, resupply, evacuation and fire-suppor
 * AN/PRC-68 Radio
 * Compass
 * Map (NATO)
+* M1967 Entrenching Tool
 * Flashlight
 * Canteen
-* M1967 Entrenching Tool
 |}
 
 <span id="us-hqc-role-helicopter-crew"></span>
@@ -1086,9 +1091,9 @@ A helicopter crew role for onboard duties and vehicle servicing.
 * AN/PRC-68 Radio
 * Compass
 * Map (NATO)
+* M1967 Entrenching Tool
 * Flashlight
 * Canteen
-* M1967 Entrenching Tool
 |}
 
 <span id="us-hqc-role-crewman"></span>
@@ -1169,7 +1174,6 @@ A role for deploying and operating a mortar, engaging designated targets and res
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1177,6 +1181,7 @@ A role for deploying and operating a mortar, engaging designated targets and res
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sf-rifleman"></span>
@@ -1217,7 +1222,6 @@ The Special Forces Assault squad's basic infantry role.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1225,6 +1229,7 @@ The Special Forces Assault squad's basic infantry role.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sf-grenadier"></span>
@@ -1268,7 +1273,6 @@ A Special Forces Assault role with an underslung grenade launcher for fire suppo
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1276,6 +1280,7 @@ A Special Forces Assault role with an underslung grenade launcher for fire suppo
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sf-machine-gunner"></span>
@@ -1312,7 +1317,6 @@ The Special Forces Assault squad's machine-gun role for suppression and covering
 * Tourniquet
 * Morphine Injector
 |
-* Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1320,6 +1324,7 @@ The Special Forces Assault squad's machine-gun role for suppression and covering
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* Canteen
 |}
 
 <span id="us-hqc-role-sf-medic"></span>
@@ -1359,7 +1364,6 @@ The Special Forces Assault squad's medical role for assisting wounded squad memb
 * 7&times; Morphine Injector
 * 6&times; Saline Solution
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1367,6 +1371,7 @@ The Special Forces Assault squad's medical role for assisting wounded squad memb
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sf-rto"></span>
@@ -1406,7 +1411,6 @@ A Special Forces Assault role for maintaining radio communications within the sq
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1414,6 +1418,7 @@ A Special Forces Assault role for maintaining radio communications within the sq
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sf-sapper"></span>
@@ -1458,7 +1463,6 @@ The Special Forces Assault squad's engineering role.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1466,6 +1470,7 @@ The Special Forces Assault squad's engineering role.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sf-sharpshooter"></span>
@@ -1505,7 +1510,6 @@ A Special Forces Assault role for observation and precision fire against distant
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1513,6 +1517,7 @@ A Special Forces Assault role for observation and precision fire against distant
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sf-squad-leader"></span>
@@ -1558,7 +1563,6 @@ The Special Forces Assault squad's leader loadout. Selecting this loadout and be
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1566,6 +1570,7 @@ The Special Forces Assault squad's leader loadout. Selecting this loadout and be
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sfr-rifleman"></span>
@@ -1606,7 +1611,6 @@ The Special Forces Recon squad's basic infantry role.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1614,6 +1618,7 @@ The Special Forces Recon squad's basic infantry role.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sfr-grenadier"></span>
@@ -1657,7 +1662,6 @@ The reconnaissance variant of the Special Forces Grenadier role.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1665,6 +1669,7 @@ The reconnaissance variant of the Special Forces Grenadier role.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sfr-medic"></span>
@@ -1705,7 +1710,6 @@ The Special Forces Recon squad's medical role for assisting wounded squad member
 * 7&times; Morphine Injector
 * 6&times; Saline Solution
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1713,6 +1717,7 @@ The Special Forces Recon squad's medical role for assisting wounded squad member
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sfr-rto"></span>
@@ -1752,7 +1757,6 @@ The reconnaissance variant of the Special Forces Radio Operator role, used for r
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1760,6 +1764,7 @@ The reconnaissance variant of the Special Forces Radio Operator role, used for r
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sfr-sapper"></span>
@@ -1804,7 +1809,6 @@ The Special Forces Recon squad's engineering role.
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1812,6 +1816,7 @@ The Special Forces Recon squad's engineering role.
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sfr-sharpshooter"></span>
@@ -1851,7 +1856,6 @@ The reconnaissance variant of the Special Forces Sharpshooter role, used for obs
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1859,6 +1863,7 @@ The reconnaissance variant of the Special Forces Sharpshooter role, used for obs
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 <span id="us-hqc-role-sfr-squad-leader"></span>
@@ -1898,7 +1903,6 @@ The Special Forces Recon squad's leader loadout. Selecting this loadout and bein
 * Tourniquet
 * Morphine Injector
 |
-* 2&times; Canteen
 * M22 Binoculars
 * Wristwatch
 * AN/PRC-68 Radio
@@ -1906,6 +1910,7 @@ The Special Forces Recon squad's leader loadout. Selecting this loadout and bein
 * Map (NATO)
 * M1967 Entrenching Tool
 * Flashlight
+* 2&times; Canteen
 |}
 
 == Soviet Army (USSR) ==
