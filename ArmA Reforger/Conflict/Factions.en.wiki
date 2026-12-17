@@ -40,17 +40,367 @@ For squad listings, record: name; members and roles; functions; availability; di
 
 {{Wiki|TODO}}
 
-=== Role and objectives ===
-<!-- Describe the faction's objectives and contribution to victory in the tested scenario. -->
+=== HQC ===
 
-=== Squads and roles ===
-<!-- List the available squads, their members and roles, functions and requirements. -->
+==== Squads and roles ====
 
-=== Equipment and vehicles ===
-<!-- Summarise faction-specific equipment and vehicles. Link detailed catalogues when available. -->
+===== Player squads =====
 
-=== Distinctive features ===
-<!-- Describe practical strengths, limitations and differences from the other factions. -->
+The following describes the standard HQC configuration in '''Arma Reforger 1.9.0.42'''. Scenarios and server settings can change these limits.
+
+Starting groups are listed first, in their initial group-list order, followed by the remaining squad types. During a match, newly created groups are appended to the list; their creation order can vary.
+
+'''Creating new squads.''' In addition to rank, the game checks the occupancy of existing public groups of the same type. With the default setting, creating another group is blocked when two or more such groups are no more than half full. A group stops counting towards this restriction when it is '''strictly more than 50% full''': 4 players for a 6-player limit, 3 for a 4-player limit, and 2 for a 3-player or 2-player limit. Private groups are excluded from this check. The faction commander is exempt from the occupancy check.
+
+'''Group menu indicators.''' A rank insignia indicates an unmet rank requirement. A red player icon indicates that at least one public group of that type is no more than half full. This indicator and the availability check are separate: the player icon can appear while the squad type is still available for selection.
+
+'''Player limit''' is the maximum number of players in the group. '''Available roles''' lists preset loadouts, rather than a mandatory distribution of roles among players. Creation requirements apply to normal player-created squads; an empty cell indicates no additional rank requirement. Individual loadouts may have further rank requirements. Loadout selection, squad-leader appointment and saved loadouts are separate mechanics.
+
+The ''Features'' column lists gameplay abilities and bonuses associated with the squad type or its preset roles.
+
+'''The following groups are created when the scenario starts:'''
+# Commander
+# Reserves
+# Assault
+# Recon
+# Anti-Tank
+# Engineer
+# Transport
+
+{| class="wikitable"
+! Squad
+! Purpose and tasks
+! Player limit
+! Creation requirements
+! Available roles
+! Features
+|-
+| '''Commander'''
+| {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|Coordinating the faction's operations}}.
+| 1
+| Created by the scenario
+|
+# {{Link|#us-hqc-role-officer|Officer}}
+| Players join this group by being elected faction commander.
+|-
+| '''Reserves'''
+| A group for players outside specialist squads. Players removed from other squads may be transferred here.
+|
+| Created by the scenario; manual creation is disabled
+|
+# {{Link|#us-hqc-role-rifleman|Rifleman}}
+# {{Link|#us-hqc-role-driver|Driver}}
+|
+|-
+| '''Assault'''
+| Attacking and capturing objectives, defending positions and reinforcing friendly units.
+| 6
+|
+|
+# {{Link|#us-hqc-role-rifleman|Rifleman}}
+# {{Link|#us-hqc-role-grenadier|Grenadier}}
+# {{Link|#us-hqc-role-automatic-rifleman|Automatic Rifleman}}
+# {{Link|#us-hqc-role-rto|RTO}}
+# {{Link|#us-hqc-role-sniper|Sniper}}
+# {{Link|#us-hqc-role-combat-medic|Combat Medic}}
+|
+|-
+| '''Recon'''
+| Locating the enemy, observation, reporting intelligence and conducting sabotage operations.
+| 3
+|
+|
+# {{Link|#us-hqc-role-sniper|Sniper}}
+# {{Link|#us-hqc-role-scout-rto|Scout Radio Operator}}
+# {{Link|#us-hqc-role-scout|Scout}}
+| Can take the "Recon" order.
+|-
+| '''Anti-Tank'''
+| Engaging enemy vehicles and providing anti-tank support to infantry.
+| 4
+|
+|
+# {{Link|#us-hqc-role-light-at|Light AT Rifleman}}
+# {{Link|#us-hqc-role-rto|RTO}}
+|
+|-
+| '''Engineer'''
+| Establishing and developing bases, dismantling structures, clearing obstacles, repairs and supply support.
+| 2
+|
+|
+# {{Link|#us-hqc-role-sapper|Sapper}}
+| Faster construction, dismantling and repairs. Specialist orders include "Build", "Establish base", "Dismantle base" and "Clear obstacles".
+|-
+| '''Transport'''
+| Delivering supplies, transporting players and responding to transport and ammunition-resupply requests.
+| 2
+|
+|
+# {{Link|#us-hqc-role-driver|Driver}}
+| Faster supply loading and unloading, vehicle repairs, refuelling and vehicle ammunition resupply.
+|-
+| '''Machine Gun'''
+| Infantry fire support, suppression and covering approaches.
+| 3
+| Corporal or higher
+|
+# {{Link|#us-hqc-role-machine-gunner|Machine-Gunner}}
+# {{Link|#us-hqc-role-machine-gunner-assistant|Machine-Gunner Assistant}}
+|
+|-
+| '''Medic'''
+| Treatment, casualty assistance and evacuation.
+| 2
+|
+|
+# {{Link|#us-hqc-role-medic|Medic}}
+| Faster medical actions, including casualty examination, treatment and loading casualties into vehicles.
+|-
+| '''Heli Transport'''
+| Air transport of players and supplies, evacuation and fire support.
+| 4
+| Sergeant or higher
+|
+# {{Link|#us-hqc-role-helicopter-pilot|Helicopter Pilot}}
+# {{Link|#us-hqc-role-helicopter-crew|Helicopter Crew}}
+| Can respond to "Fire support" requests. Faster vehicle repairs, refuelling and ammunition resupply.
+|-
+| '''Mechanized'''
+| Operating armoured vehicles, providing fire support and transporting infantry.
+| 4
+| Sergeant or higher
+|
+# {{Link|#us-hqc-role-crewman|Crewman}}
+| The preset Crewman role provides faster vehicle repairs, refuelling and ammunition resupply.
+|-
+| '''Mortar'''
+| Mortar support for friendly units and coordination with observers.
+| 3
+| Corporal or higher
+|
+# {{Link|#us-hqc-role-mortar-operator|Mortar Operator}}
+# {{Link|#us-hqc-role-scout-rto|Scout Radio Operator}}
+| Can respond to "Fire support" requests.
+|-
+| '''Special Forces Assault'''
+| Assaults, raids, capturing objectives and defending positions.
+| 6
+| Captain or higher
+|
+# {{Link|#us-hqc-role-sf-rifleman|Special Forces}}
+# {{Link|#us-hqc-role-sf-grenadier|Special Forces Grenadier}}
+# {{Link|#us-hqc-role-sf-machine-gunner|Special Forces Machine-Gunner}}
+# {{Link|#us-hqc-role-sf-medic|Special Forces Medic}}
+# {{Link|#us-hqc-role-sf-rto|Special Forces Radio Operator}}
+# {{Link|#us-hqc-role-sf-sapper|Special Forces Sapper}}
+# {{Link|#us-hqc-role-sf-sharpshooter|Special Forces Sharpshooter}}
+# {{Link|#us-hqc-role-sf-squad-leader|Special Forces Squad Leader}}
+|
+|-
+| '''Special Forces Recon'''
+| Reconnaissance, observation and operations behind enemy lines.
+| 6
+| Major or higher
+|
+# {{Link|#us-hqc-role-sfr-rifleman|Special Forces - Recon}}
+# {{Link|#us-hqc-role-sfr-grenadier|Special Forces Grenadier - Recon}}
+# {{Link|#us-hqc-role-sfr-medic|Special Forces Medic - Recon}}
+# {{Link|#us-hqc-role-sfr-rto|Special Forces Radio Operator - Recon}}
+# {{Link|#us-hqc-role-sfr-sapper|Special Forces Sapper - Recon}}
+# {{Link|#us-hqc-role-sfr-sharpshooter|Special Forces Sharpshooter - Recon}}
+# {{Link|#us-hqc-role-sfr-squad-leader|Special Forces Squad Leader - Recon}}
+| Can take the "Recon" order.
+|}
+
+Commander selection and orders are explained in the {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}}. Specialist action-speed changes are documented in the {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|1.8 update changelog}}.
+
+<!-- Sources: Configs/Factions/US_Campaign.conf; Configs/GroupPresets/US/*.conf;
+Prefabs/MP/Campaign/CampaignFactionManager.et; Prefabs/MP/Campaign/CampaignLoadoutManager.et;
+Configs/Task/GroupTaskRelevanceConfig.conf; English localisation from the base game, 1.9.0.42.
+Starting groups: m_aPredefinedGroups in US_Campaign.conf, cross-checked against the initial
+faction-selection screen. New groups are appended in creation order.
+Availability: SCR_GroupsManagerComponent.GetAvailableGroupRoles;
+m_iFreeGroupAmountBeforeRestriction defaults to 2. No override was found in the
+checked standard MP prefabs, scenarios or worlds.
+Occupancy indicator: CreateGroupSettingsDialogUI.OnGroupRoleComboOpened calls
+SCR_GroupsManagerComponent.AreAllGroupsMajorityFull. This shows a warning when even
+one public group of the type is no more than half full.
+Static analysis of game data and scripts, cross-checked against group-selection screenshots;
+full in-game testing has not been performed.
+-->
+
+===== Player roles =====
+
+<span id="us-hqc-role-officer"></span>
+====== Officer ======
+
+The faction commander's preset loadout. Commander selection and responsibilities are described in the {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}}.
+
+<span id="us-hqc-role-rifleman"></span>
+====== Rifleman ======
+
+A general-purpose infantry role for assaults, defence and other combat tasks.
+
+<span id="us-hqc-role-driver"></span>
+====== Driver ======
+
+A role for transporting players and supplies. Transport squad membership provides faster supply loading and unloading.
+
+<span id="us-hqc-role-grenadier"></span>
+====== Grenadier ======
+
+An infantry role with an underslung grenade launcher for supporting the squad.
+
+<span id="us-hqc-role-automatic-rifleman"></span>
+====== Automatic Rifleman ======
+
+A light machine-gun role for suppressing the enemy and covering the squad's movement.
+
+<span id="us-hqc-role-rto"></span>
+====== RTO ======
+
+A role for maintaining radio communications with other squads and command.
+
+<span id="us-hqc-role-sniper"></span>
+====== Sniper ======
+
+A role for observation and precision fire against distant targets.
+
+<span id="us-hqc-role-combat-medic"></span>
+====== Combat Medic ======
+
+The Assault squad's medical role, supporting wounded squad members during combat.
+
+<span id="us-hqc-role-scout-rto"></span>
+====== Scout Radio Operator ======
+
+A reconnaissance role for observation and radio communication with command and fire-support units.
+
+<span id="us-hqc-role-scout"></span>
+====== Scout ======
+
+A role for observation, locating enemy forces and reporting intelligence.
+
+<span id="us-hqc-role-light-at"></span>
+====== Light AT Rifleman ======
+
+An infantry role with light anti-tank weapons for engaging vehicles and supporting infantry.
+
+<span id="us-hqc-role-sapper"></span>
+====== Sapper ======
+
+An engineering role for construction, dismantling structures and other engineering tasks. It provides speed bonuses for relevant construction actions and vehicle repairs.
+
+<span id="us-hqc-role-machine-gunner"></span>
+====== Machine-Gunner ======
+
+A Machine Gun squad role for sustained fire support and suppression.
+
+<span id="us-hqc-role-machine-gunner-assistant"></span>
+====== Machine-Gunner Assistant ======
+
+A supporting role for supplying the machine-gunner with ammunition, observing targets and providing cover.
+
+<span id="us-hqc-role-medic"></span>
+====== Medic ======
+
+The Medic squad's preset role for treating and assisting casualties. Its loadout differs from the Assault squad's Combat Medic preset.
+
+<span id="us-hqc-role-helicopter-pilot"></span>
+====== Helicopter Pilot ======
+
+A role for flying helicopters on transport, resupply, evacuation and fire-support missions.
+
+<span id="us-hqc-role-helicopter-crew"></span>
+====== Helicopter Crew ======
+
+A helicopter crew role for onboard duties and vehicle servicing.
+
+<span id="us-hqc-role-crewman"></span>
+====== Crewman ======
+
+A role for operating and servicing ground vehicles. It provides faster repairs, refuelling and vehicle ammunition resupply.
+
+<span id="us-hqc-role-mortar-operator"></span>
+====== Mortar Operator ======
+
+A role for deploying and operating a mortar, engaging designated targets and responding to fire-support requests.
+
+<span id="us-hqc-role-sf-rifleman"></span>
+====== Special Forces ======
+
+The Special Forces Assault squad's basic infantry role.
+
+<span id="us-hqc-role-sf-grenadier"></span>
+====== Special Forces Grenadier ======
+
+A Special Forces Assault role with an underslung grenade launcher for fire support.
+
+<span id="us-hqc-role-sf-machine-gunner"></span>
+====== Special Forces Machine-Gunner ======
+
+The Special Forces Assault squad's machine-gun role for suppression and covering the squad.
+
+<span id="us-hqc-role-sf-medic"></span>
+====== Special Forces Medic ======
+
+The Special Forces Assault squad's medical role for assisting wounded squad members.
+
+<span id="us-hqc-role-sf-rto"></span>
+====== Special Forces Radio Operator ======
+
+A Special Forces Assault role for maintaining radio communications within the squad and with other units.
+
+<span id="us-hqc-role-sf-sapper"></span>
+====== Special Forces Sapper ======
+
+The Special Forces Assault squad's engineering role.
+
+<span id="us-hqc-role-sf-sharpshooter"></span>
+====== Special Forces Sharpshooter ======
+
+A Special Forces Assault role for observation and precision fire against distant targets.
+
+<span id="us-hqc-role-sf-squad-leader"></span>
+====== Special Forces Squad Leader ======
+
+The Special Forces Assault squad's leader loadout. Selecting this loadout and being appointed squad leader are separate mechanics.
+
+<span id="us-hqc-role-sfr-rifleman"></span>
+====== Special Forces - Recon ======
+
+The Special Forces Recon squad's basic infantry role.
+
+<span id="us-hqc-role-sfr-grenadier"></span>
+====== Special Forces Grenadier - Recon ======
+
+The reconnaissance variant of the Special Forces Grenadier role.
+
+<span id="us-hqc-role-sfr-medic"></span>
+====== Special Forces Medic - Recon ======
+
+The Special Forces Recon squad's medical role for assisting wounded squad members.
+
+<span id="us-hqc-role-sfr-rto"></span>
+====== Special Forces Radio Operator - Recon ======
+
+The reconnaissance variant of the Special Forces Radio Operator role, used for reporting intelligence and maintaining communications.
+
+<span id="us-hqc-role-sfr-sapper"></span>
+====== Special Forces Sapper - Recon ======
+
+The Special Forces Recon squad's engineering role.
+
+<span id="us-hqc-role-sfr-sharpshooter"></span>
+====== Special Forces Sharpshooter - Recon ======
+
+The reconnaissance variant of the Special Forces Sharpshooter role, used for observation and precision fire.
+
+<span id="us-hqc-role-sfr-squad-leader"></span>
+====== Special Forces Squad Leader - Recon ======
+
+The Special Forces Recon squad's leader loadout. Selecting this loadout and being appointed squad leader are separate mechanics.
 
 == Soviet Army (USSR) ==
 
