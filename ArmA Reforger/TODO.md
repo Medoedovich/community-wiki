@@ -24,6 +24,7 @@
 
 - [ ] Указать дату выхода карты Арланд.
 - [ ] Указать дату выхода карты Колгуев.
+- [ ] На странице [Category:Arma Reforger](https://community.bistudio.com/wiki/Category:Arma_Reforger) указать дату начала Early Access на Xbox. Сверить её с датой начала Early Access на PC и, если даты совпадают, явно указать, что Early Access стал доступен на обеих платформах одновременно. Подтвердить даты официальным источником.
 
 ## Supplies and Logistics: дополнения и проверки
 
