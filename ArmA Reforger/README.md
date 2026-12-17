@@ -5,6 +5,7 @@
 | Статья | Материалы |
 | --- | --- |
 | Базовые взаимодействия | [Описание](Basic-Interactions/README.md), [English](Basic-Interactions/Basic-Interactions.en.wiki), [Русский](Basic-Interactions/Basic-Interactions.ru.wiki) |
+| AI Commanding (WIP) | [Описание](AI-Commanding/README.md), [English](AI-Commanding/AI-Commanding.en.wiki), [Русский](AI-Commanding/AI-Commanding.ru.wiki) |
 | Conflict: Factions (WIP) | [Описание и версии](Conflict/README.md), [English](Conflict/Factions.en.wiki), [Русский](Conflict/Factions.ru.wiki) |
 | Conflict: US Army (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/US.en.wiki), [Русский](Conflict/Factions/US.ru.wiki) |
 | Conflict: US Army roles (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/US/Roles.en.wiki), [Русский](Conflict/Factions/US/Roles.ru.wiki) |

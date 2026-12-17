@@ -4,7 +4,7 @@
 
 '''Группы ИИ армии США в Conflict''' — состав, задачи и особенности групп ботов армии США в ''Arma Reforger''. Отряды игроков описаны на странице {{Link|Arma Reforger:Conflict/Factions/US#Отряды игроков|Армия США в Conflict}}.
 
-Условия найма, управление, лимиты и удаление бойцов в HQC описаны в разделе {{Link|Arma Reforger:Conflict/Factions#Найм ботов|Найм ботов}}.
+Условия найма, управление, лимиты и удаление бойцов в HQC описаны в разделе {{Link|Arma Reforger:AI Commanding#HQC|Управление ИИ}}.
 
 {{TOC|subtoc
 |title= Оглавление

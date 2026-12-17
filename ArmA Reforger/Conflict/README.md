@@ -13,6 +13,7 @@
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
 - [Группы ИИ US в Legacy: сравнение с HQC и сценарные патрули](US-Legacy-AI-groups.ru.md).
 - [Найм ботов в HQC и Legacy: правила и основания проверки](AI-recruitment.ru.md).
+- Отдельная статья AI Commanding: [Описание](../AI-Commanding/README.md), [English](../AI-Commanding/AI-Commanding.en.wiki), [Русский](../AI-Commanding/AI-Commanding.ru.wiki).
 - [Статья Community Wiki](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions).
 - Страница US: [Arma Reforger:Conflict/Factions/US](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/US).
 - Адрес новой страницы Roles: [Arma Reforger:Conflict/Factions/US/Roles](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/US/Roles).
@@ -36,7 +37,7 @@
 
 ## Содержание и состояние
 
-**Общая статья Factions** содержит введение, область описания и версию данных, общий для US и USSR список стартовых групп HQC, правила создания отрядов и выбора ролей, а также раздел Recruiting AI внутри HQC. В нём описаны полномочия командира отряда, действия найма и удаления, управление, отсутствие дополнительного звания у Recruit, лимит четырёх ИИ отдельно от мест игроков и ограничения по доступности бойца. Применимость к Legacy не публикуется до завершения исследования. Данные основаны на ресурсах 1.9.0.42; проверки в запущенной игре остаются в TODO. Общая статья также содержит ссылку на US, текущие заготовки СССР и FIA и раздел сравнения фракций. Материалы СССР и FIA пока остаются здесь; их можно вынести по тому же образцу позже.
+**Общая статья Factions** содержит введение, область описания и версию данных, общий для US и USSR список стартовых групп HQC, правила создания отрядов и выбора ролей. В разделе Recruiting AI осталась краткая ссылка на отдельную статью AI Commanding: инструкция найма и удаления, управление и лимиты перенесены туда. Применимость к Legacy не публикуется до завершения исследования. Общая статья также содержит ссылку на US, текущие заготовки СССР и FIA и раздел сравнения фракций. Материалы СССР и FIA пока остаются здесь; их можно вынести по тому же образцу позже.
 
 **Страница Factions/US** содержит HQC → Squads and roles: 14 типов отрядов игроков, лимиты и звания, особенности и доступные роли. Ссылки каждой роли ведут на соответствующий раздел страницы Roles. Стартовые группы и общие правила доступны по ссылке на основную статью; сам список здесь не повторяется. Рядом с таблицей поясняется только значение пустой ячейки требований к званию. Раздел AI groups содержит краткую ссылку на отдельную страницу групп ИИ. Legacy остаётся заготовкой.
 
@@ -93,8 +94,9 @@
 
 ## Публикация правил найма
 
-1. Обновить общую Factions из [Factions.en.wiki](Factions.en.wiki). Инструкция найма относится только к HQC. Summary: `Add HQC AI recruitment guidance`.
-2. Обновить AI groups из [AI-groups.en.wiki](Factions/US/AI-groups.en.wiki): два отряда командира и девять групп для найма, блок important и ссылка на инструкцию HQC. Legacy остаётся TODO до завершения исследования. Summary: `Separate commander AI groups and highlight recruitment restrictions`.
+1. Создать AI Commanding из [AI-Commanding.en.wiki](../AI-Commanding/AI-Commanding.en.wiki). Инструкция найма относится только к HQC; Legacy остаётся TODO. Summary: `Create AI Commanding with HQC recruitment guidance`.
+2. Обновить общую Factions из [Factions.en.wiki](Factions.en.wiki): вместо подробной инструкции оставлена ссылка. Summary: `Move AI recruitment guidance to AI Commanding`.
+3. Обновить AI groups из [AI-groups.en.wiki](Factions/US/AI-groups.en.wiki), направив ссылку сразу на AI Commanding. Таблицы HQC и блок important сохранены, Legacy остаётся TODO. Summary: `Link recruitment guidance to AI Commanding`.
 
 ## Публикация страницы групп ИИ
 

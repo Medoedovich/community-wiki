@@ -4,7 +4,7 @@
 
 '''US Army AI groups in Conflict''' describes the composition, tasks and features of US Army AI groups in ''Arma Reforger''. For player squads, see {{Link|Arma Reforger:Conflict/Factions/US#Player squads|US Army in Conflict}}.
 
-For recruitment requirements, controls, limits and removing soldiers in HQC, see {{Link|Arma Reforger:Conflict/Factions#Recruiting AI|Recruiting AI}}.
+For recruitment requirements, controls, limits and removing soldiers in HQC, see {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}.
 
 {{TOC|subtoc
 |title= Contents
