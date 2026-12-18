@@ -9,6 +9,7 @@
 * {{Link|#Фракции, отряды и роли|Фракции, отряды и роли}}
 ** {{Link|#HQC|HQC}}
 *** {{Link|#Стартовые отряды|Стартовые отряды}}
+*** {{Link|#Отряды игроков|Отряды игроков}}
 *** {{Link|#Найм ботов|Найм ботов}}
 * {{Link|#Армия США|Армия США}}
 * {{Link|#Советская армия (СССР)|Советская армия (СССР)}}
@@ -71,17 +72,267 @@ Configs/Factions/USSR_Campaign.conf, m_aPredefinedGroups, base-game 1.9.0.42. --
 
 Роли — это готовые комплекты снаряжения, а не обязательное распределение бойцов в отряде. Некоторые комплекты требуют определённого звания. Выбор комплекта сам по себе не назначает игрока командиром отряда.
 
+==== Отряды игроков ====
+
+Ниже перечислены общие для US и USSR '''14 типов отрядов игроков HQC'''. Группы игроков FIA описаны {{Link|Arma Reforger:Conflict/Factions/FIA#Отряды игроков|отдельно}}. Пустая ячейка требований к созданию означает отсутствие дополнительного требования к званию.
+
+Ссылки US и USSR ведут к комплектам соответствующей фракции. Роли приведены в едином порядке; порядок ролей спецназа в игре различается между фракциями.
+
+{| class="wikitable"
+! №
+! Отряд
+! Назначение и задачи
+! Лимит игроков
+! Требования к созданию
+! Доступные роли
+! Особенности
+|-
+| 1
+| '''Командующий'''
+|
+* {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|Координация действий фракции}}.
+| 1
+| Создаётся сценарием
+|
+# Офицер ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-officer|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-officer|USSR}})
+|
+* В отряд попадает игрок, избранный командующим фракцией.
+|-
+| 2
+| '''Резерв'''
+|
+* Группа для игроков вне профильных отрядов.
+* Сюда могут переводиться исключённые из других групп игроки.
+|
+| Создаётся сценарием; обычное создание отключено
+|
+# Стрелок ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-rifleman|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rifleman|USSR}})
+# Водитель ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-driver|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-driver|USSR}})
+|
+|-
+| 3
+| '''Штурмовое'''
+|
+* Атака и захват объектов.
+* Оборона позиций.
+* Усиление союзных подразделений.
+| 6
+|
+|
+# Стрелок ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-rifleman|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rifleman|USSR}})
+# Гренадер ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-grenadier|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-grenadier|USSR}})
+# Стрелок-пулемётчик ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-automatic-rifleman|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-automatic-rifleman|USSR}})
+# Связист ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-rto|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rto|USSR}})
+# '''Снайпер''' ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sniper|US}}) &#124; '''Пехотный снайпер''' ({{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sharpshooter|USSR}})
+# Боевой медик ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-combat-medic|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-combat-medic|USSR}})
+|
+|-
+| 4
+| '''Разведывательное'''
+|
+* Поиск противника.
+* Наблюдение.
+* Передача разведывательных сведений.
+* Выполнение диверсионных операций.
+| 3
+|
+|
+# '''Снайпер''' ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sniper|US}}) &#124; '''Снайпер-разведчик''' ({{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-scout-sharpshooter|USSR}})
+# Радист-разведчик ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-scout-rto|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-scout-rto|USSR}})
+# Разведчик ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-scout|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-scout|USSR}})
+|
+* Может брать приказ «Разведка».
+|-
+| 5
+| '''Противотанковое'''
+|
+* Борьба с техникой противника.
+* Противотанковая поддержка пехоты.
+| 4
+|
+|
+# Лёгкий бронебойщик ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-light-at|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-light-at|USSR}})
+# Связист ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-rto|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rto|USSR}})
+|
+|-
+| 6
+| '''Инженерное'''
+|
+* Строительство и развитие баз.
+* Разборка сооружений.
+* Расчистка препятствий.
+* Ремонт.
+* Поддержка снабжения.
+| 2
+|
+|
+# Сапёр ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sapper|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sapper|USSR}})
+|
+* Ускоренное строительство.
+* Ускоренная разборка сооружений.
+* Ускоренный ремонт.
+* Приказ «Построить».
+* Приказ «Развернуть базу».
+* Приказ «Демонтировать базу».
+* Приказ «Устранить препятствия».
+|-
+| 7
+| '''Транспортное'''
+|
+* Доставка припасов.
+* Перевозка игроков.
+* Выполнение запросов на транспорт и подвоз боеприпасов.
+| 2
+|
+|
+# Водитель ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-driver|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-driver|USSR}})
+|
+* Ускоренные погрузка и выгрузка припасов.
+* Ускоренный ремонт техники.
+* Ускоренная заправка техники.
+* Ускоренное пополнение боекомплекта техники.
+|-
+| 8
+| '''Пулемётное'''
+|
+* Огневая поддержка пехоты.
+* Подавление противника.
+* Прикрытие направлений.
+| 3
+| От капрала и выше
+|
+# Пулемётчик ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-machine-gunner|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-machine-gunner|USSR}})
+# Помощник пулемётчика ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-machine-gunner-assistant|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-machine-gunner-assistant|USSR}})
+|
+|-
+| 9
+| '''Медицинское'''
+|
+* Лечение.
+* Помощь раненым.
+* Эвакуация.
+| 2
+|
+|
+# Врач ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-medic|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-medic|USSR}})
+|
+* Ускоренный осмотр раненых.
+* Ускоренное лечение.
+* Ускоренная загрузка раненых в транспорт.
+|-
+| 10
+| '''Вертолётное'''
+|
+* Воздушная перевозка игроков и припасов.
+* Эвакуация.
+* Огневая поддержка.
+| 4
+| От сержанта и выше
+|
+# Пилот вертолёта ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-helicopter-pilot|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-helicopter-pilot|USSR}})
+# Экипаж вертолёта ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-helicopter-crew|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-helicopter-crew|USSR}})
+|
+* Может выполнять запросы «Огневая поддержка».
+* Ускоренный ремонт техники.
+* Ускоренная заправка техники.
+* Ускоренное пополнение боекомплекта техники.
+|-
+| 11
+| '''Механизированное'''
+|
+* Применение бронетехники.
+* Огневая поддержка.
+* Перевозка пехоты.
+| 4
+| От сержанта и выше
+|
+# Член экипажа ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-crewman|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-crewman|USSR}})
+|
+Штатная роль экипажа даёт следующие бонусы:
+* Ускоренный ремонт техники.
+* Ускоренная заправка техники.
+* Ускоренное пополнение боекомплекта техники.
+|-
+| 12
+| '''Миномётное'''
+|
+* Миномётная поддержка союзных подразделений.
+* Взаимодействие с наблюдателями.
+| 3
+| От капрала и выше
+|
+# Миномётчик ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-mortar-operator|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-mortar-operator|USSR}})
+# '''Радист-разведчик''' ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-scout-rto|US}}) &#124; '''Связист''' ({{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-rto|USSR}})
+|
+* Может выполнять запросы «Огневая поддержка».
+|-
+| 13
+| '''Штурмовой спецназ'''
+|
+* Штурм объектов.
+* Рейды.
+* Захват позиций.
+* Оборона позиций.
+| 6
+| От капитана и выше
+|
+# Спецназ ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sf-rifleman|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-rifleman|USSR}})
+# Гранатомётчик спецназа ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sf-grenadier|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-grenadier|USSR}})
+# Пулемётчик спецназа ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sf-machine-gunner|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-machine-gunner|USSR}})
+# Врач спецназа ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sf-medic|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-medic|USSR}})
+# Радист спецназа ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sf-rto|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-rto|USSR}})
+# Сапёр спецназа ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sf-sapper|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-sapper|USSR}})
+# Снайпер спецназа ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sf-sharpshooter|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-sharpshooter|USSR}})
+# Командир спецназа ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sf-squad-leader|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sf-squad-leader|USSR}})
+|
+|-
+| 14
+| '''Разведывательный спецназ'''
+|
+* Разведка.
+* Наблюдение.
+* Действия в тылу противника.
+| 6
+| От майора и выше
+|
+# Боец спецназа (разведка) ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sfr-rifleman|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-rifleman|USSR}})
+# Гранатомётчик спецназа (разведка) ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sfr-grenadier|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-grenadier|USSR}})
+# Врач спецназа (разведка) ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sfr-medic|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-medic|USSR}})
+# Радист спецназа (разведка) ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sfr-rto|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-rto|USSR}})
+# Сапёр спецназа (разведка) ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sfr-sapper|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-sapper|USSR}})
+# Снайпер спецназа (разведка) ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sfr-sharpshooter|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-sharpshooter|USSR}})
+# Командир спецназа (разведка) ({{Link|Arma Reforger:Conflict/Factions/US/Roles#us-hqc-role-sfr-squad-leader|US}} &#124; {{Link|Arma Reforger:Conflict/Factions/USSR/Roles#ussr-hqc-role-sfr-squad-leader|USSR}})
+|
+* Может брать приказ «Разведка».
+|}
+
+Выбор командующего и приказы описаны в {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|руководстве HQ Commander}}. Ускорения действий специалистов указаны в {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|списке изменений обновления 1.8}}.
+
+<!-- Shared US/USSR HQC squads, base-game 1.9.0.42.
+Effective CampaignFactionManager.et overrides US_Campaign.conf / USSR_Campaign.conf and
+Configs/GroupPresets/US/*.conf / USSR/*.conf; names and role links from CampaignLoadoutManager.et.
+Shared row fields match in English: squad type, tasks, limit, creation requirement and features.
+All original faction role-link targets retained. Only role substitutions: Assault Sniper vs
+Sharpshooter; Recon Sniper vs Scout Sharpshooter; Mortar Scout Radio Operator vs RTO.
+Special Forces role options follow the US display order, while keeping both faction loadouts.
+RU spelling normalized; CORPORAL uses the shared AR-Rank_WestCorporal name (капрал),
+correcting the earlier standalone USSR translation. No gameplay rank requirement changed.
+Task relevance: Configs/Task/GroupTaskRelevanceConfig.conf. Creation checks:
+SCR_GroupsManagerComponent.GetAvailableGroupRoles; default free-group restriction count 2.
+Original US starting-group screenshots corroborate the seven initial types; USSR start order
+is checked from its configuration. Full live loadout / scenario verification remains pending. -->
+
 ==== Найм ботов ====
 
 Условия найма ИИ, порядок действий, лимиты и удаление бойцов описаны на странице {{Link|Arma Reforger:AI Commanding#HQC|Управление ИИ}}.
 
 == Армия США ==
 
-Отряды, роли и штатные комплекты армии США описаны на отдельной странице {{Link|Arma Reforger:Conflict/Factions/US|Армия США в Conflict}}.
+Роли, штатные комплекты и группы ИИ армии США описаны на отдельной странице {{Link|Arma Reforger:Conflict/Factions/US|Армия США в Conflict}}.
 
 == Советская армия (СССР) ==
 
-Отряды, роли и готовые комплекты советской армии описаны на странице {{Link|Arma Reforger:Conflict/Factions/USSR|Советская армия в Conflict}}.
+Роли, готовые комплекты и группы ИИ советской армии описаны на странице {{Link|Arma Reforger:Conflict/Factions/USSR|Советская армия в Conflict}}.
 
 == FIA ==
 
