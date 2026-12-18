@@ -7,12 +7,8 @@
 - Общие отряды игроков US/USSR: [English](Factions/Player-squads.en.wiki), [Русский](Factions/Player-squads.ru.wiki).
 - Общие группы ИИ US/USSR: [English](Factions/AI-groups.en.wiki), [Русский](Factions/AI-groups.ru.wiki).
 - Общая статья: [English](Factions.en.wiki), [Русский](Factions.ru.wiki).
-- Армия США: [English](Factions/US.en.wiki), [Русский](Factions/US.ru.wiki).
 - Роли армии США: [English](Factions/US/Roles.en.wiki), [Русский](Factions/US/Roles.ru.wiki).
-- Группы ИИ армии США: [English](Factions/US/AI-groups.en.wiki), [Русский](Factions/US/AI-groups.ru.wiki).
-- Советская армия (СССР): [English](Factions/USSR.en.wiki), [Русский](Factions/USSR.ru.wiki).
 - Роли СССР: [English](Factions/USSR/Roles.en.wiki), [Русский](Factions/USSR/Roles.ru.wiki).
-- Группы ИИ СССР: [English](Factions/USSR/AI-groups.en.wiki), [Русский](Factions/USSR/AI-groups.ru.wiki).
 - [Проверка конфигураций USSR HQC и отличий от US](USSR-HQC.ru.md).
 - FIA: [English](Factions/FIA.en.wiki), [Русский](Factions/FIA.ru.wiki).
 - Стартовый комплект FIA: [English](Factions/FIA/Roles.en.wiki), [Русский](Factions/FIA/Roles.ru.wiki).
@@ -49,9 +45,9 @@
 
 **Общая статья Factions** — обзор фракций и навигация. В HQC оставлены ссылки на отдельные Player squads, AI groups и AI Commanding. Стартовый список, правила создания, выбор роли и общая таблица US/USSR перенесены в Player squads; прежние якоря правил сохранены как скрытые переходы к ссылке. Данные комплектов, групп ИИ и FIA остаются в собственных статьях.
 
-**Страницы Factions/US и Factions/USSR** содержат краткую навигацию: Player squads ведёт на отдельную общую страницу Player squads, Player roles — на собственные комплекты фракции, AI groups — на общий каталог US/USSR. Таблица, пояснения и её источники перенесены в Factions; опустевшие разделы References удалены. Заголовки Player squads сохранены для существующих ссылок. Legacy остаётся заготовкой.
+**Прежние Factions/US и Factions/USSR** перенаправляют в соответствующие разделы Factions. В обзоре даны прямые ссылки на роли, обратные ссылки Roles ведут в эти разделы. Общие Player squads и AI groups доступны напрямую из Factions.
 
-**Общая страница Factions/AI groups** содержит два раздела: отряды командира стороны (два общих типа с предупреждением о невозможности найма) и группы для найма (двенадцать типов, девять доступны US). Всего 14 типов вместо 25 фракционных строк; три варианта помечены USSR only. Общие роли объединены с фракционным вооружением в одной строке, состав Fire Team показан отдельными списками US/USSR в одной ячейке. Особенности медицинского и ремонтного снаряжения, дополнительные ленты и вариант КЛМК сохранены. Старые US/AI groups и USSR/AI groups стали короткими указателями с сохранёнными якорями. Обзоры US и USSR ведут сразу на общую страницу. Legacy остаётся только TODO.
+**Общая страница Factions/AI groups** содержит два раздела: отряды командира стороны (два общих типа с предупреждением о невозможности найма) и группы для найма (двенадцать типов, девять доступны US). Всего 14 типов вместо 25 фракционных строк; три варианта помечены USSR only. Общие роли объединены с фракционным вооружением в одной строке, состав Fire Team показан отдельными списками US/USSR в одной ячейке. Особенности медицинского и ремонтного снаряжения, дополнительные ленты и вариант КЛМК сохранены. Старые US/AI groups и USSR/AI groups перенаправляют прямо на общую страницу. Обзоры US и USSR ведут сразу на общую страницу. Legacy остаётся только TODO.
 
 **Страница Factions/US/Roles** начинается со сводной таблицы из 34 строк: No., Name и Prefab. Название каждой роли ведёт к её разделу. В индивидуальных таблицах оставлены четыре столбца: Weapons and ammunition, Equipment, Medical supplies и Other items. Name и Prefab вынесены в сводку. Legacy оставлен отдельной заготовкой; обратная ссылка ведёт к отрядам US.
 
@@ -181,3 +177,24 @@
 | AI groups | [English](Factions/AI-groups.en.wiki) | `Link AI groups to the dedicated player squads page` |
 | US/Roles | [English](Factions/US/Roles.en.wiki) | `Link US role guidance to the dedicated squad page` |
 | USSR/Roles | [English](Factions/USSR/Roles.en.wiki) | `Link Soviet role guidance to the dedicated squad page` |
+
+
+## Перенаправления промежуточных страниц
+
+В Factions ссылки US/USSR ведут прямо на их Roles. Обратные ссылки из Roles возвращают к разделам US Army / Soviet Army (USSR). В AI Commanding переходы ведут сразу на общий каталог AI groups. Перенаправления используют нативный `#REDIRECT [[...]]` первой строкой: без WIP и шаблона Link, согласно [документации MediaWiki](https://www.mediawiki.org/wiki/Help:Redirects#Creating_a_redirect). Остальные статьи сохраняют ссылки через `{{Link}}`.
+
+Сначала опубликовать обновлённые Factions, Roles и AI Commanding, затем четыре перенаправления:
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| Factions | [English](Factions.en.wiki) | `Link directly to US and Soviet role pages` |
+| US/Roles | [English](Factions/US/Roles.en.wiki) | `Point US role navigation back to the faction overview` |
+| USSR/Roles | [English](Factions/USSR/Roles.en.wiki) | `Point Soviet role navigation back to the faction overview` |
+| AI groups | [English](Factions/AI-groups.en.wiki) | `Preserve legacy AI group section anchors` |
+| AI Commanding | [English](../AI-Commanding/AI-Commanding.en.wiki) | `Link directly to shared US and Soviet AI groups` |
+| US | [English](Factions/US.en.wiki) | `Redirect US overview to its Factions section` |
+| USSR | [English](Factions/USSR.en.wiki) | `Redirect Soviet overview to its Factions section` |
+| US/AI groups | [English](Factions/US/AI-groups.en.wiki) | `Redirect US AI groups to the shared catalogue` |
+| USSR/AI groups | [English](Factions/USSR/AI-groups.en.wiki) | `Redirect Soviet AI groups to the shared catalogue` |
+
+На целевых страницах сохранены скрытые якоря прежних разделов промежуточных страниц. Legacy ведёт к сведениям о версии/области описания; дополнительные сведения Legacy не добавлялись.

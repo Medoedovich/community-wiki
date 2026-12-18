@@ -1,6 +1,6 @@
 {{Wiki|WIP}}
 
-{{Link|Arma Reforger:Conflict/Factions/USSR|← Советская армия в Conflict}}
+{{Link|Arma Reforger:Conflict/Factions#Советская армия (СССР)|← Советская армия в Conflict}}
 
 '''Роли советской армии (СССР) в Conflict''' — роли игроков и готовые комплекты советской армии в ''Arma Reforger''. Типы отрядов, доступные роли и общие правила создания описаны на странице {{Link|Arma Reforger:Conflict/Factions/Player squads#HQC|Отряды игроков в Conflict}}.
 

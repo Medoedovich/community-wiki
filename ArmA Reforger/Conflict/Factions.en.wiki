@@ -18,6 +18,7 @@
 * {{Link|#References|References}}
 }}
 
+<span id="Legacy"></span>
 == Scope and version ==
 
 These articles describe the standard HQC configuration in '''Arma Reforger 1.9.0.42'''. Scenario settings and mods can change gameplay rules; saved loadouts can change role equipment.
@@ -42,6 +43,7 @@ Use the in-game names. Distinguish squad type, player-selected role and AI group
 For squad listings, record: name; members and roles; functions; availability; distinctive features.
 -->
 
+<span id="Squads_and_roles"></span>
 === HQC ===
 
 <span id="Starting_squads"></span>
@@ -59,13 +61,14 @@ For US and USSR AI group composition, tasks and availability, see {{Link|Arma Re
 
 For AI recruitment requirements, steps, limits and removing soldiers, see {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}.
 
+<span id="Player_roles"></span>
 == US Army ==
 
-For US Army roles, preset loadouts and AI groups, see {{Link|Arma Reforger:Conflict/Factions/US|US Army in Conflict}}.
+For US Army player roles and preset loadouts, see {{Link|Arma Reforger:Conflict/Factions/US/Roles|US Army roles}}.
 
 == Soviet Army (USSR) ==
 
-For Soviet Army roles, preset loadouts and AI groups, see {{Link|Arma Reforger:Conflict/Factions/USSR|Soviet Army in Conflict}}.
+For Soviet Army player roles and preset loadouts, see {{Link|Arma Reforger:Conflict/Factions/USSR/Roles|Soviet Army roles}}.
 
 == FIA ==
 

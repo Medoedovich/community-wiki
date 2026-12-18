@@ -43,7 +43,7 @@ By default, hold the '''~''' key on PC. On a controller, hold the left shoulder 
 * The default limit is '''four recruited AI per player group'''. It is shared by the group, not granted to every player separately.
 * Recruited AI are counted separately from the group's '''Player limit'''. Filling the player places does not use up the four AI places.
 * The soldier must belong to the '''same faction''' and be marked as recruitable. A soldier already recruited by another player group cannot be taken from it.
-* Some scenario units cannot be recruited. For US groups, this includes the {{Link|Arma Reforger:Conflict/Factions/US/AI_groups#Faction commander groups|defender Fire Team and Logistics Team drivers}}.
+* Some scenario units cannot be recruited. For US and USSR groups, this includes the {{Link|Arma Reforger:Conflict/Factions/AI groups#Faction commander groups|defender Fire Team and Logistics Team drivers}}.
 * Recruit and removal use the direct commanding menu while targeting a soldier; these commands are not offered in the map commanding menu.
 
 ==== Squad list and map ====
@@ -64,7 +64,7 @@ A live UI / screenshot check remains pending. -->
 
 As group leader, point at one of your recruited soldiers, open the commanding menu and select '''Remove from group'''. This removes that individual from the group's recruited AI and frees a place for another recruit. A removed soldier can be recruited again if the normal eligibility checks still pass.
 
-The faction commander’s ability to create and manage groups in HQC is separate from a player group leader recruiting individual soldiers. For US group availability, see {{Link|Arma Reforger:Conflict/Factions/US/AI_groups|US Army AI groups}}.
+The faction commander’s ability to create and manage groups in HQC is separate from a player group leader recruiting individual soldiers. For US and USSR group availability, see {{Link|Arma Reforger:Conflict/Factions/AI groups#HQC|US and USSR AI groups}}.
 
 <!-- Recruitment audit, 1.9.0.42:
 GameMode_CampaignHQC.et inherits Configs/Commanding/Commands.conf from GameMode_Campaign.et,

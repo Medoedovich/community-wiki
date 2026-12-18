@@ -9,9 +9,7 @@
 | Conflict: Factions (WIP) | [Описание и версии](Conflict/README.md), [English](Conflict/Factions.en.wiki), [Русский](Conflict/Factions.ru.wiki) |
 | Conflict: US/USSR player squads (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/Player-squads.en.wiki), [Русский](Conflict/Factions/Player-squads.ru.wiki) |
 | Conflict: US/USSR AI groups (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/AI-groups.en.wiki), [Русский](Conflict/Factions/AI-groups.ru.wiki) |
-| Conflict: US Army (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/US.en.wiki), [Русский](Conflict/Factions/US.ru.wiki) |
 | Conflict: US Army roles (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/US/Roles.en.wiki), [Русский](Conflict/Factions/US/Roles.ru.wiki) |
-| Conflict: Soviet Army (USSR) (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/USSR.en.wiki), [Русский](Conflict/Factions/USSR.ru.wiki) |
 | Conflict: Soviet Army roles (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/USSR/Roles.en.wiki), [Русский](Conflict/Factions/USSR/Roles.ru.wiki) |
 | Conflict: FIA (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA.en.wiki), [Русский](Conflict/Factions/FIA.ru.wiki) |
 | Conflict: FIA player loadouts (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Roles.en.wiki), [Русский](Conflict/Factions/FIA/Roles.ru.wiki) |

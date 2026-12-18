@@ -29,3 +29,6 @@
 3. Обновить [US/AI groups](../Conflict/Factions/US/AI-groups.en.wiki). Summary: `Link recruitment guidance to AI Commanding`.
 
 Исходники используют MediaWiki, ссылки через `{{Link}}` и оглавление `{{TOC|subtoc}}`. Изменения хранятся в файлах и обычных коммитах; обновление GitHub само по себе не публикует страницы вики.
+
+
+Ссылки на фракционные страницы групп ИИ заменены прямыми переходами к общему каталогу Factions/AI groups. Исключения для защитников и логистов уточнены как общие для US и USSR. Summary: `Link directly to shared US and Soviet AI groups`.
