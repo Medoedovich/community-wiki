@@ -1,0 +1,228 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions|← Factions in Conflict}}
+
+'''AI groups in Conflict''' compares the US and USSR AI group templates in ''Arma Reforger''. Player squads are covered in {{Link|Arma Reforger:Conflict/Factions#Player squads|Factions in Conflict}}. For recruitment controls, eligibility, limits and removing soldiers, see {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}. FIA groups are described {{Link|Arma Reforger:Conflict/Factions/FIA/AI groups|separately}}.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Faction commander groups|Faction commander groups}}
+** {{Link|#Recruitable groups|Recruitable groups}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+The standard HQC building catalogue in '''Arma Reforger 1.9.0.42''' provides '''11 US templates''' and '''14 USSR templates'''. Eleven types are shared; Maneuver Team, Anti-Tank Team and the KLMK Light Anti-Tank Team variant are USSR-only. The tables contain '''14 distinct types'''. AI count is the full preset strength, not a player limit. Scenario settings and mods can change availability and composition.
+
+* '''Small Living Quarters''' provide the two {{Link|#Faction commander groups|faction commander groups}}.
+* '''Large Living Quarters''' unlock nine US and twelve USSR {{Link|#Recruitable groups|recruitable groups}}.
+
+Tasks describe equipment-based uses. Autonomous specialist actions, including repairs and ammunition sharing, still need in-game verification.
+
+=== Faction commander groups ===
+
+{{Feature|important|2=Cannot be recruited into a player squad.}}
+
+A Logistics Team needs a separately provided supply truck, a source base and a resupply task configured through the commander’s Logistics interface.
+
+{| class="wikitable"
+! No.
+! Group
+! AI count
+! Composition
+! Purpose and tasks
+|-
+| 1
+| '''Fire Team (defenders)'''
+| 4
+|
+'''US'''
+* 1× Team Leader (M16A2)
+* 1× Automatic Rifleman (M249)
+* 1× Grenadier (M16A2 + M203)
+* 1× Light AT Rifleman (M16A2 + M72A3 LAW)
+'''USSR'''
+* 1× Squad Leader (AK-74 + GP-25)
+* 1× Automatic Rifleman (RPK-74)
+* 1× Anti-Tank Specialist (AKS-74U + RPG-7V1)
+* 1× Anti-Tank Specialist Assistant (AK-74)
+|
+* Base defence.
+|-
+| 2
+| '''Logistics Team'''
+| 2
+|
+* 2× Driver (US: M16 Carbine &#124; USSR: AKS-74U)
+|
+* Transporting supplies between bases.
+|}
+
+=== Recruitable groups ===
+
+These groups become available with Large Living Quarters. Their soldiers can be recruited by player group leaders, subject to recruitment limits.
+
+{| class="wikitable"
+! No.
+! Group
+! AI count
+! Composition
+! Purpose and tasks
+|-
+| 1
+| '''Fire Team'''
+| 4
+|
+'''US'''
+* 1× Team Leader (M16A2)
+* 1× Automatic Rifleman (M249)
+* 1× Grenadier (M16A2 + M203)
+* 1× Light AT Rifleman (M16A2 + M72A3 LAW)
+'''USSR'''
+* 1× Squad Leader (AK-74 + GP-25)
+* 1× Automatic Rifleman (RPK-74)
+* 1× Anti-Tank Specialist (AKS-74U + RPG-7V1)
+* 1× Anti-Tank Specialist Assistant (AK-74)
+|
+* Attacking and defending positions.
+* Infantry and anti-tank support.
+|-
+| 2
+| '''Maneuver Team''' (USSR only)
+| 2
+|
+* 1× Senior Rifleman (AK-74N)
+* 1× Light AT Rifleman (AK-74 + RPG-22)
+|
+* Supporting infantry movement.
+* Light anti-tank support.
+|-
+| 3
+| '''Light Fire Team'''
+| 4
+|
+* 1× Team Leader (US: M16A2) &#124; 1× Senior Rifleman (USSR: AK-74N)
+* 3× Rifleman (US: M16A2 &#124; USSR: AK-74)
+|
+* Security and infantry support.
+|-
+| 4
+| '''Grenadier Team'''
+| 4
+|
+* 1× Team Leader (US: M16A2) &#124; 1× Senior Rifleman (USSR: AK-74N)
+* 1× Automatic Rifleman (US: M249 &#124; USSR: RPK-74)
+* 2× Grenadier (US: M16A2 + M203 &#124; USSR: AK-74 + GP-25)
+|
+* Engaging infantry and covered positions.
+* Fire support.
+|-
+| 5
+| '''Light Anti-Tank Team'''
+| 4
+|
+* 1× Team Leader (US: M16A2) &#124; 1× Senior Rifleman (USSR: AK-74N)
+* 1× Automatic Rifleman (US: M249 &#124; USSR: RPK-74)
+* 2× Light AT Rifleman (US: M16A2 + M72A3 LAW &#124; USSR: AK-74 + RPG-22)
+|
+* Engaging enemy vehicles.
+* Anti-tank support for infantry.
+|-
+| 6
+| '''Anti-Tank Team''' (USSR only)
+| 4
+|
+* 1× Senior Rifleman (AK-74N)
+* 2× Anti-Tank Specialist (AKS-74U + RPG-7V1)
+* 1× Anti-Tank Specialist Assistant (AK-74)
+|
+* Engaging enemy vehicles with RPG-7V1 launchers.
+* Carrying additional RPG-7 rounds in the assistant’s loadout.
+|-
+| 7
+| '''Base of Fire Team'''
+| 4
+|
+* 1× Team Leader (US: M16A2) &#124; 1× Senior Rifleman (USSR: AK-74N)
+* 2× Automatic Rifleman (US: M249 &#124; USSR: RPK-74)
+* 1× Grenadier (US: M16A2 + M203 &#124; USSR: AK-74 + GP-25)
+|
+* Suppressing enemy positions.
+* Covering friendly movement.
+|-
+| 8
+| '''Machine Gun Team'''
+| 2
+|
+* 1× Machine-Gunner (US: M60 + M9 &#124; USSR: PKM + PM)
+* 1× Machine-Gunner Assistant (US: M16A2 &#124; USSR: AK-74)
+|
+* Sustained fire support.
+* Defending approaches.
+* Additional belts carried by the assistant: US — M60; USSR — PK.
+|-
+| 9
+| '''Patrol Team'''
+| 2
+|
+* 2× Rifleman (US: M16A2 &#124; USSR: AK-74)
+|
+* Patrolling and guarding positions.
+|-
+| 10
+| '''Medical Support Team'''
+| 2
+|
+* 2× Medic (US: M16A2 &#124; USSR: AK-74)
+|
+* Supporting infantry with additional medical supplies.
+* US: two M5 Medical Backpacks.
+* USSR: each medic carries a Soviet Medic Bag and a Medical Kit.
+|-
+| 11
+| '''Light Anti-Tank Team (KLMK)''' (USSR only)
+| 4
+|
+* 1× Senior Rifleman (AK-74N)
+* 1× Automatic Rifleman (RPK-74)
+* 2× Light AT Rifleman (AK-74 + RPG-22)
+|
+* Engaging enemy vehicles.
+* Anti-tank support for infantry.
+|-
+| 12
+| '''Engineer Team'''
+| 2
+|
+* 2× Sapper (US: M16A2 &#124; USSR: AK-74)
+|
+* Supporting infantry with repair equipment; each sapper carries a Repair Tool.
+|}
+
+The two USSR Light Anti-Tank Team templates have the same in-game group name. The KLMK suffix distinguishes the clothing variant, which uses separate character prefabs.
+
+<!-- Shared US/USSR AI catalogue, 1.9.0.42. Groups_EntityCatalog_US.conf: 20 entries,
+11 building-enabled; Groups_EntityCatalog_USSR.conf: 50 inherited entries, 14 building-enabled.
+Filter EditorData.m_eValidEditorModes includes BUILDING=32; omitted value defaults to EDIT=1.
+Composition resolved from m_aUnitPrefabSlots and actual AI character prefabs, not player roles.
+Small/Large LivingArea_*_Conflict_[US/USSR]_01: GROUPTYPE_ESSENTIAL / ENTITYTYPE_GROUP.
+Guard character prefabs and campaign Driver prefabs set m_bRecruitable=0.
+Transport group spawns two drivers with SCR_TransportUnitComponent, not a truck.
+All original roster counts, weapon labels and specialist-equipment notes are retained.
+Static resource/script audit; live menu order, availability and specialist behaviour pending. -->
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+* {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}}.
+
+[[Category:Arma Reforger/Content]]

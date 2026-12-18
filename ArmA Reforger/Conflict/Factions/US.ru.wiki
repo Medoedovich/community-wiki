@@ -31,7 +31,7 @@
 
 ==== Группы ИИ ====
 
-Типы групп ИИ, их состав, задачи и доступность описаны на странице {{Link|Arma Reforger:Conflict/Factions/US/AI_groups#HQC|Группы ИИ армии США}}.
+Типы групп ИИ, их состав, задачи и доступность описаны на странице {{Link|Arma Reforger:Conflict/Factions/AI groups#HQC|Общие группы ИИ US и USSR}}.
 
 == Legacy ==
 

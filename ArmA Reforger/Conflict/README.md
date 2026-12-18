@@ -4,6 +4,7 @@
 
 **Ранее сверены опубликованные редакции:** Factions 380108, US 380110 и Roles 380109. Подготовлены общий для US и USSR список стартовых отрядов и сводная таблица всех 34 ролей US.
 
+- Общие группы ИИ US/USSR: [English](Factions/AI-groups.en.wiki), [Русский](Factions/AI-groups.ru.wiki).
 - Общая статья: [English](Factions.en.wiki), [Русский](Factions.ru.wiki).
 - Армия США: [English](Factions/US.en.wiki), [Русский](Factions/US.ru.wiki).
 - Роли армии США: [English](Factions/US/Roles.en.wiki), [Русский](Factions/US/Roles.ru.wiki).
@@ -47,9 +48,9 @@
 
 **Общая статья Factions** содержит введение, область описания и версию данных, общий для US и USSR список стартовых групп HQC, правила создания отрядов и выбора ролей и единую таблицу 14 типов отрядов игроков. В одном столбце Available roles общие названия записаны как `Rifleman (US | USSR)`, различающиеся — как `Sniper (US) | Scout Sharpshooter (USSR)`; обозначения фракций ведут прямо на их роли. В разделе Recruiting AI осталась краткая ссылка на отдельную статью AI Commanding. Применимость к Legacy не публикуется до завершения исследования. Статья также ссылается на US, USSR и FIA и содержит заготовку сравнения фракций.
 
-**Страницы Factions/US и Factions/USSR** содержат краткую навигацию: Player squads ведёт на общую таблицу Factions, Player roles — на собственные комплекты фракции, AI groups — на собственные группы ИИ. Таблица, пояснения и её источники перенесены в Factions; опустевшие разделы References удалены. Заголовки Player squads сохранены для существующих ссылок. Legacy остаётся заготовкой.
+**Страницы Factions/US и Factions/USSR** содержат краткую навигацию: Player squads ведёт на общую таблицу Factions, Player roles — на собственные комплекты фракции, AI groups — на общий каталог US/USSR. Таблица, пояснения и её источники перенесены в Factions; опустевшие разделы References удалены. Заголовки Player squads сохранены для существующих ссылок. Legacy остаётся заготовкой.
 
-**Страница Factions/US/AI groups** разделяет 11 групп ботов HQC на два отряда командира стороны (Fire Team defenders и Logistics Team) и девять групп для найма. Запрет найма выделен блоком `{{Feature|important|2=Cannot be recruited into a player squad.}}`. Столбец Features убран; вооружение указано рядом с ролью в составе, сведения о медрюкзаках, ремкомплектах и дополнительных лентах сохранены в описаниях. Здесь же находятся условия доступности через малые/большие казармы и ссылка на инструкцию найма HQC. В Legacy оставлен только `{{Wiki|TODO}}`; подразделы Legacy удалены из оглавления. Предварительное сравнение и пять сценарных патрулей сохранены в отдельном исследовании, без переноса в публикационные исходники до завершения проверки.
+**Общая страница Factions/AI groups** содержит два раздела: отряды командира стороны (два общих типа с предупреждением о невозможности найма) и группы для найма (двенадцать типов, девять доступны US). Всего 14 типов вместо 25 фракционных строк; три варианта помечены USSR only. Общие роли объединены с фракционным вооружением в одной строке, состав Fire Team показан отдельными списками US/USSR в одной ячейке. Особенности медицинского и ремонтного снаряжения, дополнительные ленты и вариант КЛМК сохранены. Старые US/AI groups и USSR/AI groups стали короткими указателями с сохранёнными якорями. Обзоры US и USSR ведут сразу на общую страницу. Legacy остаётся только TODO.
 
 **Страница Factions/US/Roles** начинается со сводной таблицы из 34 строк: No., Name и Prefab. Название каждой роли ведёт к её разделу. В индивидуальных таблицах оставлены четыре столбца: Weapons and ammunition, Equipment, Medical supplies и Other items. Name и Prefab вынесены в сводку. Legacy оставлен отдельной заготовкой; обратная ссылка ведёт к отрядам US.
 
@@ -151,3 +152,16 @@
 | USSR | [English](Factions/USSR.en.wiki) | `Link Soviet squads to the shared HQC table` |
 
 Русские исходники обновлены одновременно. Прежний перевод Corporal как «ефрейтор» в отдельной странице USSR заменён на «капрал»: обе фракции используют общий ключ AR-Rank_WestCorporal. Игровые требования не менялись.
+
+
+## Общие группы ИИ — обновление
+
+Сначала создать [Arma Reforger:Conflict/Factions/AI groups](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/AI_groups), затем обновить обзоры фракций и прежние страницы групп ИИ. Сохранены их опубликованные якоря HQC, AI groups, Faction commander groups и Recruitable groups. Ссылки из других статей продолжают работать через короткие указатели. FIA и исследование Legacy не менялись.
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| Factions/AI groups | [English](Factions/AI-groups.en.wiki) | `Create shared US and USSR HQC AI group tables` |
+| US | [English](Factions/US.en.wiki) | `Link US AI groups to the shared catalogue` |
+| USSR | [English](Factions/USSR.en.wiki) | `Link Soviet AI groups to the shared catalogue` |
+| US/AI groups | [English](Factions/US/AI-groups.en.wiki) | `Move US AI groups to the shared HQC page` |
+| USSR/AI groups | [English](Factions/USSR/AI-groups.en.wiki) | `Move Soviet AI groups to the shared HQC page` |

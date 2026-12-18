@@ -31,7 +31,7 @@ Preset loadouts for all player roles are listed on {{Link|Arma Reforger:Conflict
 
 ==== AI groups ====
 
-For AI group types, composition, tasks and availability, see {{Link|Arma Reforger:Conflict/Factions/USSR/AI_groups#HQC|Soviet Army (USSR) AI groups}}.
+For AI group types, composition, tasks and availability, see {{Link|Arma Reforger:Conflict/Factions/AI groups#HQC|shared US and USSR AI groups}}.
 
 == Legacy ==
 

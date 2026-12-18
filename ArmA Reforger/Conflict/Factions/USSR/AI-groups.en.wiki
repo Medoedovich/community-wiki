@@ -1,10 +1,8 @@
 {{Wiki|WIP}}
 
-{{Link|Arma Reforger:Conflict/Factions/USSR|← Soviet Army in Conflict}}
+{{Link|Arma Reforger:Conflict/Factions/USSR|← USSR in Conflict}}
 
-'''Soviet Army (USSR) AI groups in Conflict''' describes the composition and uses of Soviet AI groups in ''Arma Reforger''. For player squads, see {{Link|Arma Reforger:Conflict/Factions/USSR#Player squads|Soviet Army in Conflict}}.
-
-For recruitment requirements, controls, limits and removing soldiers in HQC, see {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}.
+'''Soviet Army AI groups''' are described in the {{Link|Arma Reforger:Conflict/Factions/AI groups|shared US and USSR AI group catalogue}}.
 
 {{TOC|subtoc
 |title= Contents
@@ -14,206 +12,24 @@ For recruitment requirements, controls, limits and removing soldiers in HQC, see
 *** {{Link|#Faction commander groups|Faction commander groups}}
 *** {{Link|#Recruitable groups|Recruitable groups}}
 * {{Link|#Legacy|Legacy}}
-* {{Link|#References|References}}
 }}
 
 == HQC ==
 
 === AI groups ===
 
-The following lists the '''14 Soviet AI group templates''' available through the standard HQC building catalogue in '''Arma Reforger 1.9.0.42'''. The AI count is the group's full preset strength. Scenario settings and mods can change availability and composition.
-
-* '''Small Living Quarters''' provide the {{Link|#Faction commander groups|faction commander groups}}: the defender Fire Team and Logistics Team.
-* '''Large Living Quarters''' unlock twelve {{Link|#Recruitable groups|recruitable groups}}.
-
-The {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}} explains Operations and Logistics. Tasks below describe equipment-based uses; autonomous specialist actions, including repairs and ammunition sharing, still need in-game verification.
+{{Link|Arma Reforger:Conflict/Factions/AI groups#HQC|AI group composition, tasks and availability}}.
 
 ==== Faction commander groups ====
 
-{{Feature|important|2=Cannot be recruited into a player squad.}}
-
-A Logistics Team needs a separately provided supply truck, a source base and a resupply task configured through the commander’s Logistics interface.
-
-{| class="wikitable"
-! No.
-! Group
-! AI count
-! Composition
-! Purpose and tasks
-|-
-| 1
-| '''Fire Team (defenders)'''
-| 4
-|
-* 1× Squad Leader (AK-74 + GP-25)
-* 1× Automatic Rifleman (RPK-74)
-* 1× Anti-Tank Specialist (AKS-74U + RPG-7V1)
-* 1× Anti-Tank Specialist Assistant (AK-74)
-|
-* Base defence.
-|-
-| 2
-| '''Logistics Team'''
-| 2
-|
-* 2× Driver (AKS-74U)
-|
-* Transporting supplies between bases.
-|}
+{{Link|Arma Reforger:Conflict/Factions/AI groups#Faction commander groups|Defender Fire Team and Logistics Team}}.
 
 ==== Recruitable groups ====
 
-These twelve groups become available with Large Living Quarters. Their soldiers can be recruited by player group leaders, subject to recruitment limits.
-
-{| class="wikitable"
-! No.
-! Group
-! AI count
-! Composition
-! Purpose and tasks
-|-
-| 1
-| '''Fire Team'''
-| 4
-|
-* 1× Squad Leader (AK-74 + GP-25)
-* 1× Automatic Rifleman (RPK-74)
-* 1× Anti-Tank Specialist (AKS-74U + RPG-7V1)
-* 1× Anti-Tank Specialist Assistant (AK-74)
-|
-* Attacking and defending positions.
-* Infantry and anti-tank support.
-|-
-| 2
-| '''Maneuver Team'''
-| 2
-|
-* 1× Senior Rifleman (AK-74N)
-* 1× Light AT Rifleman (AK-74 + RPG-22)
-|
-* Supporting infantry movement.
-* Light anti-tank support.
-|-
-| 3
-| '''Light Fire Team'''
-| 4
-|
-* 1× Senior Rifleman (AK-74N)
-* 3× Rifleman (AK-74)
-|
-* Security and infantry support.
-|-
-| 4
-| '''Grenadier Team'''
-| 4
-|
-* 1× Senior Rifleman (AK-74N)
-* 1× Automatic Rifleman (RPK-74)
-* 2× Grenadier (AK-74 + GP-25)
-|
-* Engaging infantry and covered positions.
-* Fire support.
-|-
-| 5
-| '''Light Anti-Tank Team'''
-| 4
-|
-* 1× Senior Rifleman (AK-74N)
-* 1× Automatic Rifleman (RPK-74)
-* 2× Light AT Rifleman (AK-74 + RPG-22)
-|
-* Engaging enemy vehicles.
-* Anti-tank support for infantry.
-|-
-| 6
-| '''Anti-Tank Team'''
-| 4
-|
-* 1× Senior Rifleman (AK-74N)
-* 2× Anti-Tank Specialist (AKS-74U + RPG-7V1)
-* 1× Anti-Tank Specialist Assistant (AK-74)
-|
-* Engaging enemy vehicles with RPG-7V1 launchers.
-* Carrying additional RPG-7 rounds in the assistant’s loadout.
-|-
-| 7
-| '''Base of Fire Team'''
-| 4
-|
-* 1× Senior Rifleman (AK-74N)
-* 2× Automatic Rifleman (RPK-74)
-* 1× Grenadier (AK-74 + GP-25)
-|
-* Suppressing enemy positions.
-* Covering friendly movement.
-|-
-| 8
-| '''Machine Gun Team'''
-| 2
-|
-* 1× Machine-Gunner (PKM + PM)
-* 1× Machine-Gunner Assistant (AK-74)
-|
-* Sustained fire support.
-* Defending approaches.
-* The assistant carries additional PK belts.
-|-
-| 9
-| '''Patrol Team'''
-| 2
-|
-* 2× Rifleman (AK-74)
-|
-* Patrolling and guarding positions.
-|-
-| 10
-| '''Medical Support Team'''
-| 2
-|
-* 2× Medic (AK-74)
-|
-* Supporting infantry with medical supplies; both medics carry a Soviet Medic Bag and a Medical Kit.
-|-
-| 11
-| '''Light Anti-Tank Team (KLMK)'''
-| 4
-|
-* 1× Senior Rifleman (AK-74N)
-* 1× Automatic Rifleman (RPK-74)
-* 2× Light AT Rifleman (AK-74 + RPG-22)
-|
-* Engaging enemy vehicles.
-* Anti-tank support for infantry.
-|-
-| 12
-| '''Engineer Team'''
-| 2
-|
-* 2× Sapper (AK-74)
-|
-* Supporting infantry with repair equipment; each sapper carries a Repair Tool.
-|}
-
-The two Light Anti-Tank Team entries use different character prefabs: the second is the KLMK clothing variant. The KLMK suffix here distinguishes the templates; their in-game group names are identical.
-
-<!-- AI groups, 1.9.0.42: effective Groups_EntityCatalog_USSR.conf contains 50 entries;
-14 have EditorData.m_eValidEditorModes including BUILDING (32). Other entries excluded.
-Small/Large LivingArea_*_Conflict_USSR_01 providers: GROUPTYPE_ESSENTIAL / ENTITYTYPE_GROUP.
-Composition and weapons resolved from actual inherited AI character prefabs, not player role kits.
-Guard characters and Campaign_USSR_Player_Driver have m_bRecruitable=0.
-Logistics group spawns two drivers with SCR_TransportUnitComponent; it does not spawn a truck.
-KLMK LAT is a separate catalogue resource with the same display name as regular LAT.
-No automatic engineer/medic abilities inferred from names. Static audit; live menu order,
-availability, composition and recruitment remain to be verified. -->
+{{Link|Arma Reforger:Conflict/Factions/AI groups#Recruitable groups|Recruitable group tables}}.
 
 == Legacy ==
 
 {{Wiki|TODO}}
-
-== References ==
-
-<references />
-
-* {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|HQ Commander guide}}.
 
 [[Category:Arma Reforger/Content]]
