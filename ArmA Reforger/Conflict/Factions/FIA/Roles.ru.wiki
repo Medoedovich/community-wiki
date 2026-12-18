@@ -1,0 +1,856 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions/FIA|← FIA в Conflict}}
+
+'''Комплекты игроков FIA в Conflict''' — случайное стартовое снаряжение FIA в ''Arma Reforger 1.9.0.42''. Отряды игроков описаны на странице {{Link|Arma Reforger:Conflict/Factions/FIA#Отряды игроков|FIA в Conflict}}. Конфигурации, моды и сценарии могут менять состав.
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Комплект игрока|Комплект игрока}}
+** {{Link|#Стартовые варианты|Стартовые варианты}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Комплект игрока ===
+
+'''Зарегистрированных комплектов игрока: 1'''
+
+{| class="wikitable"
+! №
+! Название
+! Prefab
+|-
+| 1
+| {{Link|#fia-hqc-role-randomized|Случайная экипировка}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player.et|Campaign_FIA_Player.et}}
+|}
+
+<span id="fia-hqc-role-randomized"></span>
+==== Случайная экипировка ====
+
+Комплект выбирается из базового prefab и девятнадцати включённых вариантов: всего '''двадцать кандидатов'''.<ref name="fia-random">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Loadout/SCR_PlayerLoadout.c#L13-L17|Случайный выбор комплекта}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/EditableEntity/SCR_EditableEntityComponentClass.c#L23-L73|Выбор варианта}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/EditableEntity/SCR_EditableEntityVariantData.c#L1-L8|Участие базового варианта}}.</ref> Во всех настроен ПМ, но отличаются одежда, запасные магазины и некоторые носимые предметы. Это не отдельные выбираемые специализированные роли. Магазин под оружием установлен в него; запасные указаны отдельно. Таблицы описывают настроенные запросы снаряжения; фактическое появление и размещение предметов ещё нужно сверить в игре.
+
+=== Стартовые варианты ===
+
+Названия ниже обозначают варианты prefab, а не дополнительные роли. Ссылки Prefab открывают Arma Reforger Tools через <code>enfusion://</code>.
+
+{| class="wikitable"
+! №
+! Вариант
+! Prefab
+|-
+| 1
+| {{Link|#fia-hqc-variant-default|Базовый вариант}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player.et|Campaign_FIA_Player.et}}
+|-
+| 2
+| {{Link|#fia-hqc-variant-01|Вариант 01}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant01.et|Campaign_FIA_Player_Variant01.et}}
+|-
+| 3
+| {{Link|#fia-hqc-variant-02|Вариант 02}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant02.et|Campaign_FIA_Player_Variant02.et}}
+|-
+| 4
+| {{Link|#fia-hqc-variant-03|Вариант 03}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant03.et|Campaign_FIA_Player_Variant03.et}}
+|-
+| 5
+| {{Link|#fia-hqc-variant-04|Вариант 04}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant04.et|Campaign_FIA_Player_Variant04.et}}
+|-
+| 6
+| {{Link|#fia-hqc-variant-05|Вариант 05}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant05.et|Campaign_FIA_Player_Variant05.et}}
+|-
+| 7
+| {{Link|#fia-hqc-variant-06|Вариант 06}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant06.et|Campaign_FIA_Player_Variant06.et}}
+|-
+| 8
+| {{Link|#fia-hqc-variant-07|Вариант 07}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant07.et|Campaign_FIA_Player_Variant07.et}}
+|-
+| 9
+| {{Link|#fia-hqc-variant-08|Вариант 08}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant08.et|Campaign_FIA_Player_Variant08.et}}
+|-
+| 10
+| {{Link|#fia-hqc-variant-09|Вариант 09}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant09.et|Campaign_FIA_Player_Variant09.et}}
+|-
+| 11
+| {{Link|#fia-hqc-variant-10|Вариант 10}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant10.et|Campaign_FIA_Player_Variant10.et}}
+|-
+| 12
+| {{Link|#fia-hqc-variant-11|Вариант 11}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant11.et|Campaign_FIA_Player_Variant11.et}}
+|-
+| 13
+| {{Link|#fia-hqc-variant-12|Вариант 12}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant12.et|Campaign_FIA_Player_Variant12.et}}
+|-
+| 14
+| {{Link|#fia-hqc-variant-13|Вариант 13}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant13.et|Campaign_FIA_Player_Variant13.et}}
+|-
+| 15
+| {{Link|#fia-hqc-variant-14|Вариант 14}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant14.et|Campaign_FIA_Player_Variant14.et}}
+|-
+| 16
+| {{Link|#fia-hqc-variant-15|Вариант 15}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant15.et|Campaign_FIA_Player_Variant15.et}}
+|-
+| 17
+| {{Link|#fia-hqc-variant-16|Вариант 16}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant16.et|Campaign_FIA_Player_Variant16.et}}
+|-
+| 18
+| {{Link|#fia-hqc-variant-17|Вариант 17}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant17.et|Campaign_FIA_Player_Variant17.et}}
+|-
+| 19
+| {{Link|#fia-hqc-variant-18|Вариант 18}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant18.et|Campaign_FIA_Player_Variant18.et}}
+|-
+| 20
+| {{Link|#fia-hqc-variant-19|Вариант 19}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant19.et|Campaign_FIA_Player_Variant19.et}}
+|}
+
+<span id="fia-hqc-variant-default"></span>
+==== Базовый вариант ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Вязаная шапка (черная)
+* Куртка TAZ 83
+* Штаны (темно-серые)
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-01"></span>
+==== Вариант 01 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Кепка (Alsworth ltd.)
+* Куртка TAZ 83
+* Штаны (темно-коричневые)
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+* Кожаные перчатки
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-02"></span>
+==== Вариант 02 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Вязаная шапка (черная)
+* Водолазка (синяя)
+* Брюки M70
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+* Шерстяные перчатки
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-03"></span>
+==== Вариант 03 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Кепка M70
+* Джинсовая куртка
+* Штаны TAZ 83
+* Армейские ботинки (советские)
+* Кожаная плечевая сумка
+|
+* 3&times; Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-04"></span>
+==== Вариант 04 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Берет (черный)
+* Парка M70
+* Штаны (темно-коричневые)
+* Армейские ботинки (США)
+* Рюкзак «Колобок»
+|
+* Бинт
+* 2&times; Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-05"></span>
+==== Вариант 05 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Кепка (лесопилка)
+* Джинсовая куртка
+* Брюки M70
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-06"></span>
+==== Вариант 06 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Кепка (Alsworth ltd.)
+* Куртка TAZ 83
+* Штаны TAZ 83
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-07"></span>
+==== Вариант 07 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Змеёвка (черная)
+* Дождевик (зеленый)
+* Штаны TAZ 83
+* Армейские ботинки (советские)
+* Кожаная плечевая сумка
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-08"></span>
+==== Вариант 08 ====
+
+Размещение фонарика в этом варианте требует проверки в игре.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Змеёвка (красная)
+* Парка M70
+* Костюм (черные брюки)
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-09"></span>
+==== Вариант 09 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Кепка (FK Dynamo)
+* Хлопковая рубашка
+* Брюки M70
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-10"></span>
+==== Вариант 10 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* РГД-5
+|
+* Кепка
+* Водолазка (серая)
+* Штаны TAZ 83
+* Ботинки танкиста
+* Плечевая сумка
+* Кожаные перчатки
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-11"></span>
+==== Вариант 11 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Берет (бежевый)
+* Куртка TAZ 83
+* Рыбацкие штаны (зеленые)
+* Армейские ботинки (советские)
+* Рюкзак M70
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-12"></span>
+==== Вариант 12 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Плоская кепка (светло-серая)
+* Хлопковая рубашка
+* Штаны TAZ 83
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-13"></span>
+==== Вариант 13 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Вязаная шапка (красная)
+* Водолазка (синяя)
+* Штаны TAZ 83
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-14"></span>
+==== Вариант 14 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Берет (коричневый)
+* Парка M70
+* Штаны (темно-серые)
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-15"></span>
+==== Вариант 15 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Плоская кепка (синяя)
+* Водолазка (бежевая)
+* Штаны TAZ 83
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-16"></span>
+==== Вариант 16 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Хлопковая рубашка
+* Брюки M70
+* Ботинки танкиста
+* Рюкзак «Колобок»
+* Шерстяные перчатки
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-17"></span>
+==== Вариант 17 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Прочее носимое оружие и боеприпасы'''
+* РГД-5
+|
+* Плоская кепка (темно-серая)
+* Водолазка (синяя)
+* Штаны TAZ 83
+* Армейские ботинки (советские)
+* Вещмешок
+|
+* 2&times; Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-18"></span>
+==== Вариант 18 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Плоская кепка (синяя)
+* Хлопковая рубашка
+* Штаны TAZ 83
+* Ботинки для джунглей
+* Вещмешок (черный)
+|
+* 2&times; Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<span id="fia-hqc-variant-19"></span>
+==== Вариант 19 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Оружие и боеприпасы
+! Снаряжение
+! Медицина
+! Остальное
+|-
+|
+'''Оружие и заряженные боеприпасы'''
+* ПМ
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+
+'''Запасные магазины и ленты'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|Магазин для ПМ, 8 патр., 9×18 мм}}
+|
+* Вязаная шапка (черная)
+* Дождевик (оранжевый)
+* Брюки M70
+* Армейские ботинки (советские)
+* Рюкзак «Колобок»
+|
+* Бинт
+* Жгут
+|
+* Бинокль Б8
+* Р-148Е
+* Компас Адрианова
+* Карта (FIA)
+* Фонарик
+* Список покупок
+* Фляжка
+|}
+
+<!-- One registered FIA player loadout, twenty randomizer candidates (base included).
+Inherited inventory resolved with the same counting rules as US/USSR. No per-bullet breakdown.
+Other items: B8, watch if present, R-148E, compass, FIA map, entrenching tool if present,
+flashlight, additional items (Shopping List), Canteen last. Quantities retained.
+Variant08 flashlight still targets Jacket_TAZ83_01 despite equipped Jacket_M70.
+Configured requests are documented; native fallback/actual placement not established.
+Variants03/17/18 have extra bandages, 04 an extra tourniquet, 10/17 an RGD-5.
+Spare PM magazines: 01/04/19 two, 18 three, all other candidates one. -->
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

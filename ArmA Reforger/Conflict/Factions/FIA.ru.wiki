@@ -1,0 +1,122 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions|← Фракции в Conflict}}
+
+'''FIA в Conflict''' — отряды игроков, стартовые комплекты и шаблоны ИИ FIA в ''Arma Reforger''. {{Link|https://reforger.armaplatform.com/news/partisan-update|Обновление 1.7}} сделало FIA игровой фракцией с тайниками снаряжения и развёртываемыми укрытиями.<ref name="fia-update">{{Link|https://reforger.armaplatform.com/news/partisan-update|Обновление 1.7}}, Bohemia Interactive.</ref>
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Отряды и роли|Отряды и роли}}
+*** {{Link|#Отряды игроков|Отряды игроков}}
+*** {{Link|#Создание отрядов|Создание отрядов}}
+*** {{Link|#Комплект игрока|Комплект игрока}}
+*** {{Link|#Группы ИИ|Группы ИИ}}
+** {{Link|#Вступление в FIA|Вступление в FIA}}
+** {{Link|#Стартовое снаряжение и развитие|Стартовое снаряжение и развитие}}
+** {{Link|#Тайники оружия и припасы|Тайники оружия и припасы}}
+** {{Link|#Появление и укрытия|Появление и укрытия}}
+** {{Link|#Оружие, снаряжение и техника|Оружие, снаряжение и техника}}
+** {{Link|#Отношения и статус Renegade|Отношения и статус Renegade}}
+** {{Link|#Практические советы|Практические советы}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+Ниже описана общая конфигурация HQC в '''Arma Reforger 1.9.0.42'''. Сценарий и моды могут менять её. У FIA не настроены специализированные пресеты отрядов, стартовые группы Commander и Reserves и доступный командующий фракцией. Для её кампанийной фракции отключён захват баз. Эти настройки не описывают снаряжение и возможности каждого бойца ИИ FIA.
+
+=== Отряды и роли ===
+
+==== Отряды игроков ====
+
+{| class="wikitable"
+! №
+! Отряд
+! Назначение и задачи
+! Лимит игроков
+! Требования к созданию
+! Доступные комплекты
+! Особенности
+|-
+| 1
+| '''Отряд игроков'''
+|
+* Координация действий, выбранных игроками.
+* Совместные действия партизанской группы.
+| 6
+|
+
+|
+# {{Link|Arma Reforger:Conflict/Factions/FIA/Roles#fia-hqc-role-randomized|Случайная экипировка}}
+|
+* Нет пресетов штурмового, разведывательного, инженерного и других специализированных отрядов.
+|}
+
+==== Создание отрядов ====
+
+FIA использует путь создания групп для фракций '''без настроенных ролей отряда'''. Меню требует свободной частоты группы и блокирует создание ещё одного отряда, если игрок — единственный участник текущей группы либо уже существует пустая группа FIA.<ref name="fia-create">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupsManagerComponent.c#L1351-L1383|Проверки создания группы}}.</ref> При переходе игрока в FIA менеджер ищет доступную группу и при необходимости может создать новую. Фиксированного набора из семи стартовых специализированных отрядов нет.<ref name="fia-join">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupsManagerComponent.c#L1101-L1115|Вступление в группу фракции или её создание}}.</ref>
+
+Проверка заполнения специализированных типов отрядов US и USSR относится к другому пути создания. Выбор случайного комплекта не назначает игрока командиром группы.
+
+==== Комплект игрока ====
+
+Для FIA зарегистрирован один комплект игрока: '''Случайная экипировка'''. Базовый персонаж и девятнадцать вариантов дают '''двадцать кандидатов для случайного выбора''', а не двадцать специализированных ролей. Полный настроенный состав: {{Link|Arma Reforger:Conflict/Factions/FIA/Roles#HQC|Комплекты игроков FIA}}.
+
+==== Группы ИИ ====
+
+Группы ИИ FIA используют отдельные шаблоны персонажей и снаряжение. Пять шаблонов с доступом через каталог строительства и остальные записи каталога описаны на странице {{Link|Arma Reforger:Conflict/Factions/FIA/AI_groups#HQC|Группы ИИ FIA}}. Найм отдельных бойцов: {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}.
+
+=== Вступление в FIA ===
+
+{{Wiki|TODO}}
+<!-- Check faction selection, player-slot limits and scenario conditions. -->
+
+=== Стартовое снаряжение и развитие ===
+
+{{Wiki|TODO}}
+<!-- Verify progression, equipment retention, ranks and unlocks after death or faction changes. -->
+
+=== Тайники оружия и припасы ===
+
+{{Wiki|TODO}}
+<!-- Describe finding caches, the shopping list, obtaining and spending supplies, and captured lists. -->
+
+=== Появление и укрытия ===
+
+{{Wiki|TODO}}
+<!-- Verify initial spawn, respawn, tent deployment, supply costs, destruction and limits. -->
+
+=== Оружие, снаряжение и техника ===
+
+{{Wiki|TODO}}
+<!-- Distinguish starting, cached and captured equipment; describe availability and costs. -->
+
+=== Отношения и статус Renegade ===
+
+{{Wiki|TODO}}
+<!-- Verify relations with AI and other factions, friendly-fire consequences and returning from Renegade. -->
+
+=== Практические советы ===
+
+{{Wiki|TODO}}
+<!-- Test reconnaissance, sabotage, ambushes, collecting and selling equipment, supply-depot destruction, base development, AI placement and defence. State scenario, version and conditions. -->
+
+<!-- FIA HQC audit, 1.9.0.42: effective CampaignFactionManager overrides FIA_Campaign.conf
+to playable=1, commander available=0, capture bases=0. No group-role presets/predefined groups.
+Campaign_PlayableGroup inherits PlayableGroup m_iMaxMembers=6. Generic group-creation checks
+are used when IsGroupRolesConfigured is false. Do not copy the army specialist roster to FIA.
+CampaignLoadoutManager registers one FIA loadout; GetLoadoutResource randomizes its variants.
+Static resource/script audit; live UI and spawn verification remain pending. -->
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

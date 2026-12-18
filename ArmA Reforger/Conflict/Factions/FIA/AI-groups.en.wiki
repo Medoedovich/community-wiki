@@ -1,0 +1,201 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions/FIA|← FIA in Conflict}}
+
+'''FIA AI groups in Conflict''' describes FIA group templates and their configured composition in ''Arma Reforger 1.9.0.42''. These use AI character prefabs, separately from the randomized {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA player loadout}}.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Building catalogue groups|Building catalogue groups}}
+** {{Link|#Recruiting soldiers|Recruiting soldiers}}
+** {{Link|#Other catalogue templates|Other catalogue templates}}
+** {{Link|#Scenario patrols and defenders|Scenario patrols and defenders}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+The faction group catalogue contains '''thirteen templates'''. '''Five''' are enabled for purchase through building mode and accepted by the FIA Living Quarters group-size filters. The other eight catalogue entries are listed separately; catalogue presence alone does not establish where a scenario deploys them. The AI count is the full configured group strength.
+
+=== Building catalogue groups ===
+
+The FIA Living Quarters provider supports commanding AI and has a '''Sergeant''' access-rank setting. Group creation depends on a usable friendly provider, supplies and AI limits. FIA has no available faction commander; this is separate from the US/USSR commander-group catalogue split. The tasks below describe equipment-based uses, with autonomous specialist actions still requiring verification.
+
+{| class="wikitable"
+! No.
+! Group
+! AI count
+! Composition
+! Purpose and tasks
+|-
+| 1
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et|Fire Team}}'''
+| 5
+|
+* 1× Squad Leader (Sa-58V)
+* 1× Anti-Tank Specialist (Sa-58P + RPG-7V1)
+* 2× Rifleman (Sa-58P)
+* 1× Light AT Rifleman (Sa-58P + RPG-75)
+|
+* Attacking and defending positions.
+* Infantry and anti-tank support.
+|-
+| 2
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_Team_LAT.et|Light Anti-Tank Team}}'''
+| 4
+|
+* 2× Rifleman (Sa-58P)
+* 2× Light AT Rifleman (Sa-58P + RPG-75)
+|
+* Engaging vehicles with RPG-75 launchers.
+* Anti-tank support for infantry.
+|-
+| 3
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_Team_AT.et|Anti-Tank Team}}'''
+| 4
+|
+* 1× Rifleman (Sa-58P)
+* 2× Anti-Tank Specialist (Sa-58P + RPG-7V1)
+* 1× Anti-Tank Specialist Assistant (Sa-58P)
+|
+* Engaging vehicles with RPG-7V1 launchers.
+* The assistant carries additional RPG-7 rounds.
+|-
+| 4
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et|Machine Gun Team}}'''
+| 2
+|
+* 1× Machine-Gunner (UK-59L + PM)
+* 1× Machine-Gunner Assistant (Sa-58P)
+|
+* Sustained fire support and suppression.
+* The assistant carries additional UK-59 belts.
+|-
+| 5
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_SharpshooterTeam.et|Sharpshooter Team}}'''
+| 2
+|
+* 1× Scout (Sa-58V)
+* 1× Sharpshooter (SVD + PM)
+|
+* Observation and precision fire.
+* The scout supports the sharpshooter.
+|}
+
+=== Recruiting soldiers ===
+
+Soldiers from these five templates are recruitment candidates, subject to individual eligibility. For controls, eligibility and removal, see {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}. The Fire Team contains five soldiers, exceeding the default '''four recruited AI per player group'''; one player group cannot recruit the entire team.
+
+=== Other catalogue templates ===
+
+These eight entries are not enabled for purchase in the checked building catalogue. Their use as placed or spawned scenario units must be checked in the relevant mission.
+
+{| class="wikitable"
+! No.
+! Group
+! AI count
+! Composition
+! Purpose and tasks
+|-
+| 1
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_RifleSquad.et|Rifle Squad}}'''
+| 7
+|
+* 1× Squad Leader (Sa-58V)
+* 1× Machine-Gunner (UK-59L + PM)
+* 1× Machine-Gunner Assistant (Sa-58P)
+* 1× Anti-Tank Specialist (Sa-58P + RPG-7V1)
+* 2× Rifleman (Sa-58P)
+* 1× Light AT Rifleman (Sa-58P + RPG-75)
+|
+* Combined infantry fire support and anti-tank support.
+|-
+| 2
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_LightFireTeam.et|Light Fire Team}}'''
+| 4
+|
+* 4× Rifleman (Sa-58P)
+|
+* Security and rifle fire support.
+|-
+| 3
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et|Patrol Team}}'''
+| 2
+|
+* 2× Rifleman (Sa-58P)
+|
+* Patrolling and guarding positions.
+|-
+| 4
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_ReconTeam.et|Recon Team}}'''
+| 2
+|
+* 1× Scout (Sa-58V)
+* 1× Combat Signaler (Sa-58P)
+|
+* Observation and radio communications.
+|-
+| 5
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_PlatoonHQ.et|Platoon HQ}}'''
+| 3
+|
+* 1× Platoon Leader (Sa-58V + PM)
+* 1× Combat Signaler (Sa-58P)
+* 1× Medic (Sa-58V)
+|
+* Command, communications and medical support roles.
+|-
+| 6
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_MedicalSection.et|Medical Support Team}}'''
+| 2
+|
+* 2× Medic (Sa-58V)
+|
+* Supporting infantry with additional medical supplies.
+|-
+| 7
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_AmmoTeam.et|Ammunition Supply Team}}'''
+| 4
+|
+* 1× Machine-Gunner Assistant (Sa-58P)
+* 2× Ammunition Bearer (Sa-58P)
+* 1× Anti-Tank Specialist Assistant (Sa-58P)
+|
+* Carrying additional ammunition for infantry support.
+|-
+| 8
+| '''{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Groups/INDFOR/Group_FIA_SapperTeam.et|Sapper Team}}'''
+| 2
+|
+* 2× Sapper (Sa-58P)
+|
+* Engineering and demolition roles, according to their configured equipment.
+|}
+
+=== Scenario patrols and defenders ===
+
+{{Wiki|TODO}}
+<!-- Trace actual HQC base defenders, ambient patrol pools and remnants by mission; do not equate catalogue entries with a verified deployment list. -->
+
+<!-- FIA 1.9.0.42: Groups_EntityCatalog_FIA.conf has 13 entries; 5 include BUILDING=32.
+LivingArea_S_FIA_01 is included in Compositions_FreeRoamBuilding_HQC.conf.
+Its provider has m_bCanCommandAI=1, m_iRank=SERGEANT, group-size allow labels and
+TRAIT_MEDICAL ignored. Composition resolved from m_aUnitPrefabSlots and actual AI prefabs.
+No US/USSR guard/logistics templates copied to FIA. Do not infer native recruitability,
+autonomous repair/healing or actual scenario placement solely from equipment or names.
+Static resource/script audit; live availability, rank UI and recruitment pending. -->
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+* {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}.
+
+[[Category:Arma Reforger/Content]]

@@ -1,0 +1,856 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions/FIA|← FIA in Conflict}}
+
+'''FIA player loadouts in Conflict''' describes the randomized FIA starting kit in ''Arma Reforger 1.9.0.42''. For player groups, see {{Link|Arma Reforger:Conflict/Factions/FIA#Player groups|FIA in Conflict}}. Configurations, mods and scenario settings can change these contents.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Player loadout|Player loadout}}
+** {{Link|#Starting variants|Starting variants}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Player loadout ===
+
+'''Registered player loadouts: 1'''
+
+{| class="wikitable"
+! No.
+! Name
+! Prefab
+|-
+| 1
+| {{Link|#fia-hqc-role-randomized|Randomized loadout}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player.et|Campaign_FIA_Player.et}}
+|}
+
+<span id="fia-hqc-role-randomized"></span>
+==== Randomized loadout ====
+
+The loadout selects among the base prefab and nineteen enabled variants: '''twenty candidates'''.<ref name="fia-random">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Loadout/SCR_PlayerLoadout.c#L13-L17|Loadout randomization}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/EditableEntity/SCR_EditableEntityComponentClass.c#L23-L73|Variant selection}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/EditableEntity/SCR_EditableEntityVariantData.c#L1-L8|Default variant participation}}.</ref> They share a PM pistol but differ in clothing, spare magazines and some carried items. The variants are not selectable specialist roles. Magazines shown beneath a weapon are fitted to it; spare magazines are listed separately. The tables describe configured requests, with actual spawning and storage placement still requiring an in-game check.
+
+=== Starting variants ===
+
+The names below identify prefab variants, not additional role choices. The Prefab links open Arma Reforger Tools through <code>enfusion://</code>.
+
+{| class="wikitable"
+! No.
+! Variant
+! Prefab
+|-
+| 1
+| {{Link|#fia-hqc-variant-default|Default variant}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player.et|Campaign_FIA_Player.et}}
+|-
+| 2
+| {{Link|#fia-hqc-variant-01|Variant 01}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant01.et|Campaign_FIA_Player_Variant01.et}}
+|-
+| 3
+| {{Link|#fia-hqc-variant-02|Variant 02}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant02.et|Campaign_FIA_Player_Variant02.et}}
+|-
+| 4
+| {{Link|#fia-hqc-variant-03|Variant 03}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant03.et|Campaign_FIA_Player_Variant03.et}}
+|-
+| 5
+| {{Link|#fia-hqc-variant-04|Variant 04}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant04.et|Campaign_FIA_Player_Variant04.et}}
+|-
+| 6
+| {{Link|#fia-hqc-variant-05|Variant 05}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant05.et|Campaign_FIA_Player_Variant05.et}}
+|-
+| 7
+| {{Link|#fia-hqc-variant-06|Variant 06}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant06.et|Campaign_FIA_Player_Variant06.et}}
+|-
+| 8
+| {{Link|#fia-hqc-variant-07|Variant 07}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant07.et|Campaign_FIA_Player_Variant07.et}}
+|-
+| 9
+| {{Link|#fia-hqc-variant-08|Variant 08}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant08.et|Campaign_FIA_Player_Variant08.et}}
+|-
+| 10
+| {{Link|#fia-hqc-variant-09|Variant 09}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant09.et|Campaign_FIA_Player_Variant09.et}}
+|-
+| 11
+| {{Link|#fia-hqc-variant-10|Variant 10}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant10.et|Campaign_FIA_Player_Variant10.et}}
+|-
+| 12
+| {{Link|#fia-hqc-variant-11|Variant 11}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant11.et|Campaign_FIA_Player_Variant11.et}}
+|-
+| 13
+| {{Link|#fia-hqc-variant-12|Variant 12}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant12.et|Campaign_FIA_Player_Variant12.et}}
+|-
+| 14
+| {{Link|#fia-hqc-variant-13|Variant 13}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant13.et|Campaign_FIA_Player_Variant13.et}}
+|-
+| 15
+| {{Link|#fia-hqc-variant-14|Variant 14}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant14.et|Campaign_FIA_Player_Variant14.et}}
+|-
+| 16
+| {{Link|#fia-hqc-variant-15|Variant 15}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant15.et|Campaign_FIA_Player_Variant15.et}}
+|-
+| 17
+| {{Link|#fia-hqc-variant-16|Variant 16}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant16.et|Campaign_FIA_Player_Variant16.et}}
+|-
+| 18
+| {{Link|#fia-hqc-variant-17|Variant 17}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant17.et|Campaign_FIA_Player_Variant17.et}}
+|-
+| 19
+| {{Link|#fia-hqc-variant-18|Variant 18}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant18.et|Campaign_FIA_Player_Variant18.et}}
+|-
+| 20
+| {{Link|#fia-hqc-variant-19|Variant 19}}
+| {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Campaign/Final/INDFOR/FIA/Campaign_FIA_Player_Variant19.et|Campaign_FIA_Player_Variant19.et}}
+|}
+
+<span id="fia-hqc-variant-default"></span>
+==== Default variant ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Knit Cap - Black
+* TAZ 83 Blouse
+* Pants - Dark Gray
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-01"></span>
+==== Variant 01 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Cap - Alsworth ltd.
+* TAZ 83 Blouse
+* Pants - Dark Brown
+* Soviet Combat Boots
+* Kolobok Backpack
+* Leather Gloves
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-02"></span>
+==== Variant 02 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Knit Cap - Black
+* Turtleneck - Blue
+* M70 Trousers
+* Soviet Combat Boots
+* Kolobok Backpack
+* Woolen gloves
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-03"></span>
+==== Variant 03 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* M70 Cap
+* Jean Jacket
+* TAZ 83 Pants
+* Soviet Combat Boots
+* Leather Shoulder Bag
+|
+* 3&times; Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-04"></span>
+==== Variant 04 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Beret - Black
+* M70 Parka
+* Pants - Dark Brown
+* US Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* 2&times; Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-05"></span>
+==== Variant 05 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Cap - Sawmill
+* Jean Jacket
+* M70 Trousers
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-06"></span>
+==== Variant 06 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Cap - Alsworth ltd.
+* TAZ 83 Blouse
+* TAZ 83 Pants
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-07"></span>
+==== Variant 07 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Zmijovka - Black
+* Raincoat - Green
+* TAZ 83 Pants
+* Soviet Combat Boots
+* Leather Shoulder Bag
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-08"></span>
+==== Variant 08 ====
+
+Flashlight placement in this variant needs an in-game check.
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Zmijovka - Red
+* M70 Parka
+* Suit - Black Pants
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-09"></span>
+==== Variant 09 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Cap - FK Dynamo
+* Cotton Shirt
+* M70 Trousers
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-10"></span>
+==== Variant 10 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Other carried weapons and ammunition'''
+* RGD-5
+|
+* Cap
+* Turtleneck - Gray
+* TAZ 83 Pants
+* Tanker Boots
+* Shoulder Bag
+* Leather Gloves
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-11"></span>
+==== Variant 11 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Beret - Beige
+* TAZ 83 Blouse
+* Fisherman's Pants - Green
+* Soviet Combat Boots
+* M70 Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-12"></span>
+==== Variant 12 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Flat Cap - Light Gray
+* Cotton Shirt
+* TAZ 83 Pants
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-13"></span>
+==== Variant 13 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Knit Cap - Red
+* Turtleneck - Blue
+* TAZ 83 Pants
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-14"></span>
+==== Variant 14 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Beret - Brown
+* M70 Parka
+* Pants - Dark Gray
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-15"></span>
+==== Variant 15 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Flat Cap - Blue
+* Turtleneck - Beige
+* TAZ 83 Pants
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-16"></span>
+==== Variant 16 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Cotton Shirt
+* M70 Trousers
+* Tanker Boots
+* Kolobok Backpack
+* Woolen gloves
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-17"></span>
+==== Variant 17 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Other carried weapons and ammunition'''
+* RGD-5
+|
+* Flat Cap - Dark Gray
+* Turtleneck - Blue
+* TAZ 83 Pants
+* Soviet Combat Boots
+* Veshmeshok Backpack
+|
+* 2&times; Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-18"></span>
+==== Variant 18 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 3&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Flat Cap - Blue
+* Cotton Shirt
+* TAZ 83 Pants
+* Jungle Boots
+* Veshmeshok Backpack - Black
+|
+* 2&times; Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<span id="fia-hqc-variant-19"></span>
+==== Variant 19 ====
+
+{| class="wikitable valign-top" style="width: 100%"
+! Weapons and ammunition
+! Equipment
+! Medical supplies
+! Other items
+|-
+|
+'''Equipped weapons and loaded ammunition'''
+* PM
+** 1&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+
+'''Spare magazines and belts'''
+* 2&times; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Weapons/Magazines/Magazine_9x18_PM_8rnd_Ball.et|9×18mm 8rnd PM Mag}}
+|
+* Knit Cap - Black
+* Raincoat - Orange
+* M70 Trousers
+* Soviet Combat Boots
+* Kolobok Backpack
+|
+* Bandage
+* Tourniquet
+|
+* B8 Binoculars
+* R-148E
+* Adrianov Compass
+* Map (FIA)
+* Flashlight
+* Shopping List
+* Canteen
+|}
+
+<!-- One registered FIA player loadout, twenty randomizer candidates (base included).
+Inherited inventory resolved with the same counting rules as US/USSR. No per-bullet breakdown.
+Other items: B8, watch if present, R-148E, compass, FIA map, entrenching tool if present,
+flashlight, additional items (Shopping List), Canteen last. Quantities retained.
+Variant08 flashlight still targets Jacket_TAZ83_01 despite equipped Jacket_M70.
+Configured requests are documented; native fallback/actual placement not established.
+Variants03/17/18 have extra bandages, 04 an extra tourniquet, 10/17 an RGD-5.
+Spare PM magazines: 01/04/19 two, 18 three, all other candidates one. -->
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

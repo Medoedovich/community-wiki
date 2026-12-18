@@ -61,6 +61,8 @@ Configs/Factions/USSR_Campaign.conf, m_aPredefinedGroups, base-game 1.9.0.42. --
 
 ==== Creating player squads ====
 
+The following occupancy rule applies to configured specialist group types, as used by US and USSR. FIA uses a different creation path; see {{Link|Arma Reforger:Conflict/Factions/FIA#Creating groups|creating FIA groups}}.
+
 '''Creating new squads.''' In addition to rank, the game checks the occupancy of existing public groups of the same type. With the default setting, creating another group is blocked when two or more such groups are no more than half full. A group stops counting towards this restriction when it is '''strictly more than 50% full''': 4 players for a 6-player limit, 3 for a 4-player limit, and 2 for a 3-player or 2-player limit. Private groups are excluded from this check. The faction commander is exempt from the occupancy check.
 
 '''Group menu indicators.''' A rank insignia indicates an unmet rank requirement. A red player icon indicates that at least one public group of that type is no more than half full. This indicator and the availability check are separate: the player icon can appear while the squad type is still available for selection.
@@ -83,55 +85,7 @@ For Soviet Army squads, roles and preset loadouts, see {{Link|Arma Reforger:Conf
 
 == FIA ==
 
-The 1.7 update describes FIA gameplay built around limited starting equipment, hidden weapon caches and deployable hideouts. Caches and hideouts use supplies.<ref name="partisan-update">{{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 Update}}, Bohemia Interactive.</ref>
-
-{{Wiki|TODO}}
-
-=== Role and objectives ===
-<!-- Explain FIA's role in Conflict and its objectives or victory conditions, if any,
-for the tested version. Distinguish player-controlled FIA from AI defenders and patrols.
--->
-
-=== Joining FIA ===
-<!-- Explain faction selection, player slots and scenario requirements.
-Document default availability first, then relevant server settings and mods separately.
--->
-
-=== Squads and roles ===
-<!-- Describe available player squads and roles, their functions and limitations.
-List AI group types separately, with composition and tasks verified in the scenario.
--->
-
-=== Starting equipment and progression ===
-<!-- Record the initial loadout, ways to obtain equipment, ranks and unlocks.
-Check what is retained or lost after death, respawn or faction changes.
--->
-
-=== Weapon caches and supplies ===
-<!-- Explain how to find caches, use the shopping list, obtain and spend supplies,
-and replenish caches. Check access conditions and risks if the list is captured.
--->
-
-=== Spawning and hideouts ===
-<!-- Describe initial spawn and respawn rules, deployable tents, placement and supply
-requirements, destruction, and relevant server settings. Verify costs before adding values.
--->
-
-=== Weapons, equipment and vehicles ===
-<!-- Distinguish starting equipment, cache items, requisitioned and captured equipment.
-Describe strengths and limitations. Link detailed catalogues when available.
--->
-
-=== Relations with other factions and Renegade status ===
-<!-- Verify faction relationships, interaction with FIA AI, friendly-fire consequences,
-Renegade status and how to return to FIA. Separate game mechanics from server rules.
--->
-
-=== Practical tips ===
-<!-- Add tested advice on equipment, concealment, survival, ambushes, captured gear,
-supplies, hideout placement and coordinated squad play. State when each tip applies;
-record the game version and scenario. Do not present unverified exploits as mechanics.
--->
+For FIA player groups, randomized starting loadouts and AI templates, see {{Link|Arma Reforger:Conflict/Factions/FIA|FIA in Conflict}}.
 
 == Comparing factions ==
 

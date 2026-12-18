@@ -12,6 +12,10 @@
 - Роли СССР: [English](Factions/USSR/Roles.en.wiki), [Русский](Factions/USSR/Roles.ru.wiki).
 - Группы ИИ СССР: [English](Factions/USSR/AI-groups.en.wiki), [Русский](Factions/USSR/AI-groups.ru.wiki).
 - [Проверка конфигураций USSR HQC и отличий от US](USSR-HQC.ru.md).
+- FIA: [English](Factions/FIA.en.wiki), [Русский](Factions/FIA.ru.wiki).
+- Стартовый комплект FIA: [English](Factions/FIA/Roles.en.wiki), [Русский](Factions/FIA/Roles.ru.wiki).
+- Группы ИИ FIA: [English](Factions/FIA/AI-groups.en.wiki), [Русский](Factions/FIA/AI-groups.ru.wiki).
+- [Исследование FIA HQC](FIA-HQC.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -41,7 +45,7 @@
 
 ## Содержание и состояние
 
-**Общая статья Factions** содержит введение, область описания и версию данных, общий для US и USSR список стартовых групп HQC, правила создания отрядов и выбора ролей. В разделе Recruiting AI осталась краткая ссылка на отдельную статью AI Commanding: инструкция найма и удаления, управление и лимиты перенесены туда. Применимость к Legacy не публикуется до завершения исследования. Общая статья также содержит ссылки на US и USSR, заготовку FIA и раздел сравнения фракций. Материалы СССР вынесены на отдельные подстраницы по образцу US; FIA пока остаётся здесь.
+**Общая статья Factions** содержит введение, область описания и версию данных, общий для US и USSR список стартовых групп HQC, правила создания отрядов и выбора ролей. В разделе Recruiting AI осталась краткая ссылка на отдельную статью AI Commanding: инструкция найма и удаления, управление и лимиты перенесены туда. Применимость к Legacy не публикуется до завершения исследования. Общая статья также содержит ссылки на US, USSR и FIA и раздел сравнения фракций. Материалы СССР и FIA вынесены на отдельные подстраницы.
 
 **Страница Factions/US** содержит HQC → Squads and roles: 14 типов отрядов игроков, лимиты и звания, особенности и доступные роли. Ссылки каждой роли ведут на соответствующий раздел страницы Roles. Стартовые группы и общие правила доступны по ссылке на основную статью; сам список здесь не повторяется. Рядом с таблицей поясняется только значение пустой ячейки требований к званию. Раздел AI groups содержит краткую ссылку на отдельную страницу групп ИИ. Legacy остаётся заготовкой.
 
@@ -120,3 +124,17 @@
 | Factions | [English](Factions.en.wiki) | `Link the Soviet Army faction overview` |
 
 Для Other items СССР используется тот же порядок категорий: B8 Binoculars, Wristwatch, R-148 Radio, Adrianov Compass, Map (Soviet), MPL-50 Entrenching Tool, Flashlight, дополнительные предметы и Canteen последней. Отсутствующие предметы пропускаются, количество сохраняется.
+
+
+## FIA: подготовка к публикации
+
+Для HQC 1.9.0.42 подготовлены обычные группы игроков (шесть мест), один зарегистрированный случайный комплект с двадцатью кандидатами и тринадцать шаблонов ИИ. Пять имеют доступ через строительный каталог, остальные восемь приведены как отдельные шаблоны без такого доступа. Двадцать вариантов экипировки не считаются двадцатью ролями. Состав и запросы предметов показаны по конфигурации; фактическое появление и доступность ещё требуют проверки в игре.
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| [FIA](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA) | [English](Factions/FIA.en.wiki) | `Create FIA HQC player group overview` |
+| [FIA/Roles](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Roles) | [English](Factions/FIA/Roles.en.wiki) | `Document randomized FIA starting loadout variants` |
+| [FIA/AI groups](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/AI_groups) | [English](Factions/FIA/AI-groups.en.wiki) | `Document FIA AI catalogue groups and availability` |
+| Factions | [English](Factions.en.wiki) | `Link FIA pages and clarify squad creation rules` |
+
+Полные источники, различия комплектов и оговорки: [исследование FIA](FIA-HQC.ru.md). Неразрешённая цель фонарика Variant08 записана в [StrangerThings](../../StrangerThings.md). Последующие механики тайников, укрытий и развития сохранены в TODO на странице FIA.
