@@ -2,7 +2,7 @@
 
 {{Link|Arma Reforger:Conflict/Factions/USSR|← Soviet Army in Conflict}}
 
-'''Soviet Army (USSR) roles in Conflict''' describes Soviet Army player roles and preset loadouts in ''Arma Reforger''. For squad types and available role options, see {{Link|Arma Reforger:Conflict/Factions/USSR#Player squads|Soviet Army in Conflict}}. Shared rules are covered in {{Link|Arma Reforger:Conflict/Factions#HQC|Factions in Conflict}}.
+'''Soviet Army (USSR) roles in Conflict''' describes Soviet Army player roles and preset loadouts in ''Arma Reforger''. For squad types, available roles and shared creation rules, see {{Link|Arma Reforger:Conflict/Factions/Player squads#HQC|Player squads in Conflict}}.
 
 {{TOC|subtoc
 |title= Contents

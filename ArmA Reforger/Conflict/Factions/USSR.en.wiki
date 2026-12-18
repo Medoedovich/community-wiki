@@ -23,7 +23,7 @@ Detailed preset loadouts are listed on {{Link|Arma Reforger:Conflict/Factions/US
 
 ==== Player squads ====
 
-Player squads are described in the {{Link|Arma Reforger:Conflict/Factions#Player squads|shared US and USSR HQC squad table}}.
+Player squads are described in the {{Link|Arma Reforger:Conflict/Factions/Player squads#Player squads|shared US and USSR HQC squad table}}.
 
 ==== Player roles ====
 

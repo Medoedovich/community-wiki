@@ -2,7 +2,7 @@
 
 {{Link|Arma Reforger:Conflict/Factions|← Фракции в Conflict}}
 
-'''Группы ИИ в Conflict''' — сравнение шаблонов групп US и USSR в ''Arma Reforger''. Отряды игроков описаны в {{Link|Arma Reforger:Conflict/Factions#Отряды игроков|Фракциях в Conflict}}. Управление наймом, условия, лимиты и удаление бойцов: {{Link|Arma Reforger:AI Commanding#HQC|Управление ИИ}}. Группы FIA описаны {{Link|Arma Reforger:Conflict/Factions/FIA/AI groups|отдельно}}.
+'''Группы ИИ в Conflict''' — сравнение шаблонов групп US и USSR в ''Arma Reforger''. Отряды игроков описаны в {{Link|Arma Reforger:Conflict/Factions/Player squads#Отряды игроков|Отрядах игроков в Conflict}}. Управление наймом, условия, лимиты и удаление бойцов: {{Link|Arma Reforger:AI Commanding#HQC|Управление ИИ}}. Группы FIA описаны {{Link|Arma Reforger:Conflict/Factions/FIA/AI groups|отдельно}}.
 
 {{TOC|subtoc
 |title= Оглавление

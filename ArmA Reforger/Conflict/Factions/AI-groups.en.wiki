@@ -2,7 +2,7 @@
 
 {{Link|Arma Reforger:Conflict/Factions|← Factions in Conflict}}
 
-'''AI groups in Conflict''' compares the US and USSR AI group templates in ''Arma Reforger''. Player squads are covered in {{Link|Arma Reforger:Conflict/Factions#Player squads|Factions in Conflict}}. For recruitment controls, eligibility, limits and removing soldiers, see {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}. FIA groups are described {{Link|Arma Reforger:Conflict/Factions/FIA/AI groups|separately}}.
+'''AI groups in Conflict''' compares the US and USSR AI group templates in ''Arma Reforger''. Player squads are covered in {{Link|Arma Reforger:Conflict/Factions/Player squads#Player squads|Player squads in Conflict}}. For recruitment controls, eligibility, limits and removing soldiers, see {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}. FIA groups are described {{Link|Arma Reforger:Conflict/Factions/FIA/AI groups|separately}}.
 
 {{TOC|subtoc
 |title= Contents

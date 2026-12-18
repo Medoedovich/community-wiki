@@ -2,7 +2,7 @@
 
 {{Link|Arma Reforger:Conflict/Factions/US|← US Army in Conflict}}
 
-'''US Army roles in Conflict''' describes US Army player roles and preset loadouts in ''Arma Reforger''. For squad types and available role options, see {{Link|Arma Reforger:Conflict/Factions/US#Player squads|US Army in Conflict}}. Shared squad-creation and loadout rules are covered in {{Link|Arma Reforger:Conflict/Factions#HQC|Factions in Conflict}}.
+'''US Army roles in Conflict''' describes US Army player roles and preset loadouts in ''Arma Reforger''. For squad types, available roles and shared creation rules, see {{Link|Arma Reforger:Conflict/Factions/Player squads#HQC|Player squads in Conflict}}.
 
 {{TOC|subtoc
 |title= Contents

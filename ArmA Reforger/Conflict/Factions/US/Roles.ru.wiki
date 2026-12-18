@@ -2,7 +2,7 @@
 
 {{Link|Arma Reforger:Conflict/Factions/US|← Армия США в Conflict}}
 
-'''Роли армии США в Conflict''' — роли игроков и штатные комплекты армии США в ''Arma Reforger''. Типы отрядов и доступные им роли перечислены в статье {{Link|Arma Reforger:Conflict/Factions/US#Отряды игроков|Армия США в Conflict}}. Общие правила создания отрядов и выбора комплектов находятся в статье {{Link|Arma Reforger:Conflict/Factions#HQC|Фракции в Conflict}}.
+'''Роли армии США в Conflict''' — роли игроков и штатные комплекты армии США в ''Arma Reforger''. Типы отрядов, доступные роли и общие правила создания описаны на странице {{Link|Arma Reforger:Conflict/Factions/Player squads#HQC|Отряды игроков в Conflict}}.
 
 {{TOC|subtoc
 |title= Оглавление

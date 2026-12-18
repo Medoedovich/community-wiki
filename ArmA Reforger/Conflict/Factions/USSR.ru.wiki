@@ -23,7 +23,7 @@
 
 ==== Отряды игроков ====
 
-Отряды игроков описаны в {{Link|Arma Reforger:Conflict/Factions#Отряды игроков|общей таблице US и USSR для HQC}}.
+Отряды игроков описаны в {{Link|Arma Reforger:Conflict/Factions/Player squads#Отряды игроков|общей таблице US и USSR для HQC}}.
 
 ==== Роли игроков ====
 
