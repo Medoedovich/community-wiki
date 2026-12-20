@@ -12,7 +12,7 @@
 | Conflict: US Army roles (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/US/Roles.en.wiki), [Русский](Conflict/Factions/US/Roles.ru.wiki) |
 | Conflict: Soviet Army roles (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/USSR/Roles.en.wiki), [Русский](Conflict/Factions/USSR/Roles.ru.wiki) |
 | Conflict: FIA player loadouts (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Roles.en.wiki), [Русский](Conflict/Factions/FIA/Roles.ru.wiki) |
-| Conflict: Weapon caches (WIP) | [Описание](Conflict/README.md), [English](Conflict/Weapon-caches.en.wiki), [Русский](Conflict/Weapon-caches.ru.wiki), [Проверка](Conflict/FIA-weapon-caches.ru.md) |
+| Conflict: FIA weapon caches (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Weapon-caches.en.wiki), [Русский](Conflict/Factions/FIA/Weapon-caches.ru.wiki), [Проверка](Conflict/FIA-weapon-caches.ru.md) |
 | Supplies and Logistics | [Описание и релизы](Supplies-and-Logistics/README.md), [English](Supplies-and-Logistics/Supplies-and-Logistics.en.wiki), [Русский](Supplies-and-Logistics/Supplies-and-Logistics.ru.wiki) |
 | Vehicle Repair | [Описание и версии](Vehicle-Repair/README.md), [English](Vehicle-Repair/Vehicle-Repair.en.wiki), [Русский](Vehicle-Repair/Vehicle-Repair.ru.wiki) |
 

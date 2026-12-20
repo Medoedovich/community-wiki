@@ -343,7 +343,7 @@ Do not present a suggestion as an implemented rule.
 
 == Further reading ==
 
-* {{Link|Arma Reforger:Conflict/Weapon caches|FIA weapon caches: Shopping List, equipment and resupply}}.
+* {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|FIA weapon caches: Shopping List, equipment and resupply}}.
 * {{Link|https://reforger.armaplatform.com/news/boot-camp-health-system|Boot Camp: Health System - medkit resupply}}.
 * {{Link|https://reforger.armaplatform.com/news/dev-report-17|Dev Report 17: resource transport and backpack design}}.
 * {{Link|https://reforger.armaplatform.com/news/update-november-16-2023|Official 1.0 release: supplies overhaul}}.

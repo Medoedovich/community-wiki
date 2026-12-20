@@ -1,0 +1,81 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
+
+'''FIA weapon caches''' provide equipment in exchange for supplies. The '''Shopping List''' gives their map grids. This guide describes the standard '''HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts and inherited prefabs. The complete inventory and supply-transfer workflow still needs an in-game check; scenarios and mods can change the configuration.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Shopping List|Shopping List}}
+** {{Link|#Finding a cache|Finding a cache}}
+** {{Link|#Getting equipment|Getting equipment}}
+** {{Link|#Replenishing supplies|Replenishing supplies}}
+** {{Link|#Troubleshooting|Troubleshooting}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Shopping List ===
+
+The Shopping List is included in the configured {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA starting loadout}}. Open your inventory and select it to read the coordinates in its item description; its script supplies the description directly.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Shopping List inventory description}}.</ref>
+
+When a note is initialised, the server copies the manager's list of successfully spawned caches into it. Players do not receive individually selected subsets. The note contains coordinates, not a live report of the caches' remaining supplies.<ref name="note">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteComponent.c#L1-L36|Filling the note}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheManagerComponent.c#L111-L143|Recording and copying cache coordinates}}.</ref>
+
+{{Feature|important|2=Protect the Shopping List. An enemy who obtains it can learn the cache locations and prepare an ambush. The official {{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 announcement}} explicitly warns about this risk.}}
+
+=== Finding a cache ===
+
+# Read a coordinate pair from the Shopping List.
+# On the map, find the first value along the easting (X) axis and the second along the northing (Z) axis.
+# Travel to their intersecting grid square, then search the area for the cache's wooden arsenal boxes.
+
+The coordinates identify a '''100 × 100 m square''', rather than an exact point. For example, <code>042 087</code> means easting 042, northing 087; this is an illustration, not a fixed cache location. Cache positions are selected from the scenario's candidate pool at the start of the game. The number and locations depend on the scenario; a list from another match is not a reliable route.<ref name="manager">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheManagerComponent.c#L36-L143|Scenario pool, random selection and grid recording}}; <code>SCR_MapEntity.GetGridPos</code>, installed 1.9.0.42 scripts.</ref>
+
+=== Getting equipment ===
+
+# Approach the cache and use its '''Open arsenal''' interaction to open the inventory.
+# Choose equipment from the FIA arsenal catalogue. Check the displayed supply cost, any item requirements and available inventory space.
+# Obtain the items you need and check the cache's remaining supplies before taking more.
+
+The cache offers equipment through the FIA catalogue; it is not simply a fixed pile of loot. The official introduction describes clothing, weapons, ammunition, mines, medical items and deployable tents.<ref name="update">{{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 Update}}, Bohemia Interactive. This announcement describes the introduction of playable FIA; current quantities below come from the 1.9.0.42 configuration.</ref>
+
+The standard cache prefab has its '''own supply container starting at 50, with a capacity of 300'''. These are prefab defaults, not a promise about the stock found on arrival. Purchases, deliveries, scenario overrides and eligible nearby resource storage can affect the available amount. Saving a loadout at this cache is disabled in its configuration.<ref name="cache">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Arsenal/ArsenalBoxes/FIA/Campaign_Cache_FIA.et|Campaign_Cache_FIA.et}}, inherited configuration in Arma Reforger 1.9.0.42. Prefab links require Arma Reforger Tools.</ref>
+
+=== Replenishing supplies ===
+
+==== Delivering supplies ====
+
+Bring supplies in compatible vehicle or backpack storage. Use the inventory supply-transfer controls to choose a quantity and transfer it into the cache's storage; check the before-and-after values and free capacity. The cache's own container accepts up to 300 supplies. The exact cache interaction and transfer range still need an in-game check.<ref name="cache" />
+
+For transport, compatible storage and inventory-transfer instructions, see {{Link|Arma Reforger:Supplies and Logistics#Loading and unloading|Supplies and Logistics — loading and unloading}}. Ordinary gear carried in a backpack becomes supplies only through the arsenal's refund process below.
+
+==== Selling equipment ====
+
+# Open the cache arsenal and select an unwanted item in your own inventory.
+# Check whether the '''Sell''' action is available and inspect its displayed supply refund.
+# Sell the item, then check the resulting stock. The refunded item is removed; keep anything you intend to use.
+
+Accepted equipment can return supplies, including eligible recovered gear. Not every item has a positive refund. The calculation considers catalogue data, attachments and stored contents, and requires enough available supply capacity.<ref name="refund">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Loadout/SCR_ArsenalManagerComponent.c#L118-L335|Refund calculation and capacity checks}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Sandbox/SCR_ResourcePlayerControllerInventoryComponent.c#L608-L695|Refund processing and item removal}}.</ref>
+
+Standard HQC applies a '''0.4 multiplier to the configured refund for items belonging to a different faction'''. This does not mean every captured item sells for 40% of its purchase price. Use the amount shown in the interface.<ref name="refund" /> The multiplier is configured in <code>GameMode_CampaignHQC.et</code> in 1.9.0.42.
+
+=== Troubleshooting ===
+
+* '''No coordinates in the Shopping List:''' cache spawning depends on the scenario. An empty note is not evidence that a cache has run out of supplies.
+* '''No box at the apparent coordinate:''' check the order of the coordinates and search the whole 100 m square. Use the list from the current match.
+* '''Cannot obtain an item:''' check its cost, current stock, item requirements and free inventory space.
+* '''Cannot sell an item:''' check its refund eligibility and available supply capacity. The Shopping List is non-refundable; a bag or clothing containing it can also be blocked from sale. Move the list elsewhere before selling the original container.<ref name="note-prefab">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Items/Misc/Caches/Campaign_CacheNote_Base.et|Campaign_CacheNote_Base.et}} and <code>SCR_InventoryMenuUI.DoesSlotContainNonRefundableItems</code>, installed 1.9.0.42 configuration and scripts.</ref>
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

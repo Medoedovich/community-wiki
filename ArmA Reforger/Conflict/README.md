@@ -12,7 +12,7 @@
 - [Проверка конфигураций USSR HQC и отличий от US](USSR-HQC.ru.md).
 - Стартовый комплект FIA: [English](Factions/FIA/Roles.en.wiki), [Русский](Factions/FIA/Roles.ru.wiki).
 - [Исследование FIA HQC](FIA-HQC.ru.md).
-- Тайники FIA и Shopping List: [English](Weapon-caches.en.wiki), [Русский](Weapon-caches.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-weapon-caches.ru.md).
+- Тайники FIA и Shopping List: [English](Factions/FIA/Weapon-caches.en.wiki), [Русский](Factions/FIA/Weapon-caches.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-weapon-caches.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -216,11 +216,18 @@ Player squads теперь содержит отдельные разделы US
 
 ## Тайники FIA и Shopping List
 
-Сначала создать [Arma Reforger:Conflict/Weapon caches](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Weapon_caches), затем обновить страницы со ссылками. Описание относится к стандартным конфигурациям HQC 1.9.0.42. Проверка полного процесса в игре, количество активных тайников по миссиям и Legacy остаются открытыми. Ссылки на скрипты закреплены на проверенной ревизии; подробности — в [исследовании](FIA-weapon-caches.ru.md).
+Целевой адрес: [Arma Reforger:Conflict/Factions/FIA/Weapon caches](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Weapon_caches). Если прежняя Conflict/Weapon caches уже опубликована, перенести её функцией Move с сохранением перенаправления, чтобы сохранить историю. В репозитории полные EN/RU-исходники находятся в Factions/FIA; файлы по прежнему пути содержат нативный redirect. Текст статьи при переносе не изменён.
+
+Описание относится к стандартным конфигурациям HQC 1.9.0.42. Проверка полного процесса в игре, количество активных тайников по миссиям и Legacy остаются открытыми. Ссылки на скрипты закреплены на проверенной ревизии; подробности — в [исследовании](FIA-weapon-caches.ru.md).
+
+После переноса обновить ссылки из Factions, FIA/Roles и Supplies and Logistics. В Supplies and Logistics добавить/заменить только ссылку в актуальном исходнике, сохраняя правки других редакторов:
+
+`* {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|FIA weapon caches: Shopping List, equipment and resupply}}.`
 
 | Страница | Исходник | Summary |
 | --- | --- | --- |
-| Weapon caches | [English](Weapon-caches.en.wiki) | `Describe FIA weapon caches and Shopping List` |
-| Factions | [English](Factions.en.wiki) | `Link the FIA weapon cache guide` |
-| FIA/Roles | [English](Factions/FIA/Roles.en.wiki) | `Link Shopping List and cache guidance` |
-| Supplies and Logistics | [English](../Supplies-and-Logistics/Supplies-and-Logistics.en.wiki) | `Link FIA cache resupply guidance` |
+| FIA/Weapon caches — перенос | [English](Factions/FIA/Weapon-caches.en.wiki) | `Move FIA cache guide under the FIA faction` |
+| Conflict/Weapon caches — перенаправление | [English](Weapon-caches.en.wiki) | `Redirect weapon cache guide to the FIA subpage` |
+| Factions | [English](Factions.en.wiki) | `Point the FIA cache link to its faction subpage` |
+| FIA/Roles | [English](Factions/FIA/Roles.en.wiki) | `Update loadout navigation to the relocated FIA cache guide` |
+| Supplies and Logistics | [English](../Supplies-and-Logistics/Supplies-and-Logistics.en.wiki) | `Link resupply guidance to the FIA cache subpage` |

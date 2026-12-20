@@ -4,7 +4,7 @@
 
 '''Комплекты игроков FIA в Conflict''' — случайное стартовое снаряжение FIA в ''Arma Reforger 1.9.0.42''. Отряды игроков описаны на странице {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|Группы игроков FIA}}. Конфигурации, моды и сценарии могут менять состав.
 
-Чтение Shopping List, поиск тайников, получение снаряжения и пополнение припасов описаны на странице {{Link|Arma Reforger:Conflict/Weapon caches|Тайники FIA}}.
+Чтение Shopping List, поиск тайников, получение снаряжения и пополнение припасов описаны на странице {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|Тайники FIA}}.
 
 {{TOC|subtoc
 |title= Оглавление
