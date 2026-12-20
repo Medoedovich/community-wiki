@@ -79,6 +79,7 @@ FIA became playable in {{Link|https://reforger.armaplatform.com/news/partisan-up
 * {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|FIA AI groups}}.
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|FIA weapon caches and Shopping List}}.
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|FIA hideouts: tent deployment, respawning and supplies}}.
+* {{Link|Arma Reforger:Conflict/Factions/FIA/Spawning|FIA deployment options and equipment after death}}.
 
 == Comparing factions ==
 

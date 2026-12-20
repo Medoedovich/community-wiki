@@ -1,0 +1,84 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
+
+'''FIA spawning''' covers fresh deployment after joining FIA, respawning without a hideout and equipment after death. This guide describes the standard '''Conflict HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts, prefabs and the Arland, Everon and Kolguyev mission headers. The live deployment interface and recovery of a player's body still need an in-game check. Server settings and mods can change the rules.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Deployment options|Deployment options}}
+** {{Link|#How a random location is chosen|How a random location is chosen}}
+** {{Link|#Equipment after death|Equipment after death}}
+** {{Link|#Recovering equipment|Recovering equipment}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Deployment options ===
+
+After selecting FIA, use an available point in the deployment menu and the faction's '''Randomized loadout'''. The configured options are:
+
+{| class="wikitable"
+! Option !! Availability !! Location
+|-
+| FIA base || The base still belongs to FIA and its spawn point is available || At that base
+|-
+| Randomized Spawn || Enabled in the checked standard HQC mission headers || A position selected by the server's random-spawn system
+|-
+| Group hideout || Your group has a deployed, usable tent and enough available supplies || At your group's hideout; see {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|FIA hideouts}}
+|}
+
+'''You can respawn without a tent.''' The three checked HQC headers enable random spawning and spawning on FIA bases, including distant bases.<ref name="missions">{{Link|enfusion://ResourceManager/~ArmaReforger:Missions/23_Campaign_HQC_Arland.conf|HQC Arland}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Missions/23_Campaign_HQC_Everon.conf|HQC Everon}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Missions/23_Campaign_HQC_Cain.conf|HQC Kolguyev}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Mission/SCR_MissionHeaderCampaign.c#L45-L52|Mission-header defaults}}.</ref>
+
+The base checks treat FIA as having the required HQ radio connection. Capturing a base for US or USSR changes its spawn faction, so it stops being a FIA deployment point. Contesting and the base's respawn-availability state can also make it unavailable.<ref name="bases">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Locations/SCR_CampaignMilitaryBaseComponent.c#L1198-L1221|FIA radio-connection exception}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Locations/SCR_CampaignMilitaryBaseComponent.c#L1422-L1465|Base spawn-faction checks}}.</ref>
+
+Randomized Spawn remains a configured alternative after death; its code does not restrict it to a player's first deployment or require every FIA base to have been captured first. Each use requests a position again. It does not target your previous body, a cache or your squadmates.<ref name="random-point">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignSpawnpoint_FIA.et|CampaignSpawnpoint_FIA.et}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_SpawnPoint.c#L713-L727|Selecting a position on deployment}}.</ref>
+
+The standard random point has no supply store of its own. It does not require you to refill a cache or tent to use it. Base stocks, tent stocks and personal Military Supply Allocation are separate mechanisms; check the selected point's displayed cost and your allocation. General supply and allocation rules are described in {{Link|Arma Reforger:Supplies and Logistics|Supplies and Logistics}}.
+
+=== How a random location is chosen ===
+
+The server generates candidate positions across suitable terrain and checks them when a player uses the random point:<ref name="random-manager">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_RandomSpawnManagerComponent.c|Random-spawn generation and validation}}.</ref>
+
+# It divides the terrain into candidate areas, excluding water and configured blacklist zones and avoiding the surroundings of initial static spawn points.
+# It checks the ground and room for a character, rejecting unsuitable surface hits and obstructed positions.
+# It rechecks separation from enabled spawn points of another non-empty faction. The standard manager's distance is '''300 m horizontally'''.
+# The spawn point also checks for characters of another faction in a '''100 m sphere''' before accepting a candidate, and assigns a random facing direction.<ref name="random-safety">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_SpawnPoint.c#L856-L906|Final position and character-proximity checks}}.</ref>
+
+{{Feature|important|2=Randomized Spawn searches for a safer position, but does not guarantee safety. If the random-position search fails, the spawn-point code falls back to its ordinary positioning logic. A nearby player can also move after a position has been checked.}}
+
+These are checks of spawn points, geometry and characters, not a guarantee of cover or freedom from enemy observation. They do not select a fixed list of FIA villages or a player-chosen map coordinate.
+
+=== Equipment after death ===
+
+A normal respawn gives you a '''new character with the selected starting kit'''. It does not transfer the dead character's current inventory into the new one.<ref name="new-character">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Respawn/RequestHandling/Base/SCR_SpawnHandlerComponent.c#L218-L274|Creating the new character}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Respawn/RequestHandling/Base/SCR_SpawnHandlerComponent.c#L394-L421|Handling the previous character}}.</ref>
+
+Standard FIA has one registered starting loadout with twenty possible starting variants. A fresh spawn can therefore change clothing, spare magazines and other starting items; it does not have to repeat the previous variant. All configured variants include a PM pistol and Shopping List. See {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA player loadouts}} for their contents.<ref name="loadout">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignLoadoutManager.et|CampaignLoadoutManager.et}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Loadout/SCR_PlayerLoadout.c#L13-L17|Starting-prefab variant selection}}.</ref>
+
+Weapons and equipment obtained from caches or other bodies are not automatically returned with that starting kit. Recover surviving items from the old body, or obtain replacements. Standard FIA does not register a saved-custom-loadout choice; Randomized Spawn additionally rejects custom arsenal loadouts.<ref name="custom">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L1435-L1450|Custom-loadout restriction on random points}}.</ref>
+
+An already deployed tent is a separate world object. Its dismantling, destruction and group-removal rules are described in {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts#Moving and losing a hideout|Moving and losing a hideout}}.
+
+=== Recovering equipment ===
+
+# If you know where you died, note the location before choosing your return route. Randomized Spawn does not guarantee a nearby return.
+# Return to the body, open inventory within reach and transfer the remaining usable items. Check the nearby ground as well.
+# Check inventory space, ammunition and the condition of recovered items before leaving.
+
+The standard inventory access check allows access to dead characters without restricting it to the original owner or faction. Other players, including enemies, can take the items first.<ref name="loot">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Inventory/SCR_InventoryStorageManagerComponent.c#L555-L563|Access to a dead character's inventory}}.</ref> A Shopping List left on a body can reveal cache locations; see {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches#Shopping List|Shopping List}}.
+
+The death handler submits the character to the server's garbage system. '''Body recovery is not guaranteed''': items may already have been taken, and the body may have been cleaned up. No fixed recovery time is assumed here; cleanup configuration and server conditions matter.<ref name="cleanup">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Character/SCR_CharacterControllerComponent.c#L335-L349|Submitting a dead character for cleanup}}.</ref>
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

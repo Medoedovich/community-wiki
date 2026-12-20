@@ -14,6 +14,7 @@
 - [Исследование FIA HQC](FIA-HQC.ru.md).
 - Тайники FIA и Shopping List: [English](Factions/FIA/Weapon-caches.en.wiki), [Русский](Factions/FIA/Weapon-caches.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-weapon-caches.ru.md).
 - Укрытия FIA: [English](Factions/FIA/Hideouts.en.wiki), [Русский](Factions/FIA/Hideouts.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-hideouts.ru.md).
+- Появление FIA и снаряжение после смерти: [English](Factions/FIA/Spawning.en.wiki), [Русский](Factions/FIA/Spawning.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-spawning.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -244,3 +245,16 @@ Player squads теперь содержит отдельные разделы US
 | FIA/Hideouts | [English](Factions/FIA/Hideouts.en.wiki) | `Document FIA hideout deployment, respawning and supplies` |
 | Factions | [English](Factions.en.wiki) | `Link the FIA hideout guide` |
 | FIA/Weapon caches | [English](Factions/FIA/Weapon-caches.en.wiki) | `Link tent deployment and respawn guidance` |
+
+## Появление FIA и снаряжение после смерти
+
+Сначала создать [Arma Reforger:Conflict/Factions/FIA/Spawning](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Spawning), затем добавить ссылки в текущие опубликованные редакции Factions, FIA/Roles и Hideouts. Содержимое существующих комплектов и правил палаток сохранено; при публикации ссылок нужно сохранять остальные правки редакторов вики.
+
+Проверены скрипты, prefab и заголовки стандартных HQC Arland, Everon, Kolguyev версии 1.9.0.42. Проверки в игре, возврат вещей с тела, личный лимит, точные сроки очистки, переподключение и Legacy остаются открытыми. Подробности — в [исследовании](FIA-spawning.ru.md).
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| FIA/Spawning | [English](Factions/FIA/Spawning.en.wiki) | `Describe FIA deployment options and equipment after death` |
+| Factions | [English](Factions.en.wiki) | `Link FIA spawning and respawn guidance` |
+| FIA/Roles | [English](Factions/FIA/Roles.en.wiki) | `Link FIA starting kits to spawning and death rules` |
+| FIA/Hideouts | [English](Factions/FIA/Hideouts.en.wiki) | `Link fallback spawning and equipment recovery guidance` |

@@ -1,0 +1,84 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA в Conflict}}
+
+'''Появление FIA''' — свежее появление после выбора фракции, возрождение без укрытия и снаряжение после смерти. Руководство описывает стандартную '''конфигурацию Conflict HQC в Arma Reforger 1.9.0.42''', проверенную по скриптам, prefab и заголовкам миссий Арланда, Эверона и Колгуева. Интерфейс появления и возврат вещей с тела ещё требуют проверки в игре. Настройки сервера и моды могут менять правила.
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Варианты появления|Варианты появления}}
+** {{Link|#Как выбирается случайное место|Как выбирается случайное место}}
+** {{Link|#Снаряжение после смерти|Снаряжение после смерти}}
+** {{Link|#Возврат снаряжения|Возврат снаряжения}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Варианты появления ===
+
+После выбора FIA используйте доступную точку в меню появления и '''случайный комплект (Randomized loadout)''' фракции. Настроены следующие варианты:
+
+{| class="wikitable"
+! Вариант !! Доступность !! Место
+|-
+| База FIA || База ещё принадлежит FIA, её точка появления доступна || На этой базе
+|-
+| Случайная точка (Randomized Spawn) || Включена в проверенных стандартных заголовках миссий HQC || Место определяет серверная система случайного появления
+|-
+| Укрытие отряда || У вашего отряда есть развёрнутая действующая палатка и достаточно доступных припасов || У укрытия вашего отряда; см. {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|Укрытия FIA}}
+|}
+
+'''Возродиться можно и без палатки.''' Три проверенных заголовка HQC включают случайное появление и появление на базах FIA, в том числе удалённых.<ref name="missions">{{Link|enfusion://ResourceManager/~ArmaReforger:Missions/23_Campaign_HQC_Arland.conf|HQC Арланд}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Missions/23_Campaign_HQC_Everon.conf|HQC Эверон}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Missions/23_Campaign_HQC_Cain.conf|HQC Колгуев}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Mission/SCR_MissionHeaderCampaign.c#L45-L52|Стандартные настройки заголовка миссии}}.</ref>
+
+При проверке баз для FIA необходимая радиосвязь со штабом считается доступной. Захват базы армией США или СССР меняет фракцию её точки появления, поэтому база перестаёт быть местом появления FIA. Оспаривание и состояние доступности возрождения на базе тоже могут сделать её недоступной.<ref name="bases">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Locations/SCR_CampaignMilitaryBaseComponent.c#L1198-L1221|Исключение FIA из проверки радиосвязи}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Locations/SCR_CampaignMilitaryBaseComponent.c#L1422-L1465|Проверки фракции появления на базе}}.</ref>
+
+Случайная точка остаётся настроенным вариантом и после смерти: её код не ограничивает использование первым появлением игрока и не требует предварительного захвата всех баз FIA. При каждом использовании место запрашивается заново. Поиск не нацелен на прежнее тело, тайник или товарищей по отряду.<ref name="random-point">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignSpawnpoint_FIA.et|CampaignSpawnpoint_FIA.et}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_SpawnPoint.c#L713-L727|Выбор места при появлении}}.</ref>
+
+У стандартной случайной точки нет собственного склада припасов. Для её использования не нужно пополнять тайник или палатку. Запасы базы, палатки и личный лимит Military Supply Allocation — отдельные механизмы; проверяйте показанную цену выбранной точки и свой лимит. Общие правила снабжения и личного лимита описаны в {{Link|Arma Reforger:Supplies and Logistics|руководстве по припасам и логистике}}.
+
+=== Как выбирается случайное место ===
+
+Сервер создаёт возможные позиции на подходящей местности и проверяет их при использовании случайной точки:<ref name="random-manager">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_RandomSpawnManagerComponent.c|Генерация и проверка случайных позиций}}.</ref>
+
+# Местность делится на участки-кандидаты, исключаются вода и настроенные запретные зоны; учитываются окрестности исходных статических точек появления.
+# Проверяются поверхность и место для персонажа; неподходящие попадания в поверхность и препятствия отклоняются.
+# Повторно проверяется расстояние до включённых точек появления другой непустой фракции. Стандартное расстояние менеджера — '''300 м по горизонтали'''.
+# Сама точка также проверяет персонажей другой фракции в '''сфере 100 м''' перед принятием позиции и задаёт случайное направление взгляда.<ref name="random-safety">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_SpawnPoint.c#L856-L906|Окончательная позиция и проверка близости персонажей}}.</ref>
+
+{{Feature|important|2=Случайное появление ищет более безопасное место, но не гарантирует безопасность. Если поиск случайной позиции не удался, код точки возвращается к обычной логике размещения. Находящийся поблизости игрок также может переместиться после проверки позиции.}}
+
+Это проверки точек появления, геометрии и персонажей, а не гарантия наличия укрытия или отсутствия наблюдения противника. Они не выбирают фиксированный список деревень FIA или указанную игроком координату карты.
+
+=== Снаряжение после смерти ===
+
+При обычном возрождении вы получаете '''нового персонажа с выбранным стартовым комплектом'''. Текущий инвентарь погибшего персонажа в него не переносится.<ref name="new-character">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Respawn/RequestHandling/Base/SCR_SpawnHandlerComponent.c#L218-L274|Создание нового персонажа}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Respawn/RequestHandling/Base/SCR_SpawnHandlerComponent.c#L394-L421|Обработка предыдущего персонажа}}.</ref>
+
+В стандартной FIA зарегистрирован один стартовый комплект с двадцатью возможными стартовыми вариантами. Поэтому при свежем появлении могут измениться одежда, запасные магазины и другие стартовые предметы; прежний вариант не обязан повторяться. Все настроенные варианты содержат ПМ и Shopping List. Состав приведён на странице {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|Комплекты игроков FIA}}.<ref name="loadout">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignLoadoutManager.et|CampaignLoadoutManager.et}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Loadout/SCR_PlayerLoadout.c#L13-L17|Выбор варианта стартового prefab}}.</ref>
+
+Оружие и снаряжение из тайников или с других тел автоматически вместе со стартовым комплектом не возвращаются. Заберите сохранившиеся вещи с прежнего тела или получите замену. В стандартной FIA не зарегистрирован вариант выбора сохранённого пользовательского комплекта; случайная точка дополнительно запрещает пользовательские комплекты арсенала.<ref name="custom">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L1435-L1450|Запрет пользовательского комплекта на случайной точке}}.</ref>
+
+Уже установленная палатка — отдельный объект мира. Правила её сворачивания, уничтожения и удаления группы описаны в {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts#Moving and losing a hideout|разделе о переносе и потере укрытия}}.
+
+=== Возврат снаряжения ===
+
+# Если место гибели известно, запомните его, прежде чем выбирать маршрут возвращения. Случайная точка не гарантирует появление поблизости.
+# Вернитесь к телу, откройте инвентарь в пределах доступа и перенесите оставшиеся пригодные предметы. Осмотрите и землю рядом.
+# Перед уходом проверьте свободное место, боеприпасы и состояние найденных предметов.
+
+Стандартная проверка инвентаря разрешает доступ к погибшим персонажам без ограничения прежним владельцем или фракцией. Другие игроки, включая противников, могут забрать вещи раньше.<ref name="loot">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Inventory/SCR_InventoryStorageManagerComponent.c#L555-L563|Доступ к инвентарю погибшего персонажа}}.</ref> Оставленный на теле Shopping List может раскрыть расположение тайников; см. {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches#Shopping List|Shopping List}}.
+
+Обработчик смерти передаёт персонажа серверной системе очистки. '''Возврат вещей с тела не гарантирован''': их могли уже забрать, а тело — удалить при очистке. Здесь не устанавливается фиксированное время возвращения: важны конфигурация очистки и условия сервера.<ref name="cleanup">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Character/SCR_CharacterControllerComponent.c#L335-L349|Передача погибшего персонажа в очистку}}.</ref>
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

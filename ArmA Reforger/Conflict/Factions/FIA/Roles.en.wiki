@@ -6,6 +6,8 @@
 
 For reading the Shopping List, finding caches, obtaining equipment and replenishing their supplies, see {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|FIA weapon caches}}.
 
+For deployment options, fresh starting kits after death and recovering equipment from a body, see {{Link|Arma Reforger:Conflict/Factions/FIA/Spawning|FIA spawning}}.
+
 {{TOC|subtoc
 |title= Contents
 |content=

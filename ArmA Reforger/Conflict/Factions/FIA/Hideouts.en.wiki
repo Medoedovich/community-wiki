@@ -6,6 +6,8 @@
 
 This guide describes the standard '''HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts and inherited prefabs. Deployment, inventory transfers and the respawn interface still need an in-game check. Scenarios, server settings and mods can change the defaults.
 
+For deployment without a tent and equipment after death, see {{Link|Arma Reforger:Conflict/Factions/FIA/Spawning|FIA spawning}}.
+
 {{TOC|subtoc
 |title= Contents
 |content=

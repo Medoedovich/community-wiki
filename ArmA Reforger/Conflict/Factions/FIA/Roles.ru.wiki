@@ -6,6 +6,8 @@
 
 Чтение Shopping List, поиск тайников, получение снаряжения и пополнение припасов описаны на странице {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|Тайники FIA}}.
 
+Варианты появления, новый стартовый комплект после смерти и возврат вещей с тела описаны на странице {{Link|Arma Reforger:Conflict/Factions/FIA/Spawning|Появление FIA}}.
+
 {{TOC|subtoc
 |title= Оглавление
 |content=
