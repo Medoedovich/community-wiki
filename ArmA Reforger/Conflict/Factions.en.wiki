@@ -55,7 +55,7 @@ For squad types, starting groups, creation rules and available roles, see the {{
 
 ==== AI groups ====
 
-For US and USSR AI group composition, tasks and availability, see {{Link|Arma Reforger:Conflict/Factions/AI groups|AI groups in Conflict}}.
+For US, USSR and FIA AI group composition, tasks and availability, see {{Link|Arma Reforger:Conflict/Factions/AI groups|AI groups in Conflict}}.
 
 ==== Recruiting AI ====
 
@@ -72,7 +72,11 @@ For Soviet Army player roles and preset loadouts, see {{Link|Arma Reforger:Confl
 
 == FIA ==
 
-For FIA player groups, randomized starting loadouts and AI templates, see {{Link|Arma Reforger:Conflict/Factions/FIA|FIA in Conflict}}.
+FIA became playable in {{Link|https://reforger.armaplatform.com/news/partisan-update|Update 1.7}}, with equipment caches and deployable hideouts.<ref name="fia-update">{{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 Update}}, Bohemia Interactive.</ref>
+
+* {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|FIA player groups and creation rules}}.
+* {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA randomized starting loadout}}.
+* {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|FIA AI groups}}.
 
 == Comparing factions ==
 

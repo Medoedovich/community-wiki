@@ -1,8 +1,8 @@
 {{Wiki|WIP}}
 
-{{Link|Arma Reforger:Conflict/Factions/FIA|← FIA in Conflict}}
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
 
-'''FIA player loadouts in Conflict''' describes the randomized FIA starting kit in ''Arma Reforger 1.9.0.42''. For player groups, see {{Link|Arma Reforger:Conflict/Factions/FIA#Player groups|FIA in Conflict}}. Configurations, mods and scenario settings can change these contents.
+'''FIA player loadouts in Conflict''' describes the randomized FIA starting kit in ''Arma Reforger 1.9.0.42''. For player groups, see {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|FIA player groups}}. Configurations, mods and scenario settings can change these contents.
 
 {{TOC|subtoc
 |title= Contents

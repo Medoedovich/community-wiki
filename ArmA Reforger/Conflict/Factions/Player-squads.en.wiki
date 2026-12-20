@@ -2,16 +2,21 @@
 
 {{Link|Arma Reforger:Conflict/Factions|← Factions in Conflict}}
 
-'''Player squads in Conflict''' describes the US and USSR HQC squad types, starting groups, creation rules and available roles in ''Arma Reforger''. Faction overviews are listed in {{Link|Arma Reforger:Conflict/Factions|Factions in Conflict}}. FIA groups follow separate rules; see {{Link|Arma Reforger:Conflict/Factions/FIA#Player groups|FIA in Conflict}}.
+'''Player squads in Conflict''' describes HQC player groups, starting squads, creation rules and available roles for the US, USSR and FIA in ''Arma Reforger''. Faction overviews are listed in {{Link|Arma Reforger:Conflict/Factions|Factions in Conflict}}. FIA group rules are described in the {{Link|#FIA|FIA section}}.
 
 {{TOC|subtoc
 |title= Contents
 |content=
 * {{Link|#HQC|HQC}}
-** {{Link|#Starting squads|Starting squads}}
-** {{Link|#Creating player squads|Creating player squads}}
-** {{Link|#Roles and loadouts|Roles and loadouts}}
-** {{Link|#Player squads|Player squads}}
+** {{Link|#US and USSR|US and USSR}}
+*** {{Link|#Starting squads|Starting squads}}
+*** {{Link|#Creating player squads|Creating player squads}}
+*** {{Link|#Roles and loadouts|Roles and loadouts}}
+*** {{Link|#Player squads|Player squads}}
+** {{Link|#FIA|FIA}}
+*** {{Link|#FIA player groups|FIA player groups}}
+*** {{Link|#Creating groups|Creating groups}}
+*** {{Link|#Player loadout|Player loadout}}
 * {{Link|#Legacy|Legacy}}
 * {{Link|#References|References}}
 }}
@@ -20,7 +25,9 @@
 
 The following describes the standard HQC configuration in '''Arma Reforger 1.9.0.42'''. Scenarios and mods can change squad availability and limits; saved loadouts can change role equipment.
 
-=== Starting squads ===
+=== US and USSR ===
+
+==== Starting squads ====
 
 '''At scenario start, the US and USSR have the following groups:'''
 # Commander
@@ -36,21 +43,21 @@ During a match, newly created groups are appended to the list; their creation or
 <!-- Starting groups verified in Configs/Factions/US_Campaign.conf and
 Configs/Factions/USSR_Campaign.conf, m_aPredefinedGroups, base-game 1.9.0.42. -->
 
-=== Creating player squads ===
+==== Creating player squads ====
 
-The following occupancy rule applies to configured specialist group types, as used by US and USSR. FIA uses a different creation path; see {{Link|Arma Reforger:Conflict/Factions/FIA#Creating groups|creating FIA groups}}.
+The following occupancy rule applies to configured specialist group types, as used by US and USSR. FIA uses a different creation path; see {{Link|#Creating groups|creating FIA groups}}.
 
 '''Creating new squads.''' In addition to rank, the game checks the occupancy of existing public groups of the same type. With the default setting, creating another group is blocked when two or more such groups are no more than half full. A group stops counting towards this restriction when it is '''strictly more than 50% full''': 4 players for a 6-player limit, 3 for a 4-player limit, and 2 for a 3-player or 2-player limit. Private groups are excluded from this check. The faction commander is exempt from the occupancy check.
 
 '''Group menu indicators.''' A rank insignia indicates an unmet rank requirement. A red player icon indicates that at least one public group of that type is no more than half full. This indicator and the availability check are separate: the player icon can appear while the squad type is still available for selection.
 
-=== Roles and loadouts ===
+==== Roles and loadouts ====
 
 The available roles represent preset loadouts rather than a required squad composition. Some loadouts require a certain rank. Selecting a loadout does not automatically appoint the player as squad leader.
 
-=== Player squads ===
+==== Player squads ====
 
-The following '''14 player-squad types''' are shared by the US and USSR in HQC. FIA player groups are described {{Link|Arma Reforger:Conflict/Factions/FIA#Player groups|separately}}. An empty creation-requirement cell means that no additional rank is required.
+The following '''14 player-squad types''' are shared by the US and USSR in HQC. FIA player groups are described {{Link|#FIA|separately}}. An empty creation-requirement cell means that no additional rank is required.
 
 US and USSR links lead to the faction-specific loadouts. Role options use a common display order; the in-game order of Special Forces roles differs between the factions.
 
@@ -297,6 +304,45 @@ Task relevance: Configs/Task/GroupTaskRelevanceConfig.conf. Creation checks:
 SCR_GroupsManagerComponent.GetAvailableGroupRoles; default free-group restriction count 2.
 Original US starting-group screenshots corroborate the seven initial types; USSR start order
 is checked from its configuration. Full live loadout / scenario verification remains pending. -->
+
+=== FIA ===
+
+This describes the shared HQC configuration in '''Arma Reforger 1.9.0.42'''. Scenario settings and mods can change it. FIA has no configured specialist group-role presets, no predefined Commander or Reserves groups, and no available faction commander. Its campaign faction is configured not to capture bases. These settings do not describe the equipment or capabilities of every FIA AI soldier.
+
+==== FIA player groups ====
+
+{| class="wikitable"
+! No.
+! Group
+! Purpose and tasks
+! Player limit
+! Creation requirements
+! Available loadouts
+! Features
+|-
+| 1
+| '''Player group'''
+|
+* Coordinating actions chosen by the players.
+* Operating together as a partisan group.
+| 6
+|
+
+|
+# {{Link|Arma Reforger:Conflict/Factions/FIA/Roles#fia-hqc-role-randomized|Randomized loadout}}
+|
+* No preset Assault, Recon, Engineer or other specialist group options.
+|}
+
+==== Creating groups ====
+
+FIA uses the group-creation path for factions '''without configured group roles'''. The menu requires a free group frequency and blocks creating another group if the player is the sole member of their current group or an empty FIA group already exists.<ref name="fia-create">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupsManagerComponent.c#L1351-L1383|Group creation checks}}.</ref> When a player changes to FIA, the manager looks for a joinable group and can create one if needed. There is no fixed set of seven starting specialist groups.<ref name="fia-join">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Groups/SCR_GroupsManagerComponent.c#L1101-L1115|Joining or creating a faction group}}.</ref>
+
+The majority-fill restriction described for US and USSR specialist group types belongs to a different creation path. Selecting a randomized loadout does not appoint the group leader.
+
+==== Player loadout ====
+
+One FIA player loadout is registered: '''Randomized loadout'''. Its base character and nineteen variant prefabs provide '''twenty randomization candidates''', not twenty specialist roles. Full configured kits are listed on {{Link|Arma Reforger:Conflict/Factions/FIA/Roles#HQC|FIA player loadouts}}.
 
 == Legacy ==
 

@@ -55,7 +55,7 @@
 
 ==== Группы ИИ ====
 
-Состав, задачи и доступность групп ИИ US и USSR: {{Link|Arma Reforger:Conflict/Factions/AI groups|Группы ИИ в Conflict}}.
+Состав, задачи и доступность групп ИИ US, USSR и FIA: {{Link|Arma Reforger:Conflict/Factions/AI groups|Группы ИИ в Conflict}}.
 
 ==== Найм ботов ====
 
@@ -72,7 +72,11 @@
 
 == FIA ==
 
-Отряды игроков, случайные стартовые комплекты и шаблоны ИИ FIA описаны на странице {{Link|Arma Reforger:Conflict/Factions/FIA|FIA в Conflict}}.
+FIA стала игровой фракцией в {{Link|https://reforger.armaplatform.com/news/partisan-update|обновлении 1.7}}, с тайниками снаряжения и развёртываемыми укрытиями.<ref name="fia-update">{{Link|https://reforger.armaplatform.com/news/partisan-update|Обновление 1.7}}, Bohemia Interactive.</ref>
+
+* {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|Группы игроков FIA и правила создания}}.
+* {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|Случайный стартовый комплект FIA}}.
+* {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|Группы ИИ FIA}}.
 
 == Сравнение фракций ==
 

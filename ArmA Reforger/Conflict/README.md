@@ -10,9 +10,7 @@
 - Роли армии США: [English](Factions/US/Roles.en.wiki), [Русский](Factions/US/Roles.ru.wiki).
 - Роли СССР: [English](Factions/USSR/Roles.en.wiki), [Русский](Factions/USSR/Roles.ru.wiki).
 - [Проверка конфигураций USSR HQC и отличий от US](USSR-HQC.ru.md).
-- FIA: [English](Factions/FIA.en.wiki), [Русский](Factions/FIA.ru.wiki).
 - Стартовый комплект FIA: [English](Factions/FIA/Roles.en.wiki), [Русский](Factions/FIA/Roles.ru.wiki).
-- Группы ИИ FIA: [English](Factions/FIA/AI-groups.en.wiki), [Русский](Factions/FIA/AI-groups.ru.wiki).
 - [Исследование FIA HQC](FIA-HQC.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
@@ -47,7 +45,7 @@
 
 **Прежние Factions/US и Factions/USSR** перенаправляют в соответствующие разделы Factions. В обзоре даны прямые ссылки на роли, обратные ссылки Roles ведут в эти разделы. Общие Player squads и AI groups доступны напрямую из Factions.
 
-**Общая страница Factions/AI groups** содержит два раздела: отряды командира стороны (два общих типа с предупреждением о невозможности найма) и группы для найма (двенадцать типов, девять доступны US). Всего 14 типов вместо 25 фракционных строк; три варианта помечены USSR only. Общие роли объединены с фракционным вооружением в одной строке, состав Fire Team показан отдельными списками US/USSR в одной ячейке. Особенности медицинского и ремонтного снаряжения, дополнительные ленты и вариант КЛМК сохранены. Старые US/AI groups и USSR/AI groups перенаправляют прямо на общую страницу. Обзоры US и USSR ведут сразу на общую страницу. Legacy остаётся только TODO.
+**Общая страница Factions/AI groups** разделена на US/USSR и FIA. У US/USSR сохранены два отряда командира стороны с запретом найма и двенадцать типов для найма, три только у USSR. FIA имеет отдельные таблицы пяти строительных и восьми прочих шаблонов. Наличие в каталоге не считается доказательством сценарного размещения; патрули и гарнизоны ещё исследуются. Прежние фракционные страницы групп ИИ перенаправляют прямо на соответствующий общий каталог/раздел.
 
 **Страница Factions/US/Roles** начинается со сводной таблицы из 34 строк: No., Name и Prefab. Название каждой роли ведёт к её разделу. В индивидуальных таблицах оставлены четыре столбца: Weapons and ammunition, Equipment, Medical supplies и Other items. Name и Prefab вынесены в сводку. Legacy оставлен отдельной заготовкой; обратная ссылка ведёт к отрядам US.
 
@@ -198,3 +196,19 @@
 | USSR/AI groups | [English](Factions/USSR/AI-groups.en.wiki) | `Redirect Soviet AI groups to the shared catalogue` |
 
 На целевых страницах сохранены скрытые якоря прежних разделов промежуточных страниц. Legacy ведёт к сведениям о версии/области описания; дополнительные сведения Legacy не добавлялись.
+
+
+## FIA в общих статьях — обновление
+
+Player squads теперь содержит отдельные разделы US/USSR и FIA. В FIA перенесены группа игроков, правила создания и ссылка на единственный случайный комплект с двадцатью вариантами. Общая AI groups содержит отдельный раздел FIA с пятью строительными и восемью другими шаблонами; армейское деление на отряды командира и группы для найма сохранено в разделе US/USSR. Factions/FIA перенаправляет в Factions#FIA; FIA/AI groups — в общий каталог #FIA. Все незавершённые темы FIA сохранены отдельными пунктами [TODO](../TODO.md#fia--задачи-из-упразднённого-обзора).
+
+Порядок публикации и Summary:
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| Player squads | [English](Factions/Player-squads.en.wiki) | `Add FIA player groups and creation rules` |
+| AI groups | [English](Factions/AI-groups.en.wiki) | `Add FIA AI templates to the shared catalogue` |
+| Factions | [English](Factions.en.wiki) | `Link FIA roles and shared player and AI group sections` |
+| FIA/Roles | [English](Factions/FIA/Roles.en.wiki) | `Update FIA loadout navigation to shared articles` |
+| FIA | [English](Factions/FIA.en.wiki) | `Redirect FIA overview to its Factions section` |
+| FIA/AI groups | [English](Factions/FIA/AI-groups.en.wiki) | `Redirect FIA AI groups to the shared catalogue` |

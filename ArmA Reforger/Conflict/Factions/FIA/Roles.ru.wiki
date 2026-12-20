@@ -1,8 +1,8 @@
 {{Wiki|WIP}}
 
-{{Link|Arma Reforger:Conflict/Factions/FIA|← FIA в Conflict}}
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA в Conflict}}
 
-'''Комплекты игроков FIA в Conflict''' — случайное стартовое снаряжение FIA в ''Arma Reforger 1.9.0.42''. Отряды игроков описаны на странице {{Link|Arma Reforger:Conflict/Factions/FIA#Отряды игроков|FIA в Conflict}}. Конфигурации, моды и сценарии могут менять состав.
+'''Комплекты игроков FIA в Conflict''' — случайное стартовое снаряжение FIA в ''Arma Reforger 1.9.0.42''. Отряды игроков описаны на странице {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|Группы игроков FIA}}. Конфигурации, моды и сценарии могут менять состав.
 
 {{TOC|subtoc
 |title= Оглавление
