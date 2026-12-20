@@ -1,0 +1,89 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
+
+'''FIA relations and disguises''' explains faction relations, foreign uniforms, exile to RNGD and returning to FIA. It covers the standard '''Conflict HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts and inherited configurations. AI encounters, UI feedback and the complete exile/return sequence still need an in-game check. Server settings and mods can change these rules.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Faction relations and AI|Faction relations and AI}}
+** {{Link|#Foreign uniforms|Foreign uniforms}}
+** {{Link|#Penalties and exile|Penalties and exile}}
+** {{Link|#Returning to FIA|Returning to FIA}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Faction relations and AI ===
+
+While you belong to FIA, FIA AI shares your faction; US and USSR AI belong to hostile factions. Wearing captured clothing does not change your actual faction, group membership or rank. '''Actual affiliation''' and the '''faction perceived from your outfit''' are separate values.<ref name="affiliation">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L26-L60|Actual and perceived affiliation}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|Campaign faction configuration}}, 1.9.0.42.</ref>
+
+{{Feature|important|2=Standard HQC does '''not''' enable outfit-based faction changes for AI perception. Putting on a US or USSR uniform therefore does not make that army's bots treat an FIA player as a friendly through this system. Servers can enable the separate experimental AI-perception option. Outfit-related XP penalties remain enabled in the standard configuration.<ref name="mode">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|HQC game-mode configuration}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_PerceivedFactionManagerComponent.c#L6-L24|Perceived-faction settings and AI default}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L432-L487|Applying the optional AI override}}.</ref>}}
+
+RNGD is the hidden faction used for expelled FIA players. Its relationship with FIA is '''one-way'''. The following table describes kill classification by actual faction, before outfit exceptions and other punishment checks:<ref name="relations">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Faction/SCR_Faction.c#L758-L818|Initialising faction relationships}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/FactionManager/SCR_FactionManager.c#L643-L670|One-way relationship and its kill consequences}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Damage/SCR_InstigatorContextData.c#L333-L369|Classifying killer and victim}}; CampaignFactionManager: effective FIA/RNGD settings, 1.9.0.42.</ref>
+
+{| class="wikitable"
+! Killer's faction !! Victim's faction !! Classification
+|-
+| FIA || FIA || Friendly kill
+|-
+| FIA or RNGD || US or USSR || Hostile kill
+|-
+| FIA || RNGD || Hostile kill
+|-
+| RNGD || FIA || Friendly kill
+|-
+| RNGD || RNGD || Hostile kill; RNGD is not friendly to itself
+|}
+
+Exile is therefore not permission to kill FIA without a friendly-fire penalty. Do not infer the exact targeting or retaliation behaviour of FIA AI against RNGD solely from this kill table; that encounter still needs a live check.
+
+=== Foreign uniforms ===
+
+HQC selects the perceived faction with the highest '''combined faction value of equipped outfit items'''. This is a weighted calculation, not a count of garments or a requirement to wear a complete matching uniform. Items without relevant faction data contribute nothing; merely carrying clothing in a container does not equip it. For example, a BDU Blouse contributes 40 to US, whereas a US Patrol Cap contributes 15. A single foreign item does not necessarily outweigh the rest of the outfit.<ref name="outfit">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Inventory/SCR_ItemOutfitFactionComponent.c#L6-L40|Outfit faction values}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Inventory/SCR_CharacterInventoryStorageComponent.c#L1673-L1714|Equipped-slot registration}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L320-L430|Choosing the perceived faction}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Uniforms/Jacket_US_BDU.et|BDU Blouse}} and {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/HeadGear/Hat_Patrol_US_01/Hat_Patrol_US_01.et|Patrol Cap}}, 1.9.0.42.</ref>
+
+When highest values tie and include the character's default faction, that faction takes priority. Check the perceived-faction indicator in the inventory after changing clothing, rather than judging by appearance alone. The indicator describes the outfit system; it is not confirmation that nearby bots have accepted the disguise.<ref name="indicator">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_LocalPerceivedFactionWidgetComponent.c#L33-L94|Local perceived-faction indicator}}.</ref>
+
+{{Feature|important|2=If an allied player is perceived as a hostile faction, killing that player is excluded from the ordinary friendly-kill punishment check. An FIA player wearing an enemy disguise can therefore lose that protection from friendly fire. This does not turn them into a member of the enemy faction.<ref name="kill-checks">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Damage/SCR_InstigatorContextData.c#L119-L178|Friendly-kill exceptions and disguised-kill punishment checks}}.</ref>}}
+
+=== Penalties and exile ===
+
+At the standard XP multiplier of 1, the relevant configured outcomes are:<ref name="rewards">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Campaign/CampaignXPRewards.conf|Campaign XP rewards}}, including inherited XPRewards.conf, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L242-L280|Kill reward and penalty selection}}.</ref>
+
+{| class="wikitable"
+! Event !! XP !! Condition
+|-
+| Ordinary eligible hostile-character kill || +20 || No applicable disguise penalty; ordinary player or AI victim
+|-
+| Punished friendly kill || −50 || Includes qualifying kills of friendly AI; outfit exceptions and punishment settings apply
+|-
+| Hostile-character kill while perceived as another faction || −30 || Replaces the positive kill reward; standard HQC has the XP-loss disguise penalty enabled
+|}
+
+'''Putting on foreign clothing alone does not deduct XP or exile you.''' The kill event triggers the relevant penalty. For example, starting from 0 XP, one punished friendly kill gives −50, and one punished disguised hostile kill gives −30. Either crosses FIA's '''Renegade threshold of −21 XP or below'''. The rank handler then requests a change to RNGD.<ref name="rank">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Ranks/FIAMilitaryRanks.conf|FIA rank thresholds}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterRankComponent.c#L31-L100|Exile, return and group reassignment}}.</ref>
+
+Exile changes the current character's affiliation; this path does not issue a replacement starting inventory. It is an in-game faction change, separate from a server kick or ban. Ordinary death and suicide handlers skip a penalty that would make the player Renegade; dying is also not a reset of existing negative XP. See {{Link|Arma Reforger:Conflict/Factions/FIA/Progression#Death and penalties|FIA progression}} for those rules.
+
+=== Returning to FIA ===
+
+# Restore total XP to '''−20 or higher''', the start of Volunteer rank. There is no separate requirement to recover to 0.
+# Use eligible XP-earning actions. For an ordinary +20 hostile kill, avoid an outfit classified as another faction. '''FIA clothing is allowed for RNGD''': FIA is its parent faction, and the disguise classifier explicitly treats the parent's outfit as the default type.<ref name="parent-outfit">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L532-L550|Parent-faction outfit exception}}.</ref> For example, −50 → −30 → −10 after two eligible +20 kills, provided no other XP changes occur. Killing FIA still uses the friendly-kill checks above.
+# On promotion out of Renegade, the rank handler requests a return to FIA and creates/joins a group for the restored faction. The exact menus, notifications and resulting group still need a live check.<ref name="rank" />
+
+Changing clothes alone does not restore FIA membership. Waiting is not a documented recovery method: standard campaign survival XP is 0. For other reward sources and progression limits, see {{Link|Arma Reforger:Conflict/Factions/FIA/Progression|FIA progression}}.
+
+Older FIA versions had a reported conflict between Renegade progression and faction recognition. Bohemia acknowledged it in {{Link|https://reforger.armaplatform.com/news/dev-report-23|Dev Report #23}}. The parent-outfit exception above is present in the inspected 1.9.0.42 script; this is not a claim that every server's return sequence has been tested.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

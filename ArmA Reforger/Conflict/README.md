@@ -16,6 +16,7 @@
 - Укрытия FIA: [English](Factions/FIA/Hideouts.en.wiki), [Русский](Factions/FIA/Hideouts.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-hideouts.ru.md).
 - Появление FIA и снаряжение после смерти: [English](Factions/FIA/Spawning.en.wiki), [Русский](Factions/FIA/Spawning.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-spawning.ru.md).
 - Прогресс FIA: [English](Factions/FIA/Progression.en.wiki), [Русский](Factions/FIA/Progression.ru.wiki), [Опыт, звания и сохранение состояния](FIA-progression.ru.md).
+- Отношения FIA и маскировка: [English](Factions/FIA/Relations-and-disguises.en.wiki), [Русский](Factions/FIA/Relations-and-disguises.ru.wiki), [Форма, штрафы и RNGD](FIA-relations.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -275,3 +276,15 @@ Player squads теперь содержит отдельные разделы US
 | Factions | [English](Factions.en.wiki) | `Link the FIA progression guide` |
 | FIA/Spawning | [English](Factions/FIA/Spawning.en.wiki) | `Link XP retention and rank penalties after death` |
 | FIA/Weapon caches | [English](Factions/FIA/Weapon-caches.en.wiki) | `Link FIA purchase-rank and allocation guidance` |
+
+## Отношения FIA и маскировка
+
+Сначала создать [Arma Reforger:Conflict/Factions/FIA/Relations and disguises](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Relations_and_disguises), затем обновить Factions и Progression. В опубликованных страницах менять соответствующую ссылку/абзац в актуальном исходнике, сохраняя правки других редакторов.
+
+Проверены конфигурации HQC 1.9.0.42 и 11 совпавших публичных скриптов. Влияние формы на восприятие ИИ выключено по умолчанию; штрафы XP включены. Таблица FIA/RNGD относится к классификации убийств, а точный выбор целей ботами требует проверки в игре. Подробности и план тестов — в [исследовании](FIA-relations.ru.md). Legacy остаётся TODO.
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| FIA/Relations and disguises | [English](Factions/FIA/Relations-and-disguises.en.wiki) | `Document FIA relations, disguise penalties and Renegade recovery` |
+| Factions | [English](Factions.en.wiki) | `Link FIA relations and disguise guidance` |
+| FIA/Progression | [English](Factions/FIA/Progression.en.wiki) | `Clarify Renegade return threshold and link recovery guidance` |

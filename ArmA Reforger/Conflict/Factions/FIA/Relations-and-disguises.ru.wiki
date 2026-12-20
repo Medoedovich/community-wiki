@@ -1,0 +1,89 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA в Conflict}}
+
+'''Отношения FIA и маскировка''' — отношения фракций, чужая форма, изгнание в RNGD и возвращение в FIA. Описана стандартная '''конфигурация Conflict HQC в Arma Reforger 1.9.0.42''', проверенная по скриптам и конфигурациям с учётом наследования. Встречи с ИИ, сообщения интерфейса и полный цикл изгнания/возвращения ещё требуют проверки в игре. Настройки сервера и моды могут менять правила.
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Отношения фракций и ИИ|Отношения фракций и ИИ}}
+** {{Link|#Чужая форма|Чужая форма}}
+** {{Link|#Штрафы и изгнание|Штрафы и изгнание}}
+** {{Link|#Возвращение в FIA|Возвращение в FIA}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Отношения фракций и ИИ ===
+
+Пока вы состоите в FIA, боты FIA принадлежат вашей фракции, а боты US и USSR — враждебным. Надевание трофейной одежды не меняет фактическую фракцию, членство в группе или звание. '''Фактическая принадлежность''' и '''фракция, распознаваемая по одежде''', — отдельные значения.<ref name="affiliation">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L26-L60|Actual and perceived affiliation}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|Campaign faction configuration}}, 1.9.0.42.</ref>
+
+{{Feature|important|2=В стандартном HQC изменение фракции для восприятия ИИ по одежде '''выключено'''. Поэтому форма US или USSR через эту систему не заставляет ботов соответствующей армии считать бойца FIA своим. Сервер может включить отдельную экспериментальную настройку восприятия ИИ. Штрафы XP за убийства под чужой формой в стандартной конфигурации включены.<ref name="mode">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|HQC game-mode configuration}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_PerceivedFactionManagerComponent.c#L6-L24|Perceived-faction settings and AI default}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L432-L487|Applying the optional AI override}}.</ref>}}
+
+RNGD — скрытая фракция изгнанных бойцов FIA. Отношение между RNGD и FIA '''одностороннее'''. Таблица показывает классификацию убийств по фактическим фракциям, до исключений из-за формы и остальных проверок наказания:<ref name="relations">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Faction/SCR_Faction.c#L758-L818|Initialising faction relationships}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/FactionManager/SCR_FactionManager.c#L643-L670|One-way relationship and its kill consequences}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Damage/SCR_InstigatorContextData.c#L333-L369|Classifying killer and victim}}; CampaignFactionManager: effective FIA/RNGD settings, 1.9.0.42.</ref>
+
+{| class="wikitable"
+! Фракция убийцы !! Фракция жертвы !! Классификация
+|-
+| FIA || FIA || Дружественное убийство
+|-
+| FIA или RNGD || US или USSR || Убийство противника
+|-
+| FIA || RNGD || Убийство противника
+|-
+| RNGD || FIA || Дружественное убийство
+|-
+| RNGD || RNGD || Убийство противника; RNGD не дружественна самой себе
+|}
+
+Изгнание не разрешает безнаказанно убивать FIA. Из этой таблицы убийств нельзя делать вывод о точном выборе целей и ответной реакции ботов FIA на RNGD: такую встречу ещё нужно проверить в игре.
+
+=== Чужая форма ===
+
+HQC выбирает распознаваемую фракцию с наибольшей '''суммой значений надетых предметов одежды'''. Это взвешенный расчёт, а не количество вещей или требование надеть полный комплект одной стороны. Предметы без соответствующих данных фракции ничего не добавляют; одежда, просто лежащая в контейнере, не считается надетой. Например, BDU Blouse добавляет 40 к US, а US Patrol Cap — 15. Один чужой предмет не обязательно перевесит остальную одежду.<ref name="outfit">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Inventory/SCR_ItemOutfitFactionComponent.c#L6-L40|Outfit faction values}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Inventory/SCR_CharacterInventoryStorageComponent.c#L1673-L1714|Equipped-slot registration}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L320-L430|Choosing the perceived faction}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/Uniforms/Jacket_US_BDU.et|BDU Blouse}} and {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Characters/HeadGear/Hat_Patrol_US_01/Hat_Patrol_US_01.et|Patrol Cap}}, 1.9.0.42.</ref>
+
+Если наибольшие суммы равны и среди них есть фракция персонажа по умолчанию, она получает приоритет. После переодевания проверяйте индикатор распознаваемой фракции в инвентаре, а не только внешний вид. Индикатор описывает систему одежды; он не подтверждает, что находящиеся рядом боты приняли маскировку.<ref name="indicator">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_LocalPerceivedFactionWidgetComponent.c#L33-L94|Local perceived-faction indicator}}.</ref>
+
+{{Feature|important|2=Если союзный игрок распознаётся как враждебная фракция, его убийство исключается из обычной проверки наказания за дружественное убийство. Поэтому боец FIA под чужой вражеской формой может потерять эту защиту от дружественного огня. Членом вражеской фракции он при этом не становится.<ref name="kill-checks">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Damage/SCR_InstigatorContextData.c#L119-L178|Friendly-kill exceptions and disguised-kill punishment checks}}.</ref>}}
+
+=== Штрафы и изгнание ===
+
+При стандартном множителе XP 1 настроены следующие результаты:<ref name="rewards">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Campaign/CampaignXPRewards.conf|Campaign XP rewards}}, including inherited XPRewards.conf, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L242-L280|Kill reward and penalty selection}}.</ref>
+
+{| class="wikitable"
+! Событие !! XP !! Условие
+|-
+| Обычное засчитываемое убийство противника || +20 || Нет применимого штрафа за маскировку; обычная жертва — игрок или бот
+|-
+| Наказуемое дружественное убийство || −50 || Включает подходящие убийства дружественного ИИ; учитываются исключения по форме и настройки наказания
+|-
+| Убийство противника при распознавании как другой фракции || −30 || Заменяет положительную награду; в стандартном HQC включён штраф XP за маскировку
+|}
+
+'''Само надевание чужой одежды не снимает XP и не изгоняет игрока.''' Штраф запускается соответствующим убийством. Например, при 0 XP одно наказуемое дружественное убийство даёт −50, а одно наказуемое убийство врага под маскировкой — −30. Оба результата пересекают порог FIA '''Renegade: −21 XP или ниже'''. После этого обработчик звания запрашивает переход в RNGD.<ref name="rank">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Ranks/FIAMilitaryRanks.conf|FIA rank thresholds}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterRankComponent.c#L31-L100|Exile, return and group reassignment}}.</ref>
+
+Изгнание меняет принадлежность текущего персонажа; этот путь не выдаёт новый стартовый инвентарь. Это смена фракции внутри матча, отдельная от кика или бана сервера. Обычные обработчики смерти и суицида пропускают штраф, если он сделал бы игрока Renegade; смерть также не обнуляет уже накопленный отрицательный XP. Эти правила описаны в {{Link|Arma Reforger:Conflict/Factions/FIA/Progression#Death and penalties|прогрессе FIA}}.
+
+=== Возвращение в FIA ===
+
+# Восстановите общий XP до '''−20 или выше''', начала звания Volunteer. Отдельного требования добраться до 0 нет.
+# Используйте засчитываемые действия с наградой XP. Чтобы получить обычные +20 за убийство врага, избегайте одежды, распознаваемой как другая фракция. '''Форма FIA разрешена для RNGD''': FIA — её родительская фракция, а классификатор маскировки явно считает одежду родителя обычным типом.<ref name="parent-outfit">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L532-L550|Parent-faction outfit exception}}.</ref> Например, −50 → −30 → −10 после двух засчитанных убийств по +20, если нет других изменений XP. Убийство FIA по-прежнему проходит проверки дружественного убийства выше.
+# При повышении из Renegade обработчик звания запрашивает возвращение в FIA и создание/вступление в группу восстановленной фракции. Точные меню, уведомления и полученную группу ещё нужно проверить в игре.<ref name="rank" />
+
+Одно переодевание не возвращает членство в FIA. Ожидание не подтверждено как способ восстановления: стандартная награда XP за выживание равна 0. Другие источники наград и ограничения описаны в {{Link|Arma Reforger:Conflict/Factions/FIA/Progression|прогрессе FIA}}.
+
+В старых версиях FIA сообщалось о конфликте прогресса Renegade и распознавания фракции. Bohemia признала его в {{Link|https://reforger.armaplatform.com/news/dev-report-23|Dev Report #23}}. Описанное выше исключение для одежды родителя присутствует в проверенном скрипте 1.9.0.42; это не означает, что возвращение проверено на каждом сервере.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

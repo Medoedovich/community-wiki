@@ -52,3 +52,12 @@
 - **Статус:** сопоставление конфигурации и кода; фактическая подпись UI и порог доступа ещё не проверены в игре. Не обозначено подтверждённым багом.
 
 - [ ] Проверить действие у FIA до/после 1100 XP, текст причины отказа и локализацию.
+
+### Неизвестная форма: внутренний UNKNOWN и возвращаемый DEFAULT
+
+- **Контекст:** распознаваемая фракция игрока, скрипты **1.9.0.42**; проверка HQC по конфигурациям.
+- **Наблюдение:** OnPerceivedFactionChanged при неизвестной фракции задаёт m_PerceivedFaction=null, m_bHasPerceivedFaction=false и внутренний UNKNOWN_FACTION. Но GetCharacterDisguiseType при HasPerceivedFaction=false возвращает DEFAULT_FACTION, а GetPerceivedFaction — фактическую фракцию. Виджет также скрывается без HasPerceivedFaction. Это может расходиться с предусмотренными проверками наказания для UNKNOWN.
+- **Источник:** [проверки getter](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L26-L60), [смена состояния](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L494-L580), [исследование отношений FIA](ArmA%20Reforger/Conflict/FIA-relations.ru.md).
+- **Статус:** расхождение по коду, не подтверждённый игровой баг. В публичной статье нет совета раздеться для сброса штрафа и нет безусловного обещания штрафа для любого UNKNOWN.
+
+- [ ] Воспроизвести без одежды с действительными faction data; сравнить сервер/клиент, getter, UI, контекст убийства и фактический XP. Отдельно проверить сетевой порядок обновлений.
