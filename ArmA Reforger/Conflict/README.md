@@ -13,6 +13,7 @@
 - Стартовый комплект FIA: [English](Factions/FIA/Roles.en.wiki), [Русский](Factions/FIA/Roles.ru.wiki).
 - [Исследование FIA HQC](FIA-HQC.ru.md).
 - Тайники FIA и Shopping List: [English](Factions/FIA/Weapon-caches.en.wiki), [Русский](Factions/FIA/Weapon-caches.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-weapon-caches.ru.md).
+- Укрытия FIA: [English](Factions/FIA/Hideouts.en.wiki), [Русский](Factions/FIA/Hideouts.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-hideouts.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -231,3 +232,15 @@ Player squads теперь содержит отдельные разделы US
 | Factions | [English](Factions.en.wiki) | `Point the FIA cache link to its faction subpage` |
 | FIA/Roles | [English](Factions/FIA/Roles.en.wiki) | `Update loadout navigation to the relocated FIA cache guide` |
 | Supplies and Logistics | [English](../Supplies-and-Logistics/Supplies-and-Logistics.en.wiki) | `Link resupply guidance to the FIA cache subpage` |
+
+## Укрытия FIA
+
+Сначала создать [Arma Reforger:Conflict/Factions/FIA/Hideouts](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Hideouts), затем добавить ссылки в текущие опубликованные редакции Factions и FIA/Weapon caches. Полные исходники синхронизированы, но при добавлении ссылки нужно сохранять остальные правки редакторов вики.
+
+Руководство основано на конфигурациях HQC 1.9.0.42 и пяти сверенных публичных скриптах. Проверки полного процесса в игре, скриншоты, первоначальное случайное появление FIA и Legacy остаются открытыми. Подробности — в [исследовании](FIA-hideouts.ru.md).
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| FIA/Hideouts | [English](Factions/FIA/Hideouts.en.wiki) | `Document FIA hideout deployment, respawning and supplies` |
+| Factions | [English](Factions.en.wiki) | `Link the FIA hideout guide` |
+| FIA/Weapon caches | [English](Factions/FIA/Weapon-caches.en.wiki) | `Link tent deployment and respawn guidance` |

@@ -4,6 +4,8 @@
 
 '''FIA weapon caches''' provide equipment in exchange for supplies. The '''Shopping List''' gives their map grids. This guide describes the standard '''HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts and inherited prefabs. The complete inventory and supply-transfer workflow still needs an in-game check; scenarios and mods can change the configuration.
 
+For deploying tents, respawning at them and maintaining their supplies, see {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|FIA hideouts}}.
+
 {{TOC|subtoc
 |title= Contents
 |content=

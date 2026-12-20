@@ -1,0 +1,101 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA в Conflict}}
+
+'''Укрытия FIA''' — развёртываемые палатки для возрождения. Получите палатку в {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|тайнике FIA}}, установите её для своего отряда и обеспечьте припасы для возрождения. Укрытия появились вместе с {{Link|https://reforger.armaplatform.com/news/partisan-update|игровой FIA в обновлении 1.7}}.
+
+Руководство описывает стандартную '''конфигурацию HQC в Arma Reforger 1.9.0.42''', проверенную по скриптам и prefab с учётом наследования. Установка, передача через инвентарь и интерфейс возрождения ещё требуют проверки в игре. Сценарии, настройки сервера и моды могут менять значения.
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Стандартные настройки|Стандартные настройки}}
+** {{Link|#Установка палатки|Установка палатки}}
+** {{Link|#Возрождение|Возрождение}}
+** {{Link|#Пополнение припасов|Пополнение припасов}}
+** {{Link|#Перенос и потеря укрытия|Перенос и потеря укрытия}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Стандартные настройки ===
+
+Эти настройки относятся к '''палатке FIA для Conflict''', а не ко всем палаткам из Tools.<ref name="tent">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Items/Equipment/Tents/Tent_Deployable_FIA_Conflict.et|Tent_Deployable_FIA_Conflict.et}}, конфигурация с учётом наследования в 1.9.0.42. Ссылки Prefab требуют Arma Reforger Tools.</ref>
+
+{| class="wikitable"
+! Настройка !! По умолчанию
+|-
+| Название предмета || Армейская палатка (Military Tent)
+|-
+| Цена покупки в каталоге || 200 припасов; этот предмет не использует личный лимит Military Supply Allocation
+|-
+| Действие установки || Установить палатку (Deploy tent); 5 секунд
+|-
+| Лимит развёрнутых точек || 1 на отряд игроков
+|-
+| Доступ к возрождению || Участники установившего отряда
+|-
+| Собственный стартовый запас / вместимость || 100 / 100 припасов
+|-
+| Возрождение со штатным случайным комплектом FIA || 20 припасов
+|}
+
+Цена покупки взята из каталога предметов FIA. Все двадцать настроенных стартовых вариантов FIA имеют цену появления 20, а стандартный множитель HQC равен 1.<ref name="catalogue">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|CampaignFactionManager.et}}: эффективные каталоги предметов и персонажей FIA; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|GameMode_CampaignHQC.et}}: множитель цены появления, 1.9.0.42.</ref> При других настройках и комплектах проверяйте показанные цену покупки и стоимость возрождения.
+
+=== Установка палатки ===
+
+# Вступите в {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|отряд игроков FIA}}. В действии установки нет отдельной проверки командира отряда или звания.
+# Получите армейскую палатку из тайника FIA. Каталожная цена — 200 припасов, поэтому нетронутый тайник с обычным стартовым запасом 50 сначала нужно пополнить.
+# Принесите сложенную палатку на выбранное место и разместите на земле средствами размещения предметов в инвентаре.
+# Выполните действие '''«Установить палатку» (Deploy tent)'''. Если оно недоступно, проверьте указанную причину, своё членство в отряде и уже развёрнутую точку отряда.
+
+Унаследованные проверки установки требуют:<ref name="placement">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L165-L417|Проверки местности и лимит группы}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L609-L631|Доступность установки}}, совместно с конфигурацией палатки.</ref>
+
+* Не менее '''80 м от вражеских военных баз'''; палатка проверяет все такие базы, а не только главные оперативные базы.
+* Не менее '''60 м от вражеских точек возрождения, учитываемых проверкой установки'''. В этой проверке предусмотрено исключение для переносных радиостанций игроков.
+* Свободное место в лимите отряда. Используется общий счётчик развёртываемых точек группы.
+
+Радиопокрытие фракции этому prefab не требуется. Проверка ближайших вражеских персонажей при установке отключена. Выбирайте скрытое место с пространством для появляющихся игроков: прохождение проверки установки не делает позицию безопасной.
+
+=== Возрождение ===
+
+# В интерфейсе возрождения выберите установленную палатку своего отряда.
+# Выберите доступный комплект и проверьте показанную стоимость и сообщения о недоступности точки.
+# Дождитесь обычного таймера возрождения и появитесь. Сервер проверяет доступность припасов и списывает рассчитанную стоимость при завершении появления.<ref name="spawning">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_BaseGameMode.c#L1505-L1522|Списание припасов при появлении}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_BaseGameMode.c#L1580-L1642|Таймер и проверка припасов}}.</ref>
+
+Палатка настроена '''для вашего отряда, а не для всей FIA'''. Игроки другого отряда не получают её как групповую точку появления.<ref name="visibility">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/SCR_RestrictedDeployableSpawnPoint.c#L59-L72|Видимость для группы}}, совместно с ограничением палатки своим отрядом.</ref>
+
+Только собственного полного запаса хватает на '''пять обычных появлений FIA''' по 20 припасов. Это не постоянный лимит в пять билетов: доставка припасов позволяет продолжать платные возрождения. Укрытие FIA сохраняет бюджет SUPPLIES, даже когда общая настройка переносных радиостанций использует билеты возрождения.<ref name="budget">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_HideoutDeployableSpawnPointComponent.c#L1-L39|Сохранение бюджета припасов укрытия}}.</ref>
+
+Настроенный радиус проверки вражеских персонажей — '''0 м'''; в конфигурации возрождения этой палатки нет ненулевой зоны блокировки из-за приближения противника. Враги по-прежнему могут атаковать игроков, уничтожить или свернуть укрытие. Не рассчитывайте на предупреждение о близком противнике как на защиту.<ref name="enemy-check">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/SCR_RestrictedDeployableSpawnPoint.c#L25-L56|Проверка расстояния до вражеских персонажей}}, совместно с унаследованным радиусом 0 м.</ref>
+
+=== Пополнение припасов ===
+
+# Привезите припасы в совместимом транспорте, принесите в подходящем рюкзаке или в виде физического ящика припасов.
+# Как участник владеющего отряда, используйте действие установленной палатки '''«Открыть» (Open)''' для доступа к хранилищу. Перенесите припасы через инвентарь, выберите количество и проверьте значения до и после. Точный процесс в интерфейсе ещё требует проверки в игре.
+# Учитывайте '''вместимость собственного контейнера — 100 припасов'''. Общие инструкции по перевозке и передаче находятся в {{Link|Arma Reforger:Supplies and Logistics#Loading and unloading|руководстве по припасам и логистике}}.
+
+Точка возрождения с расходом припасов также ищет подходящие контейнеры ресурсов в пределах '''25 м''': грузовые объекты, груз транспорта и хранящиеся припасы. Они могут участвовать в доступном для возрождения запасе. Это радиус поиска ресурсов, а не гарантированная дистанция доступа к инвентарю.<ref name="resources">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Spawning/ItemSpecifics/RestrictedDeployableSpawnPoint_Tent_Supplies.et|RestrictedDeployableSpawnPoint_Tent_Supplies.et}}, унаследованные контейнеры, потребители ресурсов и хранилище инвентаря, 1.9.0.42.</ref>
+
+Действие открытия хранилища проверяет фракцию и отряд. Недоступность открытия для другой группы FIA не означает, что палатка пуста.<ref name="storage">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L233-L269|Доступ к действиям}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L652-L660|Открытие хранилища припасов}}.</ref> Код восстановления билетов не пополняет контейнер припасов; обеспечивайте его доставками или подходящими запасами рядом.
+
+=== Перенос и потеря укрытия ===
+
+Перед подбором и переносом сложенного предмета используйте '''«Убрать тент» (Dismantle tent)'''. Сворачивание удаляет точку возрождения и запоминает её оставшийся собственный запас; повторная установка восстанавливает это количество. Перенос не пополняет палатку до 100. Удаление её отряда игроков также приводит к сворачиванию.<ref name="moving">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L452-L532|Установка и сворачивание}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L760-L812|Остаток припасов и удаление группы}}.</ref>
+
+{{Feature|important|2=Другие игроки, включая противников, могут свернуть палатку: действие сворачивания не ограничено владельцем, отрядом или фракцией. Скрывайте и защищайте позицию.}}
+
+Установленную палатку можно уничтожить. Уничтожение удаляет точку возрождения, а для prefab FIA в Conflict — и сам предмет сложенной палатки. Для замены уничтоженного укрытия потребуется другая палатка.<ref name="destroying">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_BaseDeployableInventoryItemComponent.c#L89-L102|Обработка уничтожения и удаление предмета}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L633-L641|Доступ к сворачиванию}}; prefab Conflict включает удаление при уничтожении.</ref>
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

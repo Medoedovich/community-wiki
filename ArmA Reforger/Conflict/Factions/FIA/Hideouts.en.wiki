@@ -1,0 +1,101 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
+
+'''FIA hideouts''' are deployable tent respawn points. Obtain a tent from a {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|FIA weapon cache}}, deploy it for your group and keep supplies available for respawning. Hideouts were introduced with {{Link|https://reforger.armaplatform.com/news/partisan-update|playable FIA in Update 1.7}}.
+
+This guide describes the standard '''HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts and inherited prefabs. Deployment, inventory transfers and the respawn interface still need an in-game check. Scenarios, server settings and mods can change the defaults.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Default settings|Default settings}}
+** {{Link|#Deploying a tent|Deploying a tent}}
+** {{Link|#Respawning|Respawning}}
+** {{Link|#Replenishing supplies|Replenishing supplies}}
+** {{Link|#Moving and losing a hideout|Moving and losing a hideout}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Default settings ===
+
+These settings apply to the '''Conflict FIA tent''', not every deployable tent available in Tools.<ref name="tent">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Items/Equipment/Tents/Tent_Deployable_FIA_Conflict.et|Tent_Deployable_FIA_Conflict.et}}, inherited configuration in 1.9.0.42. Prefab links require Arma Reforger Tools.</ref>
+
+{| class="wikitable"
+! Setting !! Default
+|-
+| Item name || Military Tent
+|-
+| Catalogue purchase cost || 200 supplies; this item does not use personal Military Supply Allocation
+|-
+| Deployment action || Deploy tent; 5 seconds
+|-
+| Deployed limit || 1 per player group
+|-
+| Respawn access || Members of the deploying group
+|-
+| Own initial stock / capacity || 100 / 100 supplies
+|-
+| Respawn with the standard randomized FIA loadout || 20 supplies
+|}
+
+The purchase cost comes from the FIA inventory catalogue. All twenty configured FIA starting variants have a spawn cost of 20, with a standard HQC spawn-cost multiplier of 1.<ref name="catalogue">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|CampaignFactionManager.et}}: effective FIA inventory and character catalogues; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|GameMode_CampaignHQC.et}}: spawn-cost multiplier, 1.9.0.42.</ref> Check the displayed price and spawn cost when using different settings or loadouts.
+
+=== Deploying a tent ===
+
+# Join a {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|FIA player group}}. Deployment does not have a separate squad-leader or rank check in its action.
+# Obtain a Military Tent from a FIA cache. The catalogue price is 200 supplies, so an untouched cache with its default 50 needs replenishment before it can pay for one.
+# Carry the packed tent to the intended location and place it on the ground through the inventory placement controls.
+# Use '''Deploy tent''' and complete the action. If it is unavailable, check the displayed reason, your group membership and the group's existing deployed point.
+
+The inherited placement checks require:<ref name="placement">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L165-L417|Placement queries and group limit}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L609-L631|Deployment availability}}, together with the tent configuration.</ref>
+
+* At least '''80 m from enemy military bases'''; the tent checks all such bases, rather than only main operating bases.
+* At least '''60 m from enemy spawn points included in the placement query'''. This check has exceptions for player radio spawn points.
+* No existing deployed point occupying the group's limit. The limit uses the group's shared deployable-point counter.
+
+Faction radio coverage is not required by this prefab. Its placement check for nearby enemy characters is disabled. Choose a concealed position with room for arriving players: passing a placement check does not make the site safe.
+
+=== Respawning ===
+
+# In the respawn interface, select the deployed tent belonging to your group.
+# Select an available loadout and check its displayed cost and any unavailable-point message.
+# Wait for the normal respawn timer, then deploy. The server checks available supplies and deducts the calculated cost when the spawn completes.<ref name="spawning">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_BaseGameMode.c#L1505-L1522|Supply consumption on spawn}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_BaseGameMode.c#L1580-L1642|Respawn timer and supply checks}}.</ref>
+
+The tent is configured for '''your group, not the whole FIA faction'''. Players in another group do not receive it as their group spawn point.<ref name="visibility">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/SCR_RestrictedDeployableSpawnPoint.c#L59-L72|Group visibility}}, together with the tent's group-only setting.</ref>
+
+With only its own full stock, a tent can fund '''five standard FIA spawns''' at 20 supplies each. This is not a permanent five-spawn ticket limit: delivering more supplies allows further paid spawns. The FIA hideout preserves its SUPPLIES budget even when the general deployable-radio setting uses spawn tickets.<ref name="budget">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_HideoutDeployableSpawnPointComponent.c#L1-L39|Preserving the hideout's supply budget}}.</ref>
+
+The configured enemy-character radius is '''0 m'''; there is no positive enemy-proximity exclusion radius in this tent's respawn configuration. Nearby enemies can still attack players and destroy or dismantle the hideout. Do not rely on an enemy-proximity warning to protect it.<ref name="enemy-check">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/SCR_RestrictedDeployableSpawnPoint.c#L25-L56|Enemy-character distance check}}, together with the inherited 0 m radius.</ref>
+
+=== Replenishing supplies ===
+
+# Bring supplies in compatible vehicle or backpack storage, or as a physical supply box.
+# As a member of the owning group, use the deployed tent's '''Open''' action to access its storage. Transfer supplies through inventory, choose a quantity and check the amounts before and after. The exact inventory workflow still needs a live check.
+# Keep its own container within the '''100-supply capacity'''. For general transport and transfer controls, see {{Link|Arma Reforger:Supplies and Logistics#Loading and unloading|Supplies and Logistics}}.
+
+The supply-enabled spawn point also searches for eligible nearby resource containers within '''25 m''', including cargo props, vehicle cargo and stored supplies. These can contribute to the stock available for respawning. This is a resource-search range, not a guaranteed inventory-access distance.<ref name="resources">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Spawning/ItemSpecifics/RestrictedDeployableSpawnPoint_Tent_Supplies.et|RestrictedDeployableSpawnPoint_Tent_Supplies.et}}, inherited resource containers, consumers and inventory storage, 1.9.0.42.</ref>
+
+The storage action checks faction and group membership. Another FIA group being unable to open the tent is therefore different from the tent being empty.<ref name="storage">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L233-L269|Action access}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L652-L660|Opening supply storage}}.</ref> The ticket-regeneration code does not refill the supply container; maintain it through deliveries or eligible nearby stocks.
+
+=== Moving and losing a hideout ===
+
+Use '''Dismantle tent''' before picking up and moving the packed item. Dismantling removes the spawn point and records its remaining own supplies; redeploying restores that amount. Moving a tent does not refill it to 100. Removing its player group also causes the tent to be dismantled.<ref name="moving">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L452-L532|Deployment and dismantling}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L760-L812|Remaining stock and group removal}}.</ref>
+
+{{Feature|important|2=Other players, including enemies, can dismantle the tent: the dismantling action does not restrict access to its owner, group or faction. Hide and defend the site.}}
+
+The deployed tent is destructible. Destruction removes its spawn point and, for the Conflict FIA prefab, deletes the packed tent item as well. You need another tent to replace a destroyed hideout.<ref name="destroying">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_BaseDeployableInventoryItemComponent.c#L89-L102|Destruction callback and item deletion}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/DeployableInventoryItems/Components/SCR_RestrictedDeployableSpawnPointComponent.c#L633-L641|Dismantling access}}; the Conflict prefab enables deletion on destruction.</ref>
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]
