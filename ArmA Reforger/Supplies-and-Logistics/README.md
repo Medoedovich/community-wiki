@@ -4,6 +4,8 @@
 
 **Текущая версия в этом снимке: v9.** Английский исходник обновлён по предоставленной редакции Community Wiki с правками Lou Montana; русский перевод синхронизирован с этой редакцией.
 
+После v9 в файлах добавлена ссылка на тайники FIA и сохранено показанное на скриншоте уточнение Vehicle repairs о ремонтных эстакадах. Полная свежая редакция вики не сверена: прямое чтение вернуло HTTP 403. Для публикации ссылки используйте текущий исходник страницы и добавьте в Further reading только `* {{Link|Arma Reforger:Conflict/Weapon caches|FIA weapon caches: Shopping List, equipment and resupply}}.`. Summary: `Link FIA cache resupply guidance`.
+
 - [English — исходник статьи](Supplies-and-Logistics.en.wiki).
 - [Русский — перевод статьи](Supplies-and-Logistics.ru.wiki).
 - [История изменений](CHANGELOG.md).

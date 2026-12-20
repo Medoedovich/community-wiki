@@ -177,7 +177,7 @@ A nearby supply box therefore makes the supply-dependent medical items available
 
 === Vehicle repairs ===
 
-Vehicle repairs also require supplies, either held in the repair truck or accessible nearby. Bring the required repair tool and support as well as the supply stock; use a stocked repair truck or an appropriate vehicle maintenance point when restoring a vehicle. {{Link|https://reforger.armaplatform.com/news/boot-camp|Gameplay Resource Hub: repair trucks and maintenance points}}
+A wrench is required for vehicle repairs. Accessible supplies are also required, except when using standard repair ramps in their default configuration. Bring the required repair tool and support as well as the supply stock; use a stocked repair truck or an appropriate vehicle maintenance point when restoring a vehicle. {{Link|https://reforger.armaplatform.com/news/boot-camp|Gameplay Resource Hub: repair trucks and maintenance points}}
 
 A '''wrench''' can perform field repairs, while fuller restoration requires the appropriate repair support. {{Link|https://reforger.armaplatform.com/news/update-november-16-2023|Official introduction of wrenches and repair trucks}} In 1.9, freshly requested repair trucks no longer include a starting supply load, so check and replenish their stock before a repair run. {{Link|https://reforger.armaplatform.com/news/changelog-november-4-2026|1.9 repair-truck supply change}}
 
