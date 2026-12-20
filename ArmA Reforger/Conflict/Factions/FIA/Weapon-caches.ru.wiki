@@ -6,6 +6,8 @@
 
 Установка палаток, возрождение на них и пополнение их припасов описаны на странице {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|Укрытия FIA}}.
 
+Требования покупки по званию и личный лимит описаны в {{Link|Arma Reforger:Conflict/Factions/FIA/Progression#Ranks and unlocks|разделе о званиях и разблокировках FIA}}.
+
 {{TOC|subtoc
 |title= Оглавление
 |content=

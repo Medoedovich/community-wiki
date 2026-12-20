@@ -6,6 +6,8 @@
 
 For deploying tents, respawning at them and maintaining their supplies, see {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|FIA hideouts}}.
 
+For purchase-rank requirements and personal allocation, see {{Link|Arma Reforger:Conflict/Factions/FIA/Progression#Ranks and unlocks|FIA ranks and unlocks}}.
+
 {{TOC|subtoc
 |title= Contents
 |content=

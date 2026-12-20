@@ -15,6 +15,7 @@
 | Conflict: FIA weapon caches (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Weapon-caches.en.wiki), [Русский](Conflict/Factions/FIA/Weapon-caches.ru.wiki), [Проверка](Conflict/FIA-weapon-caches.ru.md) |
 | Conflict: FIA hideouts (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Hideouts.en.wiki), [Русский](Conflict/Factions/FIA/Hideouts.ru.wiki), [Проверка](Conflict/FIA-hideouts.ru.md) |
 | Conflict: FIA spawning (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Spawning.en.wiki), [Русский](Conflict/Factions/FIA/Spawning.ru.wiki), [Проверка](Conflict/FIA-spawning.ru.md) |
+| Conflict: FIA progression (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Progression.en.wiki), [Русский](Conflict/Factions/FIA/Progression.ru.wiki), [Проверка](Conflict/FIA-progression.ru.md) |
 | Supplies and Logistics | [Описание и релизы](Supplies-and-Logistics/README.md), [English](Supplies-and-Logistics/Supplies-and-Logistics.en.wiki), [Русский](Supplies-and-Logistics/Supplies-and-Logistics.ru.wiki) |
 | Vehicle Repair | [Описание и версии](Vehicle-Repair/README.md), [English](Vehicle-Repair/Vehicle-Repair.en.wiki), [Русский](Vehicle-Repair/Vehicle-Repair.ru.wiki) |
 

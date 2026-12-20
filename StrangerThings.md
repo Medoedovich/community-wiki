@@ -42,3 +42,13 @@
 - **Статус:** наблюдения по коду, не подтверждённые в игре баги. Стандартное значение параметра и так 100; точное влияние тел и переопределений требует воспроизведения.
 
 - [ ] Сравнить положительные значения параметра, отключение значением 0, живого и погибшего персонажа другой фракции у позиции-кандидата.
+
+### FIA Living Quarters: требование отсутствующего звания Sergeant
+
+- **Контекст:** Conflict HQC, FIA, данные и скрипты **1.9.0.42**.
+- **Наблюдение:** провайдер LivingArea_S_FIA_01 использует SERGEANT, но шкала FIA содержит Volunteer (PRIVATE), Partisan (CORPORAL) и Captain (MAJOR). Прямое сравнение впервые допускает Captain, 1100 XP.
+- **Нюанс UI:** действие запрашивает GetRankName(SERGEANT), а точный поиск такого звания в шкале FIA возвращает пустую строку. Подпись причины отказа может оказаться пустой.
+- **Источник:** [исследование прогресса FIA](ArmA%20Reforger/Conflict/FIA-progression.ru.md), [проверка доступа](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80), [поиск названия звания](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Ranks/SCR_RankContainer.c#L182-L221).
+- **Статус:** сопоставление конфигурации и кода; фактическая подпись UI и порог доступа ещё не проверены в игре. Не обозначено подтверждённым багом.
+
+- [ ] Проверить действие у FIA до/после 1100 XP, текст причины отказа и локализацию.

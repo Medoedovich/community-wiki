@@ -1,0 +1,101 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA в Conflict}}
+
+'''Прогресс FIA''' — опыт, звания, зависящий от звания доступ и изменения после смерти или смены фракции. Руководство описывает стандартную '''конфигурацию Conflict HQC в Arma Reforger 1.9.0.42''', проверенную по скриптам и конфигурациям с учётом наследования. Реальные начисления, меню и переходы между фракциями ещё требуют проверки в игре. Настройки сервера и моды могут менять значения.
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Получение XP|Получение XP}}
+** {{Link|#Звания и разблокировки|Звания и разблокировки}}
+** {{Link|#Смерть и штрафы|Смерть и штрафы}}
+** {{Link|#Смена фракции|Смена фракции}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Получение XP ===
+
+FIA использует систему наград кампании. Ниже указаны настроенные награды за подходящие действия при стандартном множителе XP 1; проверки самого действия тоже должны выполняться.<ref name="rewards">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Campaign/CampaignXPRewards.conf|CampaignXPRewards.conf}}, including inherited {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Campaign/XPRewards.conf|XPRewards.conf}}, 1.9.0.42.</ref>
+
+{| class="wikitable"
+! Действие !! XP !! Условия
+|-
+| Уничтожение вражеского персонажа || 20 || Засчитываемое убийство игроком; жертвой может быть игрок или ИИ. Штрафы за огонь по своим и маскировку проверяются отдельно.
+|-
+| Уничтожение командующего противника || 200 || Заменяет обычную награду за убийство.
+|-
+| Помощь отряда при убийстве || 7 || Находиться в группе убийцы, быть живым или без сознания и ближе 200 м. Награда приходит с небольшой задержкой.
+|-
+| Медицинская помощь || 20 || Подходящее событие медицинской помощи союзнику; XP не гарантируется за любой использованный предмет или самолечение.
+|-
+| Ремонт техники || Зависит от потраченных припасов || HQC использует множитель 0,5. Ремонт без расхода припасов по этому расчёту награды не даёт.
+|-
+| Другой игрок появляется на вашей развёрнутой точке || 10 || Включает обработчик переносной точки, используемый укрытиями. Собственное появление награды владельцу не даёт.
+|-
+| Засчитываемые строительные работы || 10 за срабатывание награды || Стандартный HQC использует интервал в пять шагов строительства. Простое размещение чертежа не запускает эту награду.
+|-
+| Уничтожение вражеской техники || Зависит от стоимости в кампании || Стандартный множитель — 0,1; проверяются фракция и наличие данных стоимости.
+|-
+| Перевозка игроков или доставка припасов || Переменная награда || Учитываемая перевозка пассажиров и подходящие доставки имеют отдельные расчёты и условия выплаты.
+|}
+
+Обработчики боя, помощи, ремонта и перевозки не ограничивают эти награды армиями США и СССР.<ref name="xp-handlers">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L192-L509|Combat and support rewards}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L719-L862|Squad assists and transport}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L1154-L1189|Spawn-provider reward}}.</ref> Для строительства предусмотрены отдельный счётчик шагов и запрос награды.<ref name="building-xp">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignBuildingManagerComponent.c#L184-L205|Building reward counter}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Building/SCR_CampaignBuildingNetworkComponent.c#L190-L211|Construction XP award}}.</ref>
+
+Условия и расчёт доставки описаны в {{Link|Arma Reforger:Supplies and Logistics#Supply delivery XP|разделе об XP за доставку припасов}}. Пополнение тайника или палатки само по себе не доказывает подходящую доставку: обработчик проверяет разгрузку в радиусе инициализированной базы и другие условия. Продажа снаряжения возвращает припасы; отдельная награда XP за продажу в исследованном пути возврата не найдена.
+
+Стандартная FIA не может захватывать базы, её система задач выключена, командующий фракцией недоступен. Список наград за захват и приказы армейского командования нельзя считать списком целей FIA. Пассивное выживание и veterancy в этом списке наград кампании дают '''0 XP'''.<ref name="fia-config">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|CampaignFactionManager.et}}: effective FIA configuration, 1.9.0.42.</ref>
+
+=== Звания и разблокировки ===
+
+У FIA три обычных уровня звания. Новый игрок обычно начинает с 0 XP; диапазон Volunteer также включает значения до −20.<ref name="ranks">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Ranks/FIAMilitaryRanks.conf|FIAMilitaryRanks.conf}}, effective rank container in CampaignFactionManager, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Ranks/SCR_RankContainer.c#L60-L83|Selecting rank by total XP}}.</ref>
+
+{| class="wikitable"
+! Звание !! Общий XP !! Military Supply Allocation !! Примеры доступа
+|-
+| Доброволец (Volunteer) || −20–549 || 85 || Предметы со стандартным требованием покупки; стартовый комплект и армейская палатка не требуют более высокого уровня прогресса.
+|-
+| Партизан (Partisan) || 550–1099 || 115 || Записи арсенала FIA с ограничением по званию: в том числе РПГ-7 и ПГ-7ВМ, отдельная оптика, бронежилет 6Б2, мины, части миномёта и НСВ.
+|-
+| Капитан (Captain) || От 1100 || 300 || Выполняет требование доступа в строительный режим казарм FIA, используемых для создания групп ИИ.
+|}
+
+Это требования получения предметов и открытия меню, а не бесплатная выдача снаряжения. Доступность каталога, припасы, место в инвентаре и лимиты ИИ по-прежнему действуют. Столбец allocation — личный лимит расходов, а не припасы, автоматически добавляемые тайнику или палатке; см. {{Link|Arma Reforger:Supplies and Logistics#Personal allocation and MSAR|личный лимит и MSAR}}.<ref name="allocation">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Campaign/CampaignMilitarySupplyAllocationConfig.conf|CampaignMilitarySupplyAllocationConfig.conf}}, 1.9.0.42.</ref>
+
+Названия званий FIA отличаются от общих внутренних уровней. Требование '''SERGEANT''' у провайдера казарм впервые выполняется на '''Captain (1100 XP)''', поскольку промежуточного звания Sergeant у FIA нет. Это требование открытия строительного режима этого провайдера; у {{Link|Arma Reforger:AI Commanding#HQC|найма уже существующего бойца}} нет дополнительного требования к званию.<ref name="provider">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_FIA_01.et|FIA Living Quarters}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80|Provider access-rank comparison}}.</ref>
+
+Повышение звания не заменяет штатный комплект FIA новой специализированной ролью. У фракции по-прежнему {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|один случайный стартовый комплект}}; разблокированное снаряжение получают отдельно в {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|арсенале}}.
+
+=== Смерть и штрафы ===
+
+'''Смерть не обнуляет общий XP.''' Обычный штраф за смерть — '''−30 XP''', а повторный суицид в настроенном окне штрафа 30 минут может стоить '''−40 XP'''. Обработчики смерти и суицида пропускают свой штраф, если он сделал бы игрока Renegade. Смерть от дружественного игрока или дружественного ИИ не попадает в обычный обработчик штрафа за смерть.<ref name="death">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L140-L171|Death-event handling}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L650-L712|Suicide and death penalties}}.</ref>
+
+Штраф всё же может понизить звание: Partisan с '''550 XP''' обычно опустится до '''520 XP''' и станет Volunteer. Доступ по званию проверяется заново. Счётчик XP за одну жизнь после смерти сбрасывается; общий XP остаётся у контроллера игрока и используется для назначения звания следующему персонажу.<ref name="xp-state">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerXPHandlerComponent.c#L124-L156|Per-life reset and applying rank}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L105-L135|Applying rank after spawning}}.</ref>
+
+При потере управляемого персонажа доступный личный лимит пополняется до зависящего от звания максимума. Изменение звания и стоимость следующего появления по-прежнему учитываются. Это отдельный механизм от общего XP и физических складов припасов.<ref name="allocation-death">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerSupplyAllocationComponent.c#L295-L369|Loss of character and rank-dependent allocation}}.</ref> Новый стартовый комплект и возврат переносимых вещей описаны в {{Link|Arma Reforger:Conflict/Factions/FIA/Spawning#Equipment after death|разделе о снаряжении после смерти}}.
+
+Другие применимые штрафы тоже могут уменьшать XP: например, настроенная награда за убийство дружественного бойца — −50. Применение зависит от настроек наказаний и классификации убийства. При '''−21 XP или ниже''' звание FIA — Renegade. Обработчик звания запрашивает изгнание в скрытую фракцию RNGD, а после возвращения персонажу обычного звания — переход обратно в FIA. Полное поведение отношений и переходов ещё требует проверки в игре.<ref name="renegade">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterRankComponent.c#L31-L100|Renegade exile and return}}.</ref>
+
+=== Смена фракции ===
+
+'''Обычная ручная смена фракции в стандартной конфигурации HQC выключена.''' Интерфейс появления блокирует другие стороны, действие Leave faction скрыто. Настройки сервера могут разрешать смену; автоматический переход Renegade — отдельный механизм, зависящий от звания.<ref name="switch-ui">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|GameMode_CampaignHQC.et}}: faction-change setting; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/DeployMenu/SCR_FactionRequestUIComponent.c#L99-L105|Locking faction buttons}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/SCR_PauseMenuUI.c#L122-L156|Leave-faction visibility}}.</ref>
+
+Если разрешённый переход происходит на '''том же контроллере игрока''', сама смена принадлежности не сбрасывает числовой XP и не создаёт отдельные балансы XP для каждой фракции. Итоговое звание определяется шкалой новой фракции. Например, '''1100 XP — это Captain у FIA, но Sergeant у US/USSR'''.<ref name="switch-xp">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Respawn/Factions/SCR_PlayerFactionAffiliationComponent.c#L255-L275|Assigning player affiliation}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/FactionManager/SCR_FactionManager.c#L221-L233|Current faction's rank scale}}, together with the inspected XP-state and rank configurations.</ref>
+
+Включённое действие Leave faction также запрашивает суицид, поэтому на итоговый XP может повлиять отдельный штраф за него. Выбор прежнего комплекта очищается, если он недоступен новой фракции; свежее появление использует доступный комплект этой стороны. Изгнание меняет принадлежность текущего персонажа другим путём и не выдаёт новый стартовый инвентарь.<ref name="switch-gear">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/SCR_PauseMenuUI.c#L795-L814|Leave faction and suicide}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Respawn/Loadouts/SCR_PlayerLoadoutComponent.c#L180-L209|Revalidating the selected loadout}}.</ref>
+
+После перехода доступ по фракции и группе нужно проверять заново. Нельзя считать, что доступ к {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|укрытию}} прежнего отряда следует за игроком. Эти правила одного контроллера не устанавливают сохранение прогресса между серверами или перезапусками.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

@@ -230,7 +230,7 @@ The faction group catalogue contains '''thirteen templates'''. '''Five''' are en
 
 ==== Building catalogue groups ====
 
-The FIA Living Quarters provider supports commanding AI and has a '''Sergeant''' access-rank setting. Group creation depends on a usable friendly provider, supplies and AI limits. FIA has no available faction commander; this is separate from the US/USSR commander-group catalogue split. The tasks below describe equipment-based uses, with autonomous specialist actions still requiring verification.
+The FIA Living Quarters provider supports commanding AI. Under the standard XP rules, its building-mode access is first available at '''FIA Captain (1100 XP)''': the internal SERGEANT requirement lies between the available FIA Partisan and Captain levels. See {{Link|Arma Reforger:Conflict/Factions/FIA/Progression#Ranks and unlocks|FIA ranks and unlocks}}. Group creation depends on a usable friendly provider, supplies and AI limits. FIA has no available faction commander; this is separate from the US/USSR commander-group catalogue split. The tasks below describe equipment-based uses, with autonomous specialist actions still requiring verification.
 
 {| class="wikitable"
 ! No.

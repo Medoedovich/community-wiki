@@ -15,6 +15,7 @@
 - Тайники FIA и Shopping List: [English](Factions/FIA/Weapon-caches.en.wiki), [Русский](Factions/FIA/Weapon-caches.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-weapon-caches.ru.md).
 - Укрытия FIA: [English](Factions/FIA/Hideouts.en.wiki), [Русский](Factions/FIA/Hideouts.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-hideouts.ru.md).
 - Появление FIA и снаряжение после смерти: [English](Factions/FIA/Spawning.en.wiki), [Русский](Factions/FIA/Spawning.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-spawning.ru.md).
+- Прогресс FIA: [English](Factions/FIA/Progression.en.wiki), [Русский](Factions/FIA/Progression.ru.wiki), [Опыт, звания и сохранение состояния](FIA-progression.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -258,3 +259,19 @@ Player squads теперь содержит отдельные разделы US
 | Factions | [English](Factions.en.wiki) | `Link FIA spawning and respawn guidance` |
 | FIA/Roles | [English](Factions/FIA/Roles.en.wiki) | `Link FIA starting kits to spawning and death rules` |
 | FIA/Hideouts | [English](Factions/FIA/Hideouts.en.wiki) | `Link fallback spawning and equipment recovery guidance` |
+
+## Прогресс FIA
+
+Сначала создать [Arma Reforger:Conflict/Factions/FIA/Progression](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Progression). Затем исправить абзац доступа FIA в общей AI groups и добавить ссылки в текущие опубликованные редакции остальных страниц. Сохранить сторонние правки вики.
+
+Важное уточнение: внутренний SERGEANT у провайдера Living Quarters для FIA впервые достигается на Captain (1100 XP). Это требование открытия строительного режима, а не отдельный ранг команды Recruit. Таблица армейских групп, составы ИИ, комплекты и правила укрытий не менялись.
+
+Руководство основано на конфигурациях HQC 1.9.0.42 и сверенных скриптах; проверки в игре, смена фракции, RNGD, переподключение и Legacy остаются открытыми. Подробности — в [исследовании](FIA-progression.ru.md).
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| FIA/Progression | [English](Factions/FIA/Progression.en.wiki) | `Describe FIA XP, ranks, unlocks and progression retention` |
+| AI groups | [English](Factions/AI-groups.en.wiki) | `Clarify FIA Captain access to the AI building provider` |
+| Factions | [English](Factions.en.wiki) | `Link the FIA progression guide` |
+| FIA/Spawning | [English](Factions/FIA/Spawning.en.wiki) | `Link XP retention and rank penalties after death` |
+| FIA/Weapon caches | [English](Factions/FIA/Weapon-caches.en.wiki) | `Link FIA purchase-rank and allocation guidance` |

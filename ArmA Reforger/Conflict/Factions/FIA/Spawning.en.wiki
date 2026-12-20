@@ -4,6 +4,8 @@
 
 '''FIA spawning''' covers fresh deployment after joining FIA, respawning without a hideout and equipment after death. This guide describes the standard '''Conflict HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts, prefabs and the Arland, Everon and Kolguyev mission headers. The live deployment interface and recovery of a player's body still need an in-game check. Server settings and mods can change the rules.
 
+For total XP, rank penalties and faction changes, see {{Link|Arma Reforger:Conflict/Factions/FIA/Progression|FIA progression}}.
+
 {{TOC|subtoc
 |title= Contents
 |content=

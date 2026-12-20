@@ -1,0 +1,101 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
+
+'''FIA progression''' covers experience, ranks, rank-dependent access and what happens after death or a faction change. This guide describes the standard '''Conflict HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts and inherited configurations. Live reward amounts, menus and faction transitions still need an in-game check. Server settings and mods can change the defaults.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Earning XP|Earning XP}}
+** {{Link|#Ranks and unlocks|Ranks and unlocks}}
+** {{Link|#Death and penalties|Death and penalties}}
+** {{Link|#Faction changes|Faction changes}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Earning XP ===
+
+FIA uses the campaign XP reward system. The following are configured rewards for eligible actions at the standard XP multiplier of 1; the action's own checks must also pass.<ref name="rewards">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Campaign/CampaignXPRewards.conf|CampaignXPRewards.conf}}, including inherited {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Campaign/XPRewards.conf|XPRewards.conf}}, 1.9.0.42.</ref>
+
+{| class="wikitable"
+! Action !! XP !! Conditions
+|-
+| Kill a hostile character || 20 || A qualifying kill by a player; the victim can be a player or AI. Friendly-fire and disguise penalties are separate checks.
+|-
+| Kill the enemy faction commander || 200 || Replaces the ordinary kill reward.
+|-
+| Nearby squad kill assist || 7 || Be in the killer's group, alive or incapacitated, and closer than 200 m. The reward is delayed briefly.
+|-
+| Medical assistance || 20 || A qualifying friendly medical-assistance event; this is not a promise of XP for every item used or for treating yourself.
+|-
+| Vehicle repair || Based on supplies spent || HQC uses a 0.5 multiplier. A repair action spending no supplies gives no reward through this calculation.
+|-
+| Another player uses your deployed spawn point || 10 || Includes the deployable-point handler used by hideouts. Your own respawn does not reward you.
+|-
+| Eligible construction work || 10 per reward trigger || Standard HQC uses a five-step construction reward interval. Merely placing a blueprint is not the reward trigger.
+|-
+| Destroy a hostile vehicle || Based on its campaign cost || The standard vehicle-destruction multiplier is 0.1; faction and cost-data checks apply.
+|-
+| Transport players or deliver supplies || Variable || Tracked passenger transport and qualifying supply deliveries have separate calculation and payout conditions.
+|}
+
+The combat, assistance, repair and transport handlers do not reserve these rewards for US or USSR.<ref name="xp-handlers">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L192-L509|Combat and support rewards}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L719-L862|Squad assists and transport}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/SCR_GameModeCampaign.c#L1154-L1189|Spawn-provider reward}}.</ref> Construction has a separate step counter and reward request.<ref name="building-xp">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignBuildingManagerComponent.c#L184-L205|Building reward counter}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Building/SCR_CampaignBuildingNetworkComponent.c#L190-L211|Construction XP award}}.</ref>
+
+For delivery requirements and calculation, see {{Link|Arma Reforger:Supplies and Logistics#Supply delivery XP|Supply delivery XP}}. Replenishing a cache or tent is not by itself proof of a qualifying delivery: the delivery handler checks unloading within an initialized base's radius and other conditions. Selling equipment returns supplies; no separate sale-XP reward was found in the inspected refund path.
+
+Standard FIA cannot capture bases and has no enabled faction task system or available faction commander. Do not treat the army capture and commander-task reward list as a list of FIA objectives. Passive survival and veterancy rewards are both configured as '''0 XP''' in this campaign reward list.<ref name="fia-config">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|CampaignFactionManager.et}}: effective FIA configuration, 1.9.0.42.</ref>
+
+=== Ranks and unlocks ===
+
+FIA has three normal rank levels. A new player normally starts at 0 XP; Volunteer also covers values down to −20.<ref name="ranks">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Ranks/FIAMilitaryRanks.conf|FIAMilitaryRanks.conf}}, effective rank container in CampaignFactionManager, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Ranks/SCR_RankContainer.c#L60-L83|Selecting rank by total XP}}.</ref>
+
+{| class="wikitable"
+! Rank !! Total XP !! Military Supply Allocation !! Examples of access
+|-
+| Volunteer || −20–549 || 85 || Items with the default purchase-rank requirement; the starting loadout and Military Tent have no higher progression gate.
+|-
+| Partisan || 550–1099 || 115 || Rank-gated FIA arsenal entries, including RPG-7 and PG-7VM, selected optics, 6B2 vest, mines, mortar and NSV components.
+|-
+| Captain || 1100 and above || 300 || Meets the FIA Living Quarters building-mode access requirement used for creating AI groups.
+|}
+
+These are acquisition and menu requirements, not free item grants. Catalogue availability, supplies, inventory space and AI limits still apply. The allocation column is a personal spending limit, not supplies automatically added to a cache or tent; see {{Link|Arma Reforger:Supplies and Logistics#Personal allocation and MSAR|Personal allocation and MSAR}}.<ref name="allocation">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Campaign/CampaignMilitarySupplyAllocationConfig.conf|CampaignMilitarySupplyAllocationConfig.conf}}, 1.9.0.42.</ref>
+
+FIA's rank names differ from the shared internal rank levels. The Living Quarters provider's '''SERGEANT''' requirement is first met at FIA '''Captain (1100 XP)''', because FIA has no intermediate Sergeant rank. This requirement concerns entering that provider's building mode; {{Link|Arma Reforger:AI Commanding#HQC|recruiting an existing soldier}} has no additional rank requirement.<ref name="provider">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_FIA_01.et|FIA Living Quarters}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80|Provider access-rank comparison}}.</ref>
+
+Rank promotion does not replace the standard FIA starting kit with a new specialist role. The faction still has its {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|one randomized starting loadout}}; unlocked gear is obtained separately from the {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|arsenal}}.
+
+=== Death and penalties ===
+
+'''Death does not reset total XP to zero.''' The normal death penalty is '''−30 XP''', and a repeated suicide within the configured 30-minute penalty window can cost '''−40 XP'''. The death and suicide handlers skip their penalty if it would make the player Renegade. Death caused by a friendly player or friendly AI does not enter the normal death-penalty handler.<ref name="death">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L140-L171|Death-event handling}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L650-L712|Suicide and death penalties}}.</ref>
+
+A penalty can still demote you: a Partisan at '''550 XP''' normally falls to '''520 XP''' and becomes Volunteer. Rank-dependent access is checked again. The per-life XP counter resets on death; total XP remains on the player controller and is used to apply the rank to the next character.<ref name="xp-state">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerXPHandlerComponent.c#L124-L156|Per-life reset and applying rank}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L105-L135|Applying rank after spawning}}.</ref>
+
+Available personal allocation is replenished when the controlled character is lost, up to its rank-dependent cap. Rank changes and the next deployment's costs still apply. This is separate from total XP and physical supply stocks.<ref name="allocation-death">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerSupplyAllocationComponent.c#L295-L369|Loss of character and rank-dependent allocation}}.</ref> For the new starting kit and recovering carried equipment, see {{Link|Arma Reforger:Conflict/Factions/FIA/Spawning#Equipment after death|Equipment after death}}.
+
+Other applicable penalties can reduce XP too; for example, the configured friendly-kill reward is −50. Punishment settings and kill classification determine whether it applies. At '''−21 XP or below''', FIA's rank is Renegade. FIA's rank handler requests exile to the hidden RNGD faction, and requests a return to FIA once the character regains a non-Renegade rank. The full relationship and transition behaviour still needs a live check.<ref name="renegade">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterRankComponent.c#L31-L100|Renegade exile and return}}.</ref>
+
+=== Faction changes ===
+
+'''Ordinary manual faction switching is disabled in the standard HQC configuration.''' The deployment UI locks the other sides, and Leave faction is hidden. Server customisation may enable it; the automatic Renegade transition is a separate rank-driven process.<ref name="switch-ui">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|GameMode_CampaignHQC.et}}: faction-change setting; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/DeployMenu/SCR_FactionRequestUIComponent.c#L99-L105|Locking faction buttons}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/SCR_PauseMenuUI.c#L122-L156|Leave-faction visibility}}.</ref>
+
+When a permitted change occurs on the '''same player controller''', changing affiliation does not itself reset numerical XP or create a separate XP balance for each faction. The resulting rank uses the new faction's scale. For example, '''1100 XP means Captain in FIA but Sergeant in US/USSR'''.<ref name="switch-xp">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Respawn/Factions/SCR_PlayerFactionAffiliationComponent.c#L255-L275|Assigning player affiliation}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/FactionManager/SCR_FactionManager.c#L221-L233|Current faction's rank scale}}, together with the inspected XP-state and rank configurations.</ref>
+
+The enabled Leave faction action also requests suicide, so a separate suicide penalty may affect the final XP. A previous loadout choice is cleared if it is invalid for the new faction; a fresh deployment uses an available loadout for that faction. Exile changes the current character's affiliation through a different path, rather than issuing a new starting inventory.<ref name="switch-gear">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Menu/SCR_PauseMenuUI.c#L795-L814|Leave faction and suicide}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Respawn/Loadouts/SCR_PlayerLoadoutComponent.c#L180-L209|Revalidating the selected loadout}}.</ref>
+
+Faction and group access must be checked again after a transition. Do not assume that access to the previous group's {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|hideout}} follows the player. These same-controller rules do not establish progression persistence across server changes or restarts.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]
