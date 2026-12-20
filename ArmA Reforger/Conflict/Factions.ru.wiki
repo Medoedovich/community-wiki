@@ -77,6 +77,7 @@ FIA стала игровой фракцией в {{Link|https://reforger.armapl
 * {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|Группы игроков FIA и правила создания}}.
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|Случайный стартовый комплект FIA}}.
 * {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|Группы ИИ FIA}}.
+* {{Link|Arma Reforger:Conflict/Weapon caches|Тайники FIA и Shopping List}}.
 
 == Сравнение фракций ==
 

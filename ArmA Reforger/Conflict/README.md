@@ -12,6 +12,7 @@
 - [Проверка конфигураций USSR HQC и отличий от US](USSR-HQC.ru.md).
 - Стартовый комплект FIA: [English](Factions/FIA/Roles.en.wiki), [Русский](Factions/FIA/Roles.ru.wiki).
 - [Исследование FIA HQC](FIA-HQC.ru.md).
+- Тайники FIA и Shopping List: [English](Weapon-caches.en.wiki), [Русский](Weapon-caches.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-weapon-caches.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -212,3 +213,14 @@ Player squads теперь содержит отдельные разделы US
 | FIA/Roles | [English](Factions/FIA/Roles.en.wiki) | `Update FIA loadout navigation to shared articles` |
 | FIA | [English](Factions/FIA.en.wiki) | `Redirect FIA overview to its Factions section` |
 | FIA/AI groups | [English](Factions/FIA/AI-groups.en.wiki) | `Redirect FIA AI groups to the shared catalogue` |
+
+## Тайники FIA и Shopping List
+
+Сначала создать [Arma Reforger:Conflict/Weapon caches](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Weapon_caches), затем обновить страницы со ссылками. Описание относится к стандартным конфигурациям HQC 1.9.0.42. Проверка полного процесса в игре, количество активных тайников по миссиям и Legacy остаются открытыми. Ссылки на скрипты закреплены на проверенной ревизии; подробности — в [исследовании](FIA-weapon-caches.ru.md).
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| Weapon caches | [English](Weapon-caches.en.wiki) | `Describe FIA weapon caches and Shopping List` |
+| Factions | [English](Factions.en.wiki) | `Link the FIA weapon cache guide` |
+| FIA/Roles | [English](Factions/FIA/Roles.en.wiki) | `Link Shopping List and cache guidance` |
+| Supplies and Logistics | [English](../Supplies-and-Logistics/Supplies-and-Logistics.en.wiki) | `Link FIA cache resupply guidance` |
