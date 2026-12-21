@@ -11,6 +11,8 @@
 
 ## Запланировано
 
+Межфракционные рейсы FIA → US/USSR и помощь обеим сторонам проверяются по [плану FIA](../Conflict/Factions/FIA/TODO.md#снабжение-и-помощь-другим-сторонам).
+
 ### Дополнения и проверки
 
 Для [статьи Supplies and Logistics](https://community.bistudio.com/wiki/Arma_Reforger:Supplies_and_Logistics) и её исходников: [English](Supplies-and-Logistics.en.wiki), [Русский](Supplies-and-Logistics.ru.wiki). Список переносит незакрытые задачи из скрытых блоков статьи и добавляет проверки описанных по коду механик в игре. Готовые разделы статьи заново писать не требуется.

@@ -25,6 +25,12 @@ API вики вернул HTTP 403: переносить новые подраз
 | FIA/Tasks and tactics | [English](../Conflict/Factions/FIA/Tasks-and-tactics.en.wiki) | `Link common enemy-arsenal and supply-counter guidance` |
 | FIA/Progression | [English](../Conflict/Factions/FIA/Progression.en.wiki) | `Link foreign-arsenal rules for personal supply allocation` |
 
+## Межфракционные доставки — подготовленное дополнение
+
+Добавлен Delivering to another faction: отсутствие фракционного фильтра в XP, отдельные проверки передачи и учёта, загрузчик/помощник и поддержка обеих армий за FIA в одном матче. Уточнено, что радиус проверяется у ближайшей инициализированной базы. [Исследование](../Conflict/Research/FIA/FIA-deliveries.ru.md), [план проверки](../Conflict/Factions/FIA/TODO.md#снабжение-и-помощь-другим-сторонам). Точные изменения переносить в актуальный исходник, сохраняя правки редакторов; прямое чтение вики недоступно.
+
+Summary: `Clarify cross-faction supply deliveries and XP eligibility`.
+
 ## Содержание
 
 Источники и хранение припасов, транспорт, загрузка и выгрузка, передача через табличку и инвентарь, совместное получение XP, личный лимит MSAR и логистика ИИ. Состав разделов зависит от версии; дополнения перечислены в истории изменений.

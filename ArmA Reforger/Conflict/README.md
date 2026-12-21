@@ -357,3 +357,15 @@ Player squads теперь содержит отдельные разделы US
 | --- | --- | --- |
 | FIA/Tasks and tactics | [English](Factions/FIA/Tasks-and-tactics.en.wiki) | `Describe preparing and using a concealed arsenal after base capture` |
 | FIA/Construction | [English](Factions/FIA/Construction.en.wiki) | `Clarify arsenal providers and link the concealed-arsenal procedure` |
+
+## Доставки FIA для US и USSR
+
+Подготовлены общий подраздел логистики **Delivering to another faction**, пример **Supplying US and USSR** и ссылки из Progression. Проверены HQC 1.9.0.42 и 16 совпавших публичных скриптов. XP не фильтруется по стороне получателя; доступность передачи, реальные припасы и награда остаются разными проверками. Помощь обеим армиям в одном матче не меняет фракцию FIA и отношения ИИ. Реальные рейсы, другие виды помощи и Legacy остаются TODO. [Источники](Research/FIA/FIA-deliveries.ru.md).
+
+Свежий исходник вики прочитать не удалось. При публикации переносить новые разделы/ссылки и уточнение выбора ближайшей базы в актуальные редакции, сохраняя правки других редакторов.
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| Supplies and Logistics | [English](../Supplies-and-Logistics/Supplies-and-Logistics.en.wiki) | `Clarify cross-faction supply deliveries and XP eligibility` |
+| FIA/Tasks and tactics | [English](Factions/FIA/Tasks-and-tactics.en.wiki) | `Describe FIA supply runs supporting US and USSR in one match` |
+| FIA/Progression | [English](Factions/FIA/Progression.en.wiki) | `Link delivery XP rules for FIA supplying other factions` |

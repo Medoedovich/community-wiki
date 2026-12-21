@@ -28,6 +28,7 @@
 * [[#Загрузка и выгрузка|Загрузка и выгрузка]]: [[#Выкладка припасов на землю|ящики припасов на земле]]
 * [[#Полевое снабжение и ремонт техники|Полевое снабжение и ремонт техники]]
 * [[#Опыт за доставку припасов|Опыт за доставку припасов]]
+** {{Link|#Доставка другой фракции|Доставка другой фракции}}
 * [[#Расход припасов и резерв|Расход припасов и резерв]]
 ** {{Link|#Покупки в арсенале другой фракции|Покупки в арсенале другой фракции}}
 ** {{Link|#Запас припасов в интерфейсе арсенала|Запас припасов в интерфейсе арсенала}}
@@ -191,10 +192,20 @@
 === Условия начисления ===
 
 * Сохранённая позиция погрузки и позиция выгрузки должны находиться '''строго дальше 200 м друг от друга по горизонтали'''. Ровно 200 м недостаточно.
-* Выгрузка должна происходить в радиусе '''инициализированной военной базы'''.
+* Позиция разгрузки должна находиться в радиусе ближайшей инициализированной военной базы, выбранной обработчиком.
 * Выбранная запись о погрузке должна по-прежнему указывать на эту машину, а размер передачи не должен превышать сохранённый в ней остаток.
 
 {{Feature|important|2=Игра проверяет расстояние между точками по горизонтали, а не длину дороги. Если проехать большой круг и выгрузиться в 100 м от источника, доставка не подойдёт. После преодоления порога дополнительное расстояние не увеличивает награду, рассчитываемую по количеству припасов. {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L807-L839|Условия и расчёт награды}}}}
+
+=== Доставка другой фракции ===
+
+В проверенной реализации '''стандартного HQC 1.9.0.42''' для '''XP за доставку база-получатель не обязана принадлежать фракции загрузчика'''. Это общее правило доставки, а не особый бонус FIA: FIA может получить обычную награду за подходящую доставку на базу US или USSR. Обработчик выбирает ближайшую инициализированную базу без фильтра фракции и проверяет, попадает ли позиция разгрузки в её радиус.<ref name="cross-delivery-xp">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L839|Loader selection and delivery eligibility}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignMilitaryBaseManager.c#L888-L914|Nearest initialized base without a faction filter}}.</ref>
+
+'''Получение припасов и начисление XP проверяются отдельно.''' Сначала должна быть доступна сама передача: сохраняются требования к доступу к источнику, хранилищу-получателю, правам на ресурсы, радиусу и свободному месту. Договорённость игроков не открывает любое взаимодействие с чужими складами. Для XP дополнительно нужны действительная запись загрузчика/машины/количества и {{Link|#Условия начисления|обычные условия зачёта}}, включая смещение строго больше 200 м по горизонтали. База может получить припасы и без подходящей записи погрузки.<ref name="cross-delivery-transfer">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/UserActions/SCR_ResourceContainerVehicleUnloadAction.c#L36-L74|Transfer and resource amounts}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/UserActions/SCR_ResourceContainerVehicleUnloadAction.c#L123-L155|Space, stock and availability checks}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Sandbox/SCR_ResourcePlayerControllerInventoryComponent.c#L715-L750|Inventory-transfer source checks}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/SCR_ResourceComponent.c#L168-L183|Direct resource-access rules}}.</ref><ref name="cross-delivery-record">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770|Tracked interactions and loading record}}.</ref>
+
+Обычный XP получает записанный '''загрузчик'''; другому игроку, выполняющему выгрузку, может начислиться настроенная награда за помощь. В исследованном выборе игроков и начислении не требуется совпадение их фракций или фракции получателя, если сама выгрузка доступна. Одна лишь перевозка чужой загруженной машины не делает водителя её учтённым загрузчиком. Расчёт наград и настройки миссии сохраняются.<ref name="cross-delivery-award">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L879-L910|Awarding the selected player}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerXPHandlerComponent.c#L477-L541|Reward scaling, XP and rank update}}.</ref>
+
+В этом расчёте нет обязательства поддерживать одну сторону: игрок FIA может завершить подходящую доставку US, затем новую подходящую доставку USSR в том же матче, оставаясь FIA. Каждая доставка требует действительных записей и условий передачи. Это не меняет отношения фракций и не гарантирует дружественную реакцию игроков или ИИ. Реальные межфракционные передачи/награды и Legacy ещё требуют проверки.
 
 === Кому начисляется награда? ===
 

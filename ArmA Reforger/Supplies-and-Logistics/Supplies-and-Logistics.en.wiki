@@ -28,6 +28,7 @@ Keep the explicit Contents links below in sync when section headings change.
 * [[#Loading and unloading|Loading and unloading]]: [[#Dropping supplies on the ground|ground supply boxes]]
 * [[#Field resupply and vehicle repair|Field resupply and vehicle repair]]
 * [[#Supply delivery XP|Supply delivery XP]]
+** {{Link|#Delivering to another faction|Delivering to another faction}}
 * [[#Spending supplies and keeping a reserve|Spending supplies and keeping a reserve]]
 ** {{Link|#Using another faction's arsenal|Using another faction's arsenal}}
 ** {{Link|#Reading the arsenal supply counter|Reading the arsenal supply counter}}
@@ -194,10 +195,20 @@ For wrench repair limits, supply access, repair trucks, repair ramps and helicop
 === Eligibility ===
 
 * The saved loading position and unloading position must be '''strictly more than 200 m apart horizontally'''. Exactly 200 m does not qualify.
-* Unloading must occur inside the radius of an '''initialized military base'''.
+* The unloading position must be within the radius of the nearest initialized military base selected by the handler.
 * The selected loading record must still identify the vehicle, and the transfer must not exceed its recorded remaining quantity.
 
 {{Feature|important|2=The distance check uses horizontal displacement, not road distance. Driving a long loop and unloading 100 m from the source does not qualify. Beyond the threshold, extra distance does not increase the quantity-based delivery reward. {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L807-L839|Eligibility and award calculation}}}}
+
+=== Delivering to another faction ===
+
+In the checked '''standard HQC 1.9.0.42''' implementation, '''delivery XP does not require the receiving base to belong to the loader's faction'''. This is a general delivery rule, not a FIA-only bonus: FIA can earn the ordinary award for a qualifying delivery at a US or USSR base. The handler selects the nearest initialized base without a faction filter and checks whether the unloading position lies within its radius.<ref name="cross-delivery-xp">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L774-L839|Loader selection and delivery eligibility}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignMilitaryBaseManager.c#L888-L914|Nearest initialized base without a faction filter}}.</ref>
+
+'''Receiving supplies and earning XP are separate checks.''' The transfer must first be available: suitable source access, receiving storage, resource rights, range and free capacity still matter. A friendly agreement does not unlock every enemy storage interaction. For XP, the saved loader/vehicle/quantity record and the {{Link|#Eligibility|normal eligibility conditions}} must also pass, including strictly more than 200 m horizontal displacement. A base can receive supplies even when a loading record no longer qualifies.<ref name="cross-delivery-transfer">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/UserActions/SCR_ResourceContainerVehicleUnloadAction.c#L36-L74|Transfer and resource amounts}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/UserActions/SCR_ResourceContainerVehicleUnloadAction.c#L123-L155|Space, stock and availability checks}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Sandbox/SCR_ResourcePlayerControllerInventoryComponent.c#L715-L750|Inventory-transfer source checks}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/SCR_ResourceComponent.c#L168-L183|Direct resource-access rules}}.</ref><ref name="cross-delivery-record">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignNetworkComponent.c#L687-L770|Tracked interactions and loading record}}.</ref>
+
+The recorded '''loader''' receives the normal XP; a different unloader may receive the configured assistance award. The inspected selection and reward path requires neither matching player factions nor the receiver's faction, provided the actual unloading is possible. Merely driving someone else's loaded truck does not make the driver its recorded loader. Reward scaling and mission settings remain the same.<ref name="cross-delivery-award">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L879-L910|Awarding the selected player}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerXPHandlerComponent.c#L477-L541|Reward scaling, XP and rank update}}.</ref>
+
+There is no supported-side commitment in this delivery calculation: a FIA player can complete a qualifying US delivery, then make a new qualifying delivery to USSR in the same match while remaining FIA. Each delivery needs its own valid tracking and transfer conditions. This does not change faction relations or guarantee that other players or AI will treat the supplier as friendly. Live cross-faction transfer/reward tests and Legacy verification remain pending.
 
 === Who receives the reward? ===
 

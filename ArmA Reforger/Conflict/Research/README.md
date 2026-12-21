@@ -12,6 +12,8 @@
 
 ## FIA
 
+- [Доставки FIA для US/USSR и помощь разным сторонам](FIA/FIA-deliveries.ru.md).
+
 - [Скрытый арсенал у края базы: строительство и захват](FIA/FIA-hidden-arsenal.ru.md).
 
 - [FIA в HQC: группы игроков, случайный комплект и ИИ](FIA/FIA-HQC.ru.md).

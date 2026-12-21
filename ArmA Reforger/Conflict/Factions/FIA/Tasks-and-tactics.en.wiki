@@ -10,6 +10,7 @@
 * {{Link|#HQC|HQC}}
 ** {{Link|#Choosing and preparing a task|Choosing and preparing a task}}
 ** {{Link|#Reconnaissance|Reconnaissance}}
+** {{Link|#Supplying US and USSR|Supplying US and USSR}}
 ** {{Link|#Raids and logistics disruption|Raids and logistics disruption}}
 ** {{Link|#Supply-store demolition|Supply-store demolition}}
 ** {{Link|#Recovering and selling equipment|Recovering and selling equipment}}
@@ -36,6 +37,17 @@ Standard FIA has '''no available faction commander, no enabled faction task syst
 Observe enemy movement, logistics traffic, occupied positions and usable approaches before committing equipment. A useful report contains a map grid, time, faction, approximate strength and direction of travel. Separate an observation from a guess: a truck passing once does not establish a regular supply route.
 
 Share the report with FIA teammates, then decide whether observation alone achieved the task. Repeatedly firing from the observation point or placing the group's tent beside it can expose both the observer and the return point. For concealment, also read {{Link|Arma Reforger:Conflict/Factions/FIA/Relations and disguises|relations and disguises}}: foreign clothing does not enable friendly AI recognition in standard HQC.
+
+=== Supplying US and USSR ===
+
+FIA can support an army through player-chosen supply deliveries and earn ordinary XP for qualifying cargo. A US or USSR recipient does not itself exclude the award; eligibility, loader and assistant roles are described in the {{Link|Arma Reforger:Supplies and Logistics#Delivering to another faction|general cross-faction delivery rules}}. This is voluntary player activity, not an assignment from FIA's disabled commander-task system.
+
+# Agree on an unloading point with the receiving players and check free storage capacity.
+# Load supplies through an available interaction into a suitable vehicle. To receive the main XP yourself, perform the loading; driving another player's cargo does not replace that record.
+# Unload at the receiving storage while satisfying tracking, distance and base-position requirements. Check the received supplies and the award separately.
+# To help the other army later, obtain a fresh load from an accessible source and complete another qualifying delivery. For example, a US run can be followed by a USSR run in the same match while remaining FIA. Previous help does not unlock every interaction with the recipient's stores.
+
+This is voluntary cooperation, not a formal ceasefire. Normal {{Link|Arma Reforger:Conflict/Factions/FIA/Relations and disguises|faction relations and AI behaviour}} still apply. Passenger transport, repair and medical assistance have their own access and reward conditions; do not automatically apply delivery-XP rules to them. Complete runs and changing the supported army still need live testing.
 
 === Raids and logistics disruption ===
 
