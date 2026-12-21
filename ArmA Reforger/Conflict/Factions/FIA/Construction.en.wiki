@@ -57,6 +57,8 @@ Names follow the game; parenthesised layout/weapon descriptions distinguish entr
 
 Services must be completed and usable, and may need their own or accessible nearby supplies. For AI purchase and recruitment, see {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|FIA AI groups}} and {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}.
 
+For vehicle models, service filters, separate purchase costs and decommissioning conditions, see {{Link|Arma Reforger:Conflict/Factions/FIA/Vehicles|FIA vehicles}}. The small maintenance point's 450 construction cost is not a vehicle price.
+
 === Defensive positions and weapons ===
 
 {| class="wikitable"

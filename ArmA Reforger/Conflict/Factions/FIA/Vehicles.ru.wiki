@@ -1,0 +1,116 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA в Conflict}}
+
+'''Техника FIA''' в стандартном '''Conflict HQC, Arma Reforger 1.9.0.42'''. Каталог, цены и требования проверены по скриптам и наследуемым prefab; наличие каждого пункта выдачи и фактические операции ещё требуют проверки в игре. Настройки сценария, сервера и моды могут менять результат.
+
+{{TOC|subtoc
+|title= Содержание
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Где получать технику|Где получать технику}}
+** {{Link|#Машины малого пункта выдачи|Машины малого пункта выдачи}}
+** {{Link|#Другие записи каталога|Другие записи каталога}}
+** {{Link|#Списание и возврат припасов|Списание и возврат припасов}}
+** {{Link|#Ограничения и непроверенные случаи|Ограничения и непроверенные случаи}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Где получать технику ===
+
+В каталоге FIA '''20 моделей наземной техники'''; записей вертолётов нет. Однако каталог шире ассортимента отдельного пункта выдачи.<ref name="catalogue">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|Effective campaign faction catalogue}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/EntityCatalog/FIA/Vehicles_EntityCatalog_FIA.conf|FIA vehicle catalogue}}, 1.9.0.42. Vehicle-name links open inherited prefabs in Arma Reforger Tools.</ref>
+
+* '''Заказать у пригодного дружественного пункта выдачи.''' Нужны припасы, подходящее свободное место и доступ по званию; действуют также проверки самого сервиса. Фильтр пункта определяет, какие записи каталога он предлагает.<ref name="filter">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Spawner/CatalogSpawner/SCR_CatalogEntitySpawnerComponent.c#L365-L401|Faction catalogue, required spawner data and label filtering}}.</ref>
+* '''Найти машину, размещённую сценарием.''' Сценарные спавнеры FIA выбирают технику из каталога с фильтрами и весами. Конкретные места, модели и повторное появление зависят от миссии; гарантированный грузовик у каждого тайника не подтверждён.<ref name="ambient">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Systems/AmbientVehicles/AmbientVehicleSpawnpoint_FIA.et|FIA ambient spawn point}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Locations/SCR_AmbientVehicleSpawnPointComponent.c#L405-L468|Catalogue filtering and weighted selection}}.</ref>
+* '''Использовать захваченную или оставленную машину.''' Это не заказ из каталога FIA; правила доступа, блокировок и сервера продолжают действовать.
+
+Строящийся {{Link|Arma Reforger:Conflict/Factions/FIA/Construction#Services and logistics|Light Vehicle Maintenance Point}} стоит '''450 припасов''' и включает малый FIA-сервис с фильтром легковых машин. Отдельный пресет FIA-сервиса допускает грузовики и бронетехнику, но его размещение в конкретной HQC-миссии пока не подтверждено; он не объявлен доступным для постройки тяжёлым автопарком.<ref name="services">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Compositions/Slotted/SlotFlatSmall/VehicleMaintenance_S_FIA_01.et|Buildable FIA light maintenance point}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Compositions/FIA/VehicleService_FIA_Small.et|Car service preset}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Compositions/FIA/VehicleService_FIA.et|Truck/APC service preset}}, 1.9.0.42.</ref>
+
+Все суммы ниже — '''припасы'''. Пустая ячейка звания означает стандартный минимум '''Volunteer'''; Partisan доступен с '''550 XP'''. Это требования к заказу, а не доказанный запрет управлять найденной машиной. В проверенных заголовках HQC Арланда, Эверона и Колгуева проверка звания не отключена.<ref name="rank">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/EntityCatalog/EntityCatalogEntryData/SCR_EntityCatalogSpawnerData.c#L203-L320|Supply and minimum-rank budgets}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Spawner/CatalogSpawner/SCR_CatalogEntitySpawnerComponent.c#L336-L361|Request rank check}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Mission/SCR_MissionHeaderCampaign.c#L21-L22|Mission rank-check setting}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Ranks/FIAMilitaryRanks.conf|FIA ranks}}, 1.9.0.42.</ref>
+
+'''Расчётный возврат''' приведён для исправной машины без припасов, '''после льготного периода''', при настройках проверенных FIA-сервисов. Это округлённые вверх 70% цены; фактическая сумма зависит от условий списания. Пустая ячейка возврата означает непроверенный случай, а не ноль.<ref name="refund">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L94-L197|Stored supplies, damage and refund calculation}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Helpers/SCR_ResourceSystemHelper.c#L250-L252|Rounding upwards}}.</ref>
+
+=== Машины малого пункта выдачи ===
+
+Эти десять моделей соответствуют фильтру малого FIA-пункта. Нумерация сгруппирована по типам и не воспроизводит порядок живого меню.
+
+{| class="wikitable"
+! № !! Машина !! Особенности !! Цена / бюджет !! Расчётный возврат !! Звание для заказа
+|-
+| 1 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/S105/S105_FIA.et|Машина S105}} || Невооружённая легковая машина. || 75 || 53 ||
+|-
+| 2 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_FIA_uncovered.et|Внедорожник УАЗ-469 — открытый верх}} || Невооружённый внедорожник с открытым пассажирским отделением. || 125 || 88 ||
+|-
+| 3 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_FIA.et|Внедорожник УАЗ-469}} || Крытый невооружённый внедорожник. || 150 || 105 ||
+|-
+| 4 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM_FIA.et|Внедорожник УАЗ-469 – ПКМ}} || Внедорожник с установленным ПКМ. || 280 || 196 ||
+|-
+| 5 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_UK59_FIA.et|Внедорожник УАЗ-469 – UK-59}} || Внедорожник с установленным UK-59. || 250 || 175 ||
+|-
+| 6 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/S1203/S1203_transport_FIA.et|Микроавтобус S1203}} || Невооружённый пассажирский микроавтобус. || 100 || 70 ||
+|-
+| 7 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/S1203/S1203_cargo_FIA.et|Грузовик S1203}} || Грузовой вариант с большим хранилищем припасов, чем у микроавтобуса. || 90 || 63 ||
+|-
+| 8 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_ambulance_FIA.et|Полевой госпиталь УАЗ-452А}} || Медицинский фургон с функциями лечения здоровья и восполнения крови. || 185 || 130 ||
+|-
+| 9 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo_FIA.et|Грузовой фургон УАЗ-452}} || Грузовой фургон с большим хранилищем припасов, чем у пассажирского варианта. || 200 || 140 ||
+|-
+| 10 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_FIA.et|Транспортный фургон УАЗ-452}} || Невооружённый пассажирский фургон. || 200 || 140 ||
+|}
+
+=== Другие записи каталога ===
+
+Для этих записей малого пункта недостаточно. Цены и звания ниже — параметры каталога; фактическое предложение грузовиков и бронетехники в выбранной миссии нужно проверить.
+
+{| class="wikitable"
+! № !! Машина !! Особенности !! Цена / бюджет !! Расчётный возврат !! Звание для заказа
+|-
+| 11 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_transport.et|Грузовик Урал-4320}} || Открытый грузовик для перевозки бойцов и припасов. || 200 || 140 ||
+|-
+| 12 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_transport_covered.et|Грузовик Урал-4320 (брезент)}} || Транспортный грузовик с тентом. || 200 || 140 ||
+|-
+| 13 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_tanker.et|Грузовик-топливозаправщик Урал-4320}} || Передвижная поддержка заправки техники. || 160 || 112 ||
+|-
+| 14 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_command.et|Командный грузовик Урал-4320}} || Радиооборудование и арсенал; не становится автоматически мобильной точкой возрождения. || 420 || 294 || Partisan (550 XP) и выше
+|-
+| 15 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_Arsenal_FIA.et|Арсенальный грузовик Урал-4320}} || Передвижной арсенал и поддержка пополнения боеприпасов. || 380 || 266 || Partisan (550 XP) и выше
+|-
+| 16 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ammo_FIA.et|Грузовик с боеприпасами Урал-4320}} || Запись каталога без данных для заказа; 380 — заданный бюджет, а не подтверждённое предложение покупки. || 380 ||  || Не является записью заказа
+|-
+| 17 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_repair_FIA.et|Передвижная мастерская Урал-4320}} || Передвижная ремонтная поддержка; обычные требования инструментов и припасов сохраняются. || 125 || 88 ||
+|-
+| 18 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_engineer_FIA.et|Строительный грузовик Урал-4320}} || Передвижной строительный провайдер; не даёт FIA права основывать новые базы. || 260 || 182 ||
+|-
+| 19 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/BTR70/BTR70_FIA.et|Бронетранспортер БТР-70}} || Вооружённый плавающий БТР. Доступность требует проверки из-за старой записи отключения. || 850 ||  || Partisan (550 XP) и выше
+|-
+| 20 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/BRDM2/BRDM2_FIA.et|Разведывательная машина БРДМ-2}} || Вооружённая плавающая разведывательная машина. || 725 || 508 || Partisan (550 XP) и выше
+|}
+
+'''Ammo Truck''' не имеет данных для обычного заказа. У '''BTR-70''' в наследуемой конфигурации есть старая запись отключения наряду с записью в новом списке: пока не проверен итоговый каталог в игре, его цену 850 нельзя считать подтверждённым предложением покупки.<ref name="filter" /><ref name="override">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|Legacy disabled entries in the effective FIA catalogue}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/EntityCatalog/SCR_EntityCatalogMultiList.c#L36-L64|Multi-list initialisation}}. The BTR-70 entry ID is {5C54F92F54200650}; runtime availability remains unverified.</ref>
+
+'''Command Truck''' содержит радиооборудование и арсенал, но наличие машины само по себе не включает возрождение на ней: в проверенной стандартной HQC-конфигурации спавн на радиомашинах выключен по умолчанию.<ref name="radio">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_PlayerSpawnPointManagerComponent.c#L18-L19|Radio-vehicle spawning defaults to disabled}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|HQC game mode}}, 1.9.0.42.</ref>
+
+=== Списание и возврат припасов ===
+
+Продажа машины здесь — действие '''«Списать» (Decommission)''' у подходящего сервиса, а не продажа вещи в арсенале. Подведите машину к пригодному пункту и проверьте показанную сумму. Перед подтверждением высадите людей и заберите ценные вещи: машина удаляется. Занятые или заблокированные места блокируют действие; у базы также проверяется дружественность игрока.<ref name="decommission">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L55-L90|Server checks and vehicle deletion}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L200-L260|Displayed refund and action conditions}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L306-L340|Selecting a nearby service}}.</ref>
+
+После льготного периода возврат складывается из стоимости машины с множителем сервиса и поправкой на повреждения, а также оставшихся в её ресурсном контейнере припасов. Топливо и произвольные вещи в инвентаре не приравнены в этом расчёте к припасам. Цена списания берётся через каталог исходной фракции машины; коэффициент продажи чужого снаряжения в тайник здесь не применяется.<ref name="refund" /><ref name="refund-cost">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L370-L448|Vehicle catalogue and budget lookup}}.</ref>
+
+{{Feature|important|2=Не рассчитывайте на полный возврат сразу после покупки. В проверенных FIA-пресетах льготный период ограничен '''60 секундами и зоной 250 м''', но его ветка расчёта использует множитель генератора '''0,333'''. Например, для пустой S105 ценой 75 получается 25 вместо расчётных 53 после периода при исправной машине. Это результат проверки конфигурации и кода, ещё не подтверждённый игровой операцией; сверяйте сумму действия и реально полученные припасы.<ref name="services" /><ref name="refund" /><ref name="grace">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Spawner/CatalogSpawner/SCR_CatalogEntitySpawnerComponent.c#L1365-L1405|Grace-period expiry}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Generator/SCR_ResourceGenerator.c#L245-L266|Resource generation request}}.</ref>}}
+
+=== Ограничения и непроверенные случаи ===
+
+Доступность сервисов по картам, BTR-70, фактическое списание/возврат, вместимость, начальные припасы, вооружение и боекомплект машин требуют проверки в игре. Медицинская, ремонтная и строительная службы описывают назначение установленных компонентов, а не обещание бесплатного обслуживания или самостоятельной работы ботов. Сравнение Legacy пока не закончено.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

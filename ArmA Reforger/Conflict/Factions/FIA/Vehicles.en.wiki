@@ -1,0 +1,116 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
+
+'''FIA vehicles''' in standard '''Conflict HQC, Arma Reforger 1.9.0.42'''. Catalogue entries, prices and requirements were checked against scripts and inherited prefabs; service placement and actual transactions still need in-game verification. Scenario settings, server settings and mods can change the result.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Getting vehicles|Getting vehicles}}
+** {{Link|#Cars at the small service point|Cars at the small service point}}
+** {{Link|#Other catalogue entries|Other catalogue entries}}
+** {{Link|#Decommissioning and supply refunds|Decommissioning and supply refunds}}
+** {{Link|#Limitations and unverified cases|Limitations and unverified cases}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Getting vehicles ===
+
+The FIA catalogue contains '''20 ground-vehicle models''' and no helicopter entries. A catalogue entry does not mean that every service point offers it.<ref name="catalogue">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|Effective campaign faction catalogue}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/EntityCatalog/FIA/Vehicles_EntityCatalog_FIA.conf|FIA vehicle catalogue}}, 1.9.0.42. Vehicle-name links open inherited prefabs in Arma Reforger Tools.</ref>
+
+* '''Request from a suitable friendly vehicle service.''' Supplies, a suitable free spawn slot and the required rank are needed; the service's other checks still apply. Its filter determines which catalogue entries it offers.<ref name="filter">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Spawner/CatalogSpawner/SCR_CatalogEntitySpawnerComponent.c#L365-L401|Faction catalogue, required spawner data and label filtering}}.</ref>
+* '''Find scenario-spawned vehicles.''' FIA ambient spawners select from the catalogue using filters and weights. Locations, models and respawning depend on the mission; a guaranteed truck at every weapon cache has not been established.<ref name="ambient">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Systems/AmbientVehicles/AmbientVehicleSpawnpoint_FIA.et|FIA ambient spawn point}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Locations/SCR_AmbientVehicleSpawnPointComponent.c#L405-L468|Catalogue filtering and weighted selection}}.</ref>
+* '''Use a captured or abandoned vehicle.''' This is separate from requesting a vehicle from the FIA catalogue; access, locks and server rules still apply.
+
+The buildable {{Link|Arma Reforger:Conflict/Factions/FIA/Construction#Services and logistics|Light Vehicle Maintenance Point}} costs '''450 supplies''' and contains the small FIA service, which filters for cars. A separate FIA service preset permits trucks and APCs, but its placement in individual HQC missions has not yet been verified; it is not presented here as a buildable heavy vehicle depot.<ref name="services">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Compositions/Slotted/SlotFlatSmall/VehicleMaintenance_S_FIA_01.et|Buildable FIA light maintenance point}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Compositions/FIA/VehicleService_FIA_Small.et|Car service preset}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Compositions/FIA/VehicleService_FIA.et|Truck/APC service preset}}, 1.9.0.42.</ref>
+
+All amounts below are '''supplies'''. A blank rank cell means the standard '''Volunteer''' minimum; '''Partisan''' requires '''550 XP'''. These are request requirements, not an established restriction on driving a found vehicle. The checked Arland, Everon and Kolguyev HQC mission headers do not disable vehicle-rank checks.<ref name="rank">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/EntityCatalog/EntityCatalogEntryData/SCR_EntityCatalogSpawnerData.c#L203-L320|Supply and minimum-rank budgets}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Spawner/CatalogSpawner/SCR_CatalogEntitySpawnerComponent.c#L336-L361|Request rank check}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Mission/SCR_MissionHeaderCampaign.c#L21-L22|Mission rank-check setting}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Ranks/FIAMilitaryRanks.conf|FIA ranks}}, 1.9.0.42.</ref>
+
+'''Reference refund''' assumes an undamaged vehicle with no stored supplies, '''after the grace period''', using the checked FIA service settings. It is 70% of the price, rounded upwards; the actual amount depends on decommissioning conditions. A blank refund cell means an unverified case, not zero.<ref name="refund">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L94-L197|Stored supplies, damage and refund calculation}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Helpers/SCR_ResourceSystemHelper.c#L250-L252|Rounding upwards}}.</ref>
+
+=== Cars at the small service point ===
+
+These ten models match the small FIA service filter. Numbering groups related types and does not reproduce live menu order.
+
+{| class="wikitable"
+! No. !! Vehicle !! Features !! Cost / budget !! Reference refund !! Required request rank
+|-
+| 1 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/S105/S105_FIA.et|S105 Car}} || Unarmed passenger car. || 75 || 53 ||
+|-
+| 2 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_FIA_uncovered.et|UAZ-469 Off-road - Open Top}} || Unarmed off-road vehicle with an open passenger compartment. || 125 || 88 ||
+|-
+| 3 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_FIA.et|UAZ-469 Off-road}} || Covered unarmed off-road vehicle. || 150 || 105 ||
+|-
+| 4 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM_FIA.et|UAZ-469 Off-road - PKM}} || Off-road vehicle with a mounted PKM. || 280 || 196 ||
+|-
+| 5 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_UK59_FIA.et|UAZ-469 Off-road - UK-59}} || Off-road vehicle with a mounted UK-59. || 250 || 175 ||
+|-
+| 6 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/S1203/S1203_transport_FIA.et|S1203 Minibus}} || Unarmed passenger minibus. || 100 || 70 ||
+|-
+| 7 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/S1203/S1203_cargo_FIA.et|S1203 Cargo}} || Cargo variant, configured for more supply storage than the minibus. || 90 || 63 ||
+|-
+| 8 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_ambulance_FIA.et|UAZ-452A Ambulance}} || Medical-support van with health/blood treatment functionality. || 185 || 130 ||
+|-
+| 9 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo_FIA.et|UAZ-452 Cargo Van}} || Cargo van, configured for more supply storage than the passenger variant. || 200 || 140 ||
+|-
+| 10 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_FIA.et|UAZ-452 Transport Van}} || Unarmed passenger van. || 200 || 140 ||
+|}
+
+=== Other catalogue entries ===
+
+The small service does not offer these entries. Prices and ranks below are catalogue settings; actual truck/APC availability in the selected mission needs verification.
+
+{| class="wikitable"
+! No. !! Vehicle !! Features !! Cost / budget !! Reference refund !! Required request rank
+|-
+| 11 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_transport.et|Ural-4320 Transport Truck}} || Open transport truck for personnel and supplies. || 200 || 140 ||
+|-
+| 12 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_transport_covered.et|Ural-4320 Transport Truck - Canopy}} || Transport truck with a canopy. || 200 || 140 ||
+|-
+| 13 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_tanker.et|Ural-4320 Fuel Truck}} || Mobile vehicle-refuelling support. || 160 || 112 ||
+|-
+| 14 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_FIA_command.et|Ural-4320 Command Truck}} || Radio and arsenal equipment; not automatically a mobile respawn point. || 420 || 294 || Partisan (550 XP) and above
+|-
+| 15 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_Arsenal_FIA.et|Ural-4320 Arsenal Truck}} || Mobile arsenal and resupply support. || 380 || 266 || Partisan (550 XP) and above
+|-
+| 16 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ammo_FIA.et|Ural-4320 Ammo Truck}} || Catalogue entry without request-spawner data; 380 is its configured budget, not a confirmed purchase offer. || 380 ||  || Not a request entry
+|-
+| 17 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_repair_FIA.et|Ural-4320 Repair Truck}} || Mobile repair support; normal tool and supply requirements still apply. || 125 || 88 ||
+|-
+| 18 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_engineer_FIA.et|Ural-4320 Construction Truck}} || Mobile building provider; does not grant FIA permission to establish new bases. || 260 || 182 ||
+|-
+| 19 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/BTR70/BTR70_FIA.et|BTR-70 Armored Personnel Carrier}} || Armed amphibious APC. Availability needs checking because of a legacy disabled-entry override. || 850 ||  || Partisan (550 XP) and above
+|-
+| 20 || {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Vehicles/Wheeled/BRDM2/BRDM2_FIA.et|BRDM-2 Reconnaissance Vehicle}} || Armed amphibious reconnaissance vehicle. || 725 || 508 || Partisan (550 XP) and above
+|}
+
+The '''Ammo Truck''' lacks ordinary request-spawner data. The '''BTR-70''' has a legacy disabled-entry override alongside its entry in the newer list: until the runtime catalogue is checked, its 850 budget must not be treated as a confirmed purchase offer.<ref name="filter" /><ref name="override">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|Legacy disabled entries in the effective FIA catalogue}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/EntityCatalog/SCR_EntityCatalogMultiList.c#L36-L64|Multi-list initialisation}}. The BTR-70 entry ID is {5C54F92F54200650}; runtime availability remains unverified.</ref>
+
+The '''Command Truck''' has radio and arsenal equipment, but owning one does not automatically enable respawning there: radio-vehicle spawning defaults to disabled in the checked standard HQC configuration.<ref name="radio">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_PlayerSpawnPointManagerComponent.c#L18-L19|Radio-vehicle spawning defaults to disabled}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|HQC game mode}}, 1.9.0.42.</ref>
+
+=== Decommissioning and supply refunds ===
+
+Vehicle selling here uses the '''Decommission''' action at a suitable service, rather than selling an item to an arsenal. Bring the vehicle within reach of an eligible point and check the displayed return. Disembark occupants and remove valuables before confirming: the vehicle is deleted. Occupied or locked compartments block the action; the user's friendliness to the surrounding base is also checked.<ref name="decommission">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L55-L90|Server checks and vehicle deletion}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L200-L260|Displayed refund and action conditions}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L306-L340|Selecting a nearby service}}.</ref>
+
+After the grace period, the return combines the vehicle's catalogue cost, the service multiplier and a damage adjustment, plus supplies remaining in its resource storage. Fuel and arbitrary inventory items are not treated as stored supplies by this calculation. Vehicle cost is looked up through its default affiliated faction's catalogue; the cache multiplier for selling foreign equipment is not used here.<ref name="refund" /><ref name="refund-cost">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L370-L448|Vehicle catalogue and budget lookup}}.</ref>
+
+{{Feature|important|2=Do not assume an immediate full refund. In the checked FIA presets, the grace period is limited to '''60 seconds and a 250 m area''', but its calculation uses the generator multiplier '''0.333'''. For example, an empty S105 priced at 75 gives a calculated 25 during grace, versus 53 afterwards if undamaged. This is a configuration-and-script finding, not yet a verified live transaction; check the action's displayed amount and the supplies actually received.<ref name="services" /><ref name="refund" /><ref name="grace">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Spawner/CatalogSpawner/SCR_CatalogEntitySpawnerComponent.c#L1365-L1405|Grace-period expiry}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Generator/SCR_ResourceGenerator.c#L245-L266|Resource generation request}}.</ref>}}
+
+=== Limitations and unverified cases ===
+
+Map-specific service availability, the BTR-70, actual purchase/refund transactions, capacities, initial supplies, vehicle weapons and ammunition still need in-game checks. Medical, repair and construction functions describe fitted service components, not free servicing or autonomous AI operation. The Legacy comparison is unfinished.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

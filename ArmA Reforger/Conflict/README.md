@@ -19,6 +19,7 @@
 - Отношения FIA и маскировка: [English](Factions/FIA/Relations-and-disguises.en.wiki), [Русский](Factions/FIA/Relations-and-disguises.ru.wiki), [Форма, штрафы и RNGD](FIA-relations.ru.md).
 - Задачи и тактика FIA: [English](Factions/FIA/Tasks-and-tactics.en.wiki), [Русский](Factions/FIA/Tasks-and-tactics.ru.wiki), [Механики, рекомендации и план проверки](FIA-tactics.ru.md).
 - Строительство FIA: [English](Factions/FIA/Construction.en.wiki), [Русский](Factions/FIA/Construction.ru.wiki), [Каталог, функции, цены и звания](FIA-construction.ru.md).
+- Техника FIA: [English](Factions/FIA/Vehicles.en.wiki), [Русский](Factions/FIA/Vehicles.ru.wiki), [Каталог, получение, цены, списание и звания](FIA-vehicles.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -314,3 +315,15 @@ Player squads теперь содержит отдельные разделы US
 | Factions | [English](Factions.en.wiki) | `Link the FIA construction catalogue` |
 | AI groups | [English](Factions/AI-groups.en.wiki) | `Distinguish FIA Living Quarters construction and AI-menu access` |
 | FIA/Tasks and tactics | [English](Factions/FIA/Tasks-and-tactics.en.wiki) | `Link FIA building costs and construction requirements` |
+
+## Техника FIA
+
+Сначала создать [Arma Reforger:Conflict/Factions/FIA/Vehicles](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Vehicles), затем добавить ссылки в актуальные исходники Factions и FIA/Construction, сохраняя правки других редакторов.
+
+Проверены 20 моделей каталога HQC 1.9.0.42, 19 записей с данными заказа, фильтры малого и отдельного truck/APC-пресета, цены и порог Partisan 550 XP. Таблицы разделены по фильтрам; наличие всех моделей в каждой миссии не обещано. Возврат дан условно для исправной пустой машины после льготного периода; множитель 0,333 во льготной ветке и старое отключение BTR требуют проверки в игре. Проверены 12 публичных скриптов; основания — в [исследовании](FIA-vehicles.ru.md), открытые тесты — в TODO и StrangerThings. Legacy остаётся TODO.
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| FIA/Vehicles | [English](Factions/FIA/Vehicles.en.wiki) | `Document FIA vehicle acquisition, costs, refunds and rank requirements` |
+| Factions | [English](Factions.en.wiki) | `Link the FIA vehicle guide` |
+| FIA/Construction | [English](Factions/FIA/Construction.en.wiki) | `Link vehicle availability and costs separately from depot construction` |
