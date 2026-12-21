@@ -7,6 +7,7 @@
 - [English — исходник статьи](Vehicle-Repair.en.wiki).
 - [Русский — перевод статьи](Vehicle-Repair.ru.wiki).
 - [История изменений](CHANGELOG.md).
+- [План дополнений, проверок и скриншотов](TODO.md).
 - [Опубликованная статья Community Wiki](https://community.bistudio.com/wiki/Arma_Reforger:Vehicle_Repair).
 - [Английская редакция, которой соответствует перевод: 379977](https://community.bistudio.com/wiki?title=Arma_Reforger:Vehicle_Repair&oldid=379977).
 

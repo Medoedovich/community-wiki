@@ -9,6 +9,7 @@
 - [English — исходник статьи](Supplies-and-Logistics.en.wiki).
 - [Русский — перевод статьи](Supplies-and-Logistics.ru.wiki).
 - [История изменений](CHANGELOG.md).
+- [План дополнений, проверок и скриншотов](TODO.md).
 - [Опубликованная статья Community Wiki](https://community.bistudio.com/wiki/Arma_Reforger:Supplies_and_Logistics).
 - [Ссылка из Conflict — Supplies](https://community.bistudio.com/wiki/Arma_Reforger:Conflict#Supplies).
 
