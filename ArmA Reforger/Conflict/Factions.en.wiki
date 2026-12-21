@@ -82,6 +82,7 @@ FIA became playable in {{Link|https://reforger.armaplatform.com/news/partisan-up
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Spawning|FIA deployment options and equipment after death}}.
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Progression|FIA XP, ranks, unlocks and faction changes}}.
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Relations and disguises|FIA relations, foreign uniforms, exile to RNGD and returning}}.
+* {{Link|Arma Reforger:Conflict/Factions/FIA/Tasks and tactics|Playing as FIA: reconnaissance, raids, scavenging, defence and AI support}}.
 
 == Comparing factions ==
 

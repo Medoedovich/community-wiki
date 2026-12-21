@@ -17,6 +17,7 @@
 - Появление FIA и снаряжение после смерти: [English](Factions/FIA/Spawning.en.wiki), [Русский](Factions/FIA/Spawning.ru.wiki), [Проверка конфигураций и оставшиеся тесты](FIA-spawning.ru.md).
 - Прогресс FIA: [English](Factions/FIA/Progression.en.wiki), [Русский](Factions/FIA/Progression.ru.wiki), [Опыт, звания и сохранение состояния](FIA-progression.ru.md).
 - Отношения FIA и маскировка: [English](Factions/FIA/Relations-and-disguises.en.wiki), [Русский](Factions/FIA/Relations-and-disguises.ru.wiki), [Форма, штрафы и RNGD](FIA-relations.ru.md).
+- Задачи и тактика FIA: [English](Factions/FIA/Tasks-and-tactics.en.wiki), [Русский](Factions/FIA/Tasks-and-tactics.ru.wiki), [Механики, рекомендации и план проверки](FIA-tactics.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -288,3 +289,14 @@ Player squads теперь содержит отдельные разделы US
 | FIA/Relations and disguises | [English](Factions/FIA/Relations-and-disguises.en.wiki) | `Document FIA relations, disguise penalties and Renegade recovery` |
 | Factions | [English](Factions.en.wiki) | `Link FIA relations and disguise guidance` |
 | FIA/Progression | [English](Factions/FIA/Progression.en.wiki) | `Clarify Renegade return threshold and link recovery guidance` |
+
+## Задачи и тактика FIA
+
+Сначала создать [Arma Reforger:Conflict/Factions/FIA/Tasks and tactics](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Tasks_and_tactics), затем добавить ссылку в актуальный исходник Factions, сохраняя правки других редакторов.
+
+Руководство охватывает разведку, рейды, сбор и продажу вещей с уже погибших, подрыв объектов, оборону и использование ИИ. Статические ограничения HQC 1.9.0.42 отделены от предлагаемых тактических решений; новые семь публичных скриптов сверены с локальными. Не подтверждено универсальное разрушение стационарных складов и обнуление всей базы. Полные операции, UI, реальные результаты и Legacy остаются проверками в игре. Основания — в [исследовании](FIA-tactics.ru.md).
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| FIA/Tasks and tactics | [English](Factions/FIA/Tasks-and-tactics.en.wiki) | `Add FIA reconnaissance, raids, scavenging, defence and AI tactics` |
+| Factions | [English](Factions.en.wiki) | `Link the FIA tasks and tactics guide` |

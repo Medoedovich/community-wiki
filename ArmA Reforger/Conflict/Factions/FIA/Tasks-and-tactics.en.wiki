@@ -1,0 +1,89 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
+
+'''FIA tasks and tactics''' describes reconnaissance, logistics raids, scavenging, demolition, defence and AI support in Conflict. The mechanical limits below were checked against scripts and inherited configurations for '''standard HQC in Arma Reforger 1.9.0.42'''. Tactical suggestions are proposed ways to use those mechanics, not tested routes or guaranteed outcomes. Complete operations and UI interactions still need an in-game check; servers and mods can change the rules.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Choosing and preparing a task|Choosing and preparing a task}}
+** {{Link|#Reconnaissance|Reconnaissance}}
+** {{Link|#Raids and logistics disruption|Raids and logistics disruption}}
+** {{Link|#Supply-store demolition|Supply-store demolition}}
+** {{Link|#Recovering and selling equipment|Recovering and selling equipment}}
+** {{Link|#Defence and building|Defence and building}}
+** {{Link|#Using AI|Using AI}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Choosing and preparing a task ===
+
+Standard FIA has '''no available faction commander, no enabled faction task system and cannot capture bases'''. The activities here are objectives chosen by players. Clearing an enemy position does not itself transfer that base to FIA.<ref name="fia-config">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|CampaignFactionManager.et}}: effective FIA commander, task and capture settings, 1.9.0.42.</ref>
+
+# Choose a concrete result: report a convoy route, recover equipment, interrupt a delivery or keep a friendly position usable. Agree when to withdraw and where to take recovered items.
+# Form a {{Link|Arma Reforger:Conflict/Factions/Player squads#FIA|player group}} and divide observation, fighting, transport and recovery work among its members. These are practical assignments, not FIA specialist loadouts.
+# Obtain a usable weapon, compatible ammunition and medical supplies from a {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|cache}} or recovered equipment. Check rank requirements: RPG-7, its PG-7VM rounds and the FIA mines require '''Partisan, 550 XP'''. The checked catalogue also includes RPG-75, a 400g TNT Demolition Block and a KPM-3U1 Detonator without a higher-than-Volunteer purchase-rank requirement.<ref name="equipment">CampaignFactionManager.et: effective FIA inventory catalogue, including inherited {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/EntityCatalog/FIA/InventoryItems_EntityCatalog_FIA.conf|FIA inventory entries}}, 1.9.0.42. See {{Link|Arma Reforger:Conflict/Factions/FIA/Progression#Ranks and unlocks|FIA ranks and unlocks}} for the rank scale.</ref> Availability still depends on supplies, allocation and inventory space.
+# Plan a return point. If using a {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|hideout}}, account for its purchase, group access and respawn supplies separately from the cache's stock. Protect the Shopping List and avoid leading a pursuer to the cache or tent.
+
+=== Reconnaissance ===
+
+Observe enemy movement, logistics traffic, occupied positions and usable approaches before committing equipment. A useful report contains a map grid, time, faction, approximate strength and direction of travel. Separate an observation from a guess: a truck passing once does not establish a regular supply route.
+
+Share the report with FIA teammates, then decide whether observation alone achieved the task. Repeatedly firing from the observation point or placing the group's tent beside it can expose both the observer and the return point. For concealment, also read {{Link|Arma Reforger:Conflict/Factions/FIA/Relations and disguises|relations and disguises}}: foreign clothing does not enable friendly AI recognition in standard HQC.
+
+=== Raids and logistics disruption ===
+
+Suggested targets include enemy supply vehicles, isolated equipment and positions supporting repeated deliveries. Choose between recovering a useful vehicle or its cargo and damaging it; destruction can remove the opportunity to recover it. Check the interactions actually available before planning to take enemy supplies.
+
+After the action, reassess and relocate rather than automatically fighting every reinforcement. Judge the result by the delivery interrupted, equipment recovered or time gained for another group. These are player objectives, not a promise of an extra sabotage-task reward. For qualifying kill, vehicle and delivery XP, see {{Link|Arma Reforger:Conflict/Factions/FIA/Progression#Earning XP|FIA progression}}.
+
+A vehicle's supply-fire handler can '''consume carried supplies while it burns'''. The ordinary load/unload actions are unavailable once the vehicle is destroyed. Neither fact proves that every destroyed truck loses all cargo or that nothing can be salvaged.<ref name="cargo">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Damage/SCR_VehicleDamageManagerComponent.c#L2050-L2131|Burning supplies and resource consumption}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/UserActions/SCR_ResourceContainerVehicleLoadAction.c#L95-L119|Destroyed-vehicle loading check}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/UserActions/SCR_ResourceContainerVehicleUnloadAction.c#L91-L115|Destroyed-vehicle unloading check}}.</ref>
+
+=== Supply-store demolition ===
+
+Distinguish a '''FIA weapon cache''', a '''resource storage object''' and surrounding props or buildings. Their appearance alone does not establish what is destructible or which supply stock an explosion affects.
+
+{{Feature|important|2=Do not assume that blowing up boxes empties an entire base. The checked supply-stack and shipping-container prefabs have their multiphase destruction component disabled. Scenario overrides and the particular placed object still need checking; a universal “destroy any depot” tactic is not established by this audit.<ref name="storage">Inherited 1.9.0.42 configurations: {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/SupplyBox/SupplyStack/SupplyStack_01/SupplyStack_01_V1_storage.et|SupplyStack_01_V1_storage.et}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/SupplyBox/SupplyShippingContainers/SupplyShippingContainers_01/SupplyShippingContainers_01_10ft.et|SupplyShippingContainers_01_10ft.et}} and their storage compositions. This is a prefab check, not a live destruction test.</ref>}}
+
+For a demolition attempt, first identify the enemy object and a confirmed destructible target. Use the game's placement and arming controls for the equipment carried. Keep teammates informed of in-game mines and charges, and preserve the group's withdrawal route. Verify the result through the target's state and, where accessible, its supply readout; smoke, damaged scenery or an explosion alone does not confirm resource loss.
+
+=== Recovering and selling equipment ===
+
+# After checking the area, recover useful equipment from '''already fallen''' FIA or enemy soldiers. Dead-character inventory access is not restricted to the original owner or faction.<ref name="loot">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Inventory/SCR_InventoryStorageManagerComponent.c#L555-L563|Dead-character inventory access}}.</ref>
+# Keep the weapons, compatible magazines, medical supplies and other items needed for the current task. Coordinate recovery with teammates; bodies can be looted by others or cleaned up. See {{Link|Arma Reforger:Conflict/Factions/FIA/Spawning#Equipment after death|equipment after death}}.
+# Take surplus items to a FIA cache, inspect the displayed '''Sell''' refund and available supply capacity, then sell accepted items. Move the Shopping List out of any bag or clothing being sold if it blocks the action.
+# Check the resulting supplies and use them for equipment or resupply. Standard HQC applies a '''0.4 multiplier to the configured refund''' of another faction's items, not a universal 40% of purchase price. Details are in {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches#Selling equipment|selling equipment}}.
+
+{{Feature|important|2=Recover gear from casualties; do not kill friendly soldiers to produce sale items. Qualifying friendly kills, including friendly AI, are penalised and can cause exile to RNGD. See {{Link|Arma Reforger:Conflict/Factions/FIA/Relations and disguises#Penalties and exile|penalties and exile}}.}}
+
+Selling gear returns supplies; no separate sale-XP reward was found in the inspected refund path. Sale proceeds at a cache do not automatically replenish the hideout's separate supply container.
+
+=== Defence and building ===
+
+Choose what the group is protecting: a usable FIA position, a supply route, equipment recovery or its hideout. Before expanding fortifications, preserve an approach for friendly transport, a way out and resources for the intended service. An elaborate position with no supplies or accessible spawn point may not support the next deployment.
+
+Use the available friendly building provider and check its menu, rank, supply and budget requirements. FIA cannot recapture an army-held base merely by clearing it or placing structures nearby. For AI creation through FIA Living Quarters, the provider's internal rank requirement is first met at '''Captain, 1100 XP'''; creating the group and recruiting its individual soldiers are separate actions. See {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|FIA AI groups}}.
+
+Keep the tent away from the position most likely to draw enemy attention. Its placement checks do not guarantee safety, and its normal respawn access is limited to the deploying group. Follow {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|hideout deployment and resupply rules}} rather than treating it as a faction-wide base.
+
+=== Using AI ===
+
+* Choose from the '''five building-enabled FIA group templates''' when the provider permits creation. Machine Gun, Anti-Tank and Sharpshooter teams offer different configured weapons; use {{Link|Arma Reforger:Conflict/Factions/AI groups#Building catalogue groups|the catalogue}} to choose support for the task. Other catalogue templates are not automatically purchases available in this menu.
+* Only the current player-group leader can recruit eligible soldiers. The standard limit is '''four recruited AI per player group''', so the five-person Fire Team cannot all be recruited into one player group. See {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}} for the procedure.
+* Use available commands such as '''Move''', '''Defend''' and '''Follow me''' to assign support. Before a concealed approach, consider '''Hold fire''' and observe the group's response instead of assuming every follower will remain unseen. The configured commands also include '''Return fire''' and '''Fire at will'''.<ref name="commands">{{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Commanding/Commands.conf|Standard commands}}, inherited by HQC, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Commanding/Commands/SCR_WaypointGroupCommand.c#L30-L58|Waypoint command execution}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Commanding/Commands/SCR_SetCombatModeGroupCommand.c#L3-L39|Combat-mode commands}}.</ref>
+* Recruited soldiers are absent from the normal squad player list and individual squad-member map markers. Check recruitment and response directly. Equipped launchers, medical items or tools do not by themselves establish that a bot can autonomously complete every specialist task.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]
