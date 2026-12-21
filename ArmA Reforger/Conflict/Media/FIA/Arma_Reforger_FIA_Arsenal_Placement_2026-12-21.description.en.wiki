@@ -1,0 +1,5 @@
+Placement preview for an Ammunition Supply Point near the wooded edge of the Northern Crossroad / Point Sokol base. The Building interface and its white area boundary are visible.
+
+Captured in an Arma Reforger Tools play session; visible game version: '''1.9.0.42 (Steam)'''. Capture date from the supplied filename: '''21 December 2026'''. Screenshot supplied by Medoedovich. Game content: Bohemia Interactive.
+
+The exact scenario, terrain and session settings have not been independently recorded. This image documents the visible interface and scene; it is not evidence of a complete base-capture/purchase or supply-delivery test.

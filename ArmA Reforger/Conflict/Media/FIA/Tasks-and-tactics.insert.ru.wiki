@@ -1,0 +1,4 @@
+<gallery mode="packed" heights="240">
+File:Arma_Reforger_FIA_Arsenal_Placement_2026-12-21.png|Предпросмотр размещения пункта боепитания у лесной окраины базы (Arma Reforger Tools 1.9.0.42).
+File:Arma_Reforger_FIA_Arsenal_Wooded_Edge_2026-12-21.png|Пункт боепитания среди деревьев рядом с видимой границей зоны строительства (Arma Reforger Tools 1.9.0.42).
+</gallery>

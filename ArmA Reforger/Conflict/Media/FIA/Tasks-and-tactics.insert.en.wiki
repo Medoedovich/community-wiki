@@ -1,0 +1,4 @@
+<gallery mode="packed" heights="240">
+File:Arma_Reforger_FIA_Arsenal_Placement_2026-12-21.png|Ammunition Supply Point placement preview near a wooded base edge (Arma Reforger Tools 1.9.0.42).
+File:Arma_Reforger_FIA_Arsenal_Wooded_Edge_2026-12-21.png|Ammunition Supply Point among trees beside the visible building-area boundary (Arma Reforger Tools 1.9.0.42).
+</gallery>

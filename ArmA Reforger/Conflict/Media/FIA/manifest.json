@@ -1,0 +1,36 @@
+{
+  "wikiUploadStatus": "pending",
+  "originalImagesUnchanged": true,
+  "files": [
+    {
+      "original": "Arma Reforger Tools_2026.12.21-15.09.png",
+      "name": "Arma_Reforger_FIA_Arsenal_Placement_2026-12-21.png",
+      "summary": "Upload a wooded-edge ammunition supply point placement screenshot",
+      "description": "Placement preview for an Ammunition Supply Point near the wooded edge of the Northern Crossroad / Point Sokol base. The Building interface and its white area boundary are visible.",
+      "bytes": 9634895,
+      "width": 3440,
+      "height": 1440,
+      "sha256": "c54583dda25de2da838cc402434ca9669c687dec86f03a6e33c8b7e0fcd37def"
+    },
+    {
+      "original": "Arma Reforger Tools_2026.12.21-15.09_1.png",
+      "name": "Arma_Reforger_FIA_Arsenal_Wooded_Edge_2026-12-21.png",
+      "summary": "Upload a screenshot of an ammunition supply point among trees",
+      "description": "An Ammunition Supply Point among trees beside the visible Building-area boundary at Northern Crossroad / Point Sokol. The building catalogue and base supply panel remain visible.",
+      "bytes": 10463426,
+      "width": 3440,
+      "height": 1440,
+      "sha256": "176a4800ad184f008f5a081240683562e5e43d9e01d8334a52d3fb47cf9cf49d"
+    },
+    {
+      "original": "Arma Reforger Tools_2026.12.21-15.08.png",
+      "name": "Arma_Reforger_FIA_Selection_Warning_2026-12-21.png",
+      "summary": "Upload the FIA selection warning screenshot",
+      "description": "The FIA selection confirmation in Deployment Setup. The warning describes FIA as being for prepared players and states that faction changes will not be available during the match.",
+      "bytes": 258383,
+      "width": 3440,
+      "height": 1440,
+      "sha256": "da8534e2a4ad16b14b99fe1d9a622b96f26604ab13f6f1c15672db401a1d43ae"
+    }
+  ]
+}

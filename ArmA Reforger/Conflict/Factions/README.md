@@ -36,3 +36,5 @@
 | Техника | [English](FIA/Vehicles.en.wiki) | [Русский](FIA/Vehicles.ru.wiki) | [Страница](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Vehicles) |
 
 Общие для фракций отряды игроков и группы ИИ описаны в общих статьях. Прежние обзоры фракций и отдельные страницы их AI groups сохранены в виде [перенаправлений](../Redirects/README.md).
+
+Скриншоты: [три кадра FIA, описания и вставки для загрузки](../Media/FIA/README.md). Публикация изображений в Community Wiki пока ожидается.

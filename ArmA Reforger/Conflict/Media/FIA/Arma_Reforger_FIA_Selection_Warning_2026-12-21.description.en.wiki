@@ -1,0 +1,5 @@
+The FIA selection confirmation in Deployment Setup. The warning describes FIA as being for prepared players and states that faction changes will not be available during the match.
+
+Captured in an Arma Reforger Tools play session; visible game version: '''1.9.0.42 (Steam)'''. Capture date from the supplied filename: '''21 December 2026'''. Screenshot supplied by Medoedovich. Game content: Bohemia Interactive.
+
+The exact scenario, terrain and session settings have not been independently recorded. This image documents the visible interface and scene; it is not evidence of a complete base-capture/purchase or supply-delivery test.
