@@ -1,5 +1,10 @@
 # TODO: Supplies and Logistics
 
+## Оглавление
+
+- [Запланировано](#запланировано)
+- [Выполнено](#выполнено)
+
 [← Общее TODO](../TODO.md) · [Руководство](README.md) · [План Conflict](../Conflict/TODO.md)
 
 ## Запланировано
