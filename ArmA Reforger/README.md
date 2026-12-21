@@ -18,6 +18,7 @@
 | Conflict: FIA progression (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Progression.en.wiki), [Русский](Conflict/Factions/FIA/Progression.ru.wiki), [Проверка](Conflict/FIA-progression.ru.md) |
 | Conflict: FIA relations and disguises (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Relations-and-disguises.en.wiki), [Русский](Conflict/Factions/FIA/Relations-and-disguises.ru.wiki), [Проверка](Conflict/FIA-relations.ru.md) |
 | Conflict: FIA tasks and tactics (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Tasks-and-tactics.en.wiki), [Русский](Conflict/Factions/FIA/Tasks-and-tactics.ru.wiki), [Проверка](Conflict/FIA-tactics.ru.md) |
+| Conflict: FIA construction (WIP) | [Описание](Conflict/README.md), [English](Conflict/Factions/FIA/Construction.en.wiki), [Русский](Conflict/Factions/FIA/Construction.ru.wiki), [Проверка](Conflict/FIA-construction.ru.md) |
 | Supplies and Logistics | [Описание и релизы](Supplies-and-Logistics/README.md), [English](Supplies-and-Logistics/Supplies-and-Logistics.en.wiki), [Русский](Supplies-and-Logistics/Supplies-and-Logistics.ru.wiki) |
 | Vehicle Repair | [Описание и версии](Vehicle-Repair/README.md), [English](Vehicle-Repair/Vehicle-Repair.en.wiki), [Русский](Vehicle-Repair/Vehicle-Repair.ru.wiki) |
 

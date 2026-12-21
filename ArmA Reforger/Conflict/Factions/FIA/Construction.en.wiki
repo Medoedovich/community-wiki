@@ -1,0 +1,152 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA in Conflict}}
+
+'''FIA construction''' lists buildable services, defensive positions, obstacles and utilities in Conflict. The tables describe the '''standard HQC configuration in Arma Reforger 1.9.0.42''', checked against scripts and inherited prefabs. Full menu, placement and service-operation tests remain pending; scenario settings and mods can change availability and costs.
+
+{{TOC|subtoc
+|title= Contents
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Reading the catalogue|Reading the catalogue}}
+** {{Link|#Services and logistics|Services and logistics}}
+** {{Link|#Defensive positions and weapons|Defensive positions and weapons}}
+** {{Link|#Obstacles, cover and utilities|Obstacles, cover and utilities}}
+** {{Link|#Other structures and deployables|Other structures and deployables}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#References|References}}
+}}
+
+== HQC ==
+
+=== Reading the catalogue ===
+
+The HQC composition registry contains '''39 entries carrying the FIA faction label'''. This includes shared Soviet-pattern fortifications as well as FIA-specific structures. A USSR filename or preview faction does not exclude an entry that also carries the FIA label.<ref name="registry">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|HQC game mode}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Editor/PlaceableEntities/Compositions/Compositions_FreeRoamBuilding_HQC.conf|HQC composition registry}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Containers/PlaceableEntities/SCR_PlaceableEntitiesGameModeRegistry.c#L4-L22|Using the game-mode registry}}.</ref>
+
+The list is a catalogue, not a promise that every provider displays every entry. The provider's faction, available tabs and traits determine what appears; supplies, object budgets, placement conditions and rank checks can block construction.<ref name="filter">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingEditorComponent.c#L199-L205|Faction-label filtering}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingEditorComponent.c#L266-L282|Provider faction}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingEditorComponent.c#L339-L355|Provider tabs and traits}}.</ref>
+
+'''Supply cost''' is the configured construction price. Items, vehicles and AI subsequently requested from a service have separate costs. Constructing a storage service is not the same as receiving its capacity as free supplies.<ref name="cost">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Building/SCR_CampaignBuildingCompositionComponent.c#L292-L305|Composition supply cost}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignBuildingManagerComponent.c#L233-L314|Provider resource consumption and refunds}}.</ref>
+
+A '''blank rank cell''' means that the entry has no additional construction-rank budget. Access to the provider is still required. '''Partisan''' is 550 XP; '''Captain''' is 1100 XP. Internal Sergeant and Lieutenant requirements are first met by FIA Captain because FIA has no ranks between Partisan and Captain. Rank restrictions here assume the standard enabled XP system.<ref name="rank">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingBudgetEditorComponent.c#L151-L178|Maximum rank budget}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingBudgetEditorComponent.c#L254-L274|Current rank budget}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_BudgetEditorComponent.c#L164-L188|Placement budget comparison}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Building/SCR_CampaignBuildingRankBudgetToEvaluateData.c#L3-L11|Rank checks depend on the XP system}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Ranks/FIAMilitaryRanks.conf|FIA rank scale}}, 1.9.0.42.</ref>
+
+Names follow the game; parenthesised layout/weapon descriptions distinguish entries with identical names. Numbering groups related entries and does not claim to reproduce live menu order.
+
+{{Feature|important|2=Living Quarters costs '''275 supplies''' and can be constructed at '''Partisan (550 XP)'''. Entering its AI building menu has a separate '''Captain (1100 XP)''' requirement. Constructing the service, opening that menu and recruiting an existing soldier are separate actions.<ref name="provider">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80|Separate provider access-rank check}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_FIA_01.et|FIA Living Quarters provider}}, 1.9.0.42.</ref>}}
+
+=== Services and logistics ===
+
+{| class="wikitable"
+! No. !! Structure !! Function !! Supply cost !! Required construction rank
+|-
+| 1 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_Antenna_S_FIA_01.et|Radio Relay Station}} || Radio relay service for base radio coverage. || 275 ||
+|-
+| 2 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_AmmoStorage_S_FIA_01.et|Ammunition Supply Point}} || FIA equipment and ammunition arsenal; purchases and resupply use their own checks and costs. || 325 || Partisan (550 XP) and above
+|-
+| 3 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_VehicleMaintenance_S_FIA_01.et|Light Vehicle Maintenance Point}} || Requests eligible light vehicles; provides repair and vehicle-ammunition support. || 450 ||
+|-
+| 4 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_FuelStorage_S_FIA_01.et|Fuel Supply Point}} || Vehicle refuelling service. || 50 ||
+|-
+| 5 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_LivingArea_S_FIA_01.et|Living Quarters}} || Creates and manages eligible AI groups. Entering its AI building menu requires Captain (1100 XP), separately from the construction rank. || 275 || Partisan (550 XP) and above
+|-
+| 6 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatMedium/E_FieldHospital_M_FIA_01.et|Field Hospital}} || Medical treatment, including health/blood support, and medical supplies. || 300 || Partisan (550 XP) and above
+|-
+| 7 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_PlayerHub_S_FIA_01.et|Encampment}} || FIA respawn point and arsenal facilities. Normal spawn availability and supply checks still apply. || 325 || Captain (1100 XP) and above
+|-
+| 8 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_FIA_03_Empty.et|Supply Depot}} || Stores delivered supplies. This is the empty buildable supply-depot variant, not a Shopping List weapon cache. || 175 ||
+|}
+
+Services must be completed and usable, and may need their own or accessible nearby supplies. For AI purchase and recruitment, see {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|FIA AI groups}} and {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}.
+
+=== Defensive positions and weapons ===
+
+{| class="wikitable"
+! No. !! Structure !! Function !! Supply cost !! Required construction rank
+|-
+| 9 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_FIA_01.et|Defensive Position (FIA layout)}} || Prepared infantry cover. || 125 ||
+|-
+| 10 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_USSR_01.et|Defensive Position (shared 01)}} || Prepared infantry cover; shared layout 01. || 100 ||
+|-
+| 11 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_USSR_02.et|Defensive Position (shared 02)}} || Prepared infantry cover; shared layout 02. || 140 ||
+|-
+| 12 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_USSR_03.et|Defensive Position (shared 03)}} || Prepared infantry cover; shared layout 03. || 40 ||
+|-
+| 13 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_USSR_04.et|Defensive Position (shared 04)}} || Prepared infantry cover; shared layout 04. || 60 ||
+|-
+| 14 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_MachineGunNest_S_USSR_01.et|Machine-Gun Nest (PKM, shared)}} || Fortified PKM firing position. || 85 || Partisan (550 XP) and above
+|-
+| 15 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_MachineGunNest_S_FIA_02.et|Machine-Gun Nest (NSV)}} || Fortified NSV heavy-machine-gun position. || 200 || Partisan (550 XP) and above
+|-
+| 16 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_MachineGunNest_Scoped_S_FIA_01.et|Machine-Gun Nest (NSV + SPP)}} || Fortified NSV position with SPP optic. || 350 || Captain (1100 XP) and above
+|-
+| 17 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_Bunker_S_FIA_01.et|Bunker}} || Protected infantry position. || 100 || Partisan (550 XP) and above
+|-
+| 18 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_Emplacement_MG_USSR_01_PKM.et|MG PKM Emplacement}} || Mounted PKM fire support. || 80 || Partisan (550 XP) and above
+|-
+| 19 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_Emplacement_MG_USSR_01_NSV.et|MG NSV Emplacement}} || Mounted NSV heavy-machine-gun fire support. || 150 || Captain (1100 XP) and above
+|-
+| 20 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_Emplacement_MG_USSR_01_NSV_SPP.et|MG NSV SPP Emplacement}} || Mounted NSV with SPP optic. || 300 || Captain (1100 XP) and above
+|-
+| 21 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_Emplacement_AA_MG_FIA_NSV_SPP.et|AA HMG Emplacement}} || NSV with SPP in an anti-aircraft emplacement. || 250 || Partisan (550 XP) and above
+|-
+| 22 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_MortarPlacement_S_FIA_01.et|2B14 mortar emplacement}} || 2B14 mortar position for indirect fire. || 400 || Captain (1100 XP) and above
+|-
+| 23 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_GuardTower_S_USSR_01.et|Guard Tower}} || Elevated observation and defensive position. || 240 ||
+|-
+| 24 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotRoadSmall/E_Checkpoint_S_USSR_01.et|Checkpoint}} || Prepared checkpoint and cover. || 75 ||
+|-
+| 25 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotRoadSmall/E_Barricade_S_USSR_01.et|Roadblock (small)}} || Small road-obstruction layout. || 20 ||
+|-
+| 26 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotRoadMedium/E_Barricade_M_USSR_01.et|Roadblock (medium)}} || Medium road-obstruction layout. || 40 ||
+|-
+| 27 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotRoadLarge/E_Barricade_L_USSR_01.et|Roadblock (large)}} || Large road-obstruction layout. || 100 ||
+|}
+
+Weapon positions provide the configured emplacement; AI creation or recruitment is a separate purchase/action. The table does not promise an automatically assigned gunner.
+
+=== Obstacles, cover and utilities ===
+
+{| class="wikitable"
+! No. !! Structure !! Function !! Supply cost !! Required construction rank
+|-
+| 28 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CzechHedgehog_S_01_painted.et|Czech Hedgehog - Painted}} || Anti-vehicle obstacle. || 10 ||
+|-
+| 29 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_BarbedTapeTriple_S_USSR_01.et|Razor Wire Barrier}} || Razor-wire obstacle restricting movement. || 10 ||
+|-
+| 30 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagRoundBurlap_S_USSR_01.et|Small Burlap Sandbag Wall (curved)}} || Curved sandbag cover section. || 20 ||
+|-
+| 31 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagRoundHighBurlap_S_USSR_01.et|Medium Burlap Sandbag Wall (curved, high)}} || Higher curved sandbag cover. || 35 ||
+|-
+| 32 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagLongBurlap_S_USSR_01.et|Small Burlap Sandbag Wall (straight)}} || Straight sandbag cover section. || 15 ||
+|-
+| 33 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagLongHighBurlap_S_USSR_01.et|Medium Burlap Sandbag Wall (straight, high)}} || Higher straight sandbag cover. || 30 ||
+|-
+| 34 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagWallSolidBurlap_S_USSR_01.et|Large Burlap Sandbag Wall (solid)}} || Solid sandbag-wall layout. || 50 ||
+|-
+| 35 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagWallBurlap_S_USSR_01.et|Large Burlap Sandbag Wall (wall variant)}} || Alternative large sandbag-wall layout. || 55 ||
+|-
+| 36 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CamoNetSmall_S_FIA_01.et|Small Camouflage Net}} || Small visual-concealment structure. || 50 ||
+|-
+| 37 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CamoNetMedium_S_FIA_01.et|Medium Camouflage Net}} || Medium visual-concealment structure. || 60 ||
+|-
+| 38 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CamoNetLarge_M_FIA_01.et|Large Camouflage Net}} || Large visual-concealment structure. || 80 ||
+|-
+| 39 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_FloodlightGenerator_S_USSR_01.et|Floodlight}} || Area lighting. || 125 ||
+|}
+
+=== Other structures and deployables ===
+
+The ordinary FIA construction registry does not include a buildable heavy vehicle depot, helipad or new headquarters/FOB. An installation already placed by the scenario is a separate case. Standard FIA cannot establish new bases or capture army-held ones; that does not prohibit constructing the listed objects through a usable friendly provider.<ref name="bases">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|Effective FIA configuration}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignMilitaryBaseManager.c#L138-L146|Separate new-base permission}}.</ref>
+
+The {{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|Military Tent hideout}} is bought from an arsenal for 200 supplies and deployed as an inventory item. It is not one of these 39 building-registry entries. {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|Shopping List weapon caches}} are also separate from the empty buildable Supply Depot.
+
+For suggested ways to use these structures, see {{Link|Arma Reforger:Conflict/Factions/FIA/Tasks and tactics#Defence and building|FIA defence and building tactics}}.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== References ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

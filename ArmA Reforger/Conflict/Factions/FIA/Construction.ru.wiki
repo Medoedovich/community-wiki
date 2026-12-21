@@ -1,0 +1,152 @@
+{{Wiki|WIP}}
+
+{{Link|Arma Reforger:Conflict/Factions#FIA|← FIA в Conflict}}
+
+'''Строительство FIA''' — доступные сервисы, оборонительные позиции, заграждения и вспомогательные объекты в Conflict. Таблицы описывают '''стандартную конфигурацию HQC в Arma Reforger 1.9.0.42''', проверенную по скриптам и prefab с учётом наследования. Полные проверки меню, размещения и работы сервисов ещё предстоят; настройки сценария и моды могут менять доступность и цены.
+
+{{TOC|subtoc
+|title= Оглавление
+|content=
+* {{Link|#HQC|HQC}}
+** {{Link|#Как читать каталог|Как читать каталог}}
+** {{Link|#Сервисы и снабжение|Сервисы и снабжение}}
+** {{Link|#Оборонительные позиции и оружие|Оборонительные позиции и оружие}}
+** {{Link|#Заграждения, укрытия и вспомогательные объекты|Заграждения, укрытия и вспомогательные объекты}}
+** {{Link|#Другие строения и развёртываемые объекты|Другие строения и развёртываемые объекты}}
+* {{Link|#Legacy|Legacy}}
+* {{Link|#Источники|Источники}}
+}}
+
+== HQC ==
+
+=== Как читать каталог ===
+
+В реестре композиций HQC есть '''39 записей с меткой фракции FIA'''. Это и общие укрепления советского образца, и собственные сооружения FIA. Имя файла USSR или фракция на превью не исключают запись, у которой также есть метка FIA.<ref name="registry">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Modes/Conflict/GameMode_CampaignHQC.et|HQC game mode}}, {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Editor/PlaceableEntities/Compositions/Compositions_FreeRoamBuilding_HQC.conf|HQC composition registry}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Containers/PlaceableEntities/SCR_PlaceableEntitiesGameModeRegistry.c#L4-L22|Using the game-mode registry}}.</ref>
+
+Это каталог, а не обещание, что каждый провайдер показывает все записи. Фракция провайдера, доступные вкладки и признаки определяют содержимое меню; припасы, бюджеты объектов, условия размещения и звание могут блокировать постройку.<ref name="filter">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingEditorComponent.c#L199-L205|Faction-label filtering}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingEditorComponent.c#L266-L282|Provider faction}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingEditorComponent.c#L339-L355|Provider tabs and traits}}.</ref>
+
+'''Стоимость в припасах''' — настроенная цена постройки. Предметы, техника и ИИ, которые потом заказываются через сервис, оплачиваются отдельно. Строительство склада не означает бесплатную выдачу припасов на всю его вместимость.<ref name="cost">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Building/SCR_CampaignBuildingCompositionComponent.c#L292-L305|Composition supply cost}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignBuildingManagerComponent.c#L233-L314|Provider resource consumption and refunds}}.</ref>
+
+'''Пустая ячейка звания''' означает отсутствие дополнительного бюджета звания у самой постройки. Доступ к провайдеру всё равно требуется. '''Partisan''' — 550 XP, '''Captain''' — 1100 XP. Внутренние требования Sergeant и Lieutenant впервые проходит Captain FIA: промежуточных званий между Partisan и Captain у FIA нет. Здесь предполагается стандартная включённая система XP.<ref name="rank">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingBudgetEditorComponent.c#L151-L178|Maximum rank budget}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_CampaignBuildingBudgetEditorComponent.c#L254-L274|Current rank budget}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Editor/Components/Editor/SCR_BudgetEditorComponent.c#L164-L188|Placement budget comparison}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Building/SCR_CampaignBuildingRankBudgetToEvaluateData.c#L3-L11|Rank checks depend on the XP system}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Configs/Ranks/FIAMilitaryRanks.conf|FIA rank scale}}, 1.9.0.42.</ref>
+
+Названия соответствуют игре; пояснения варианта/оружия в скобках различают записи с одинаковым именем. Нумерация группирует связанные объекты и не заявляет совпадения с порядком меню в игре.
+
+{{Feature|important|2=Living Quarters стоит '''275 припасов''' и строится начиная с '''Partisan (550 XP)'''. Вход в его строительное меню ИИ имеет отдельное требование '''Captain (1100 XP)'''. Постройка сервиса, открытие этого меню и найм существующего бойца — разные действия.<ref name="provider">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80|Separate provider access-rank check}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_FIA_01.et|FIA Living Quarters provider}}, 1.9.0.42.</ref>}}
+
+=== Сервисы и снабжение ===
+
+{| class="wikitable"
+! № !! Сооружение !! Функция !! Стоимость в припасах !! Звание для постройки
+|-
+| 1 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_Antenna_S_FIA_01.et|Радиорелейная станция}} || Радиорелейная служба для радиопокрытия базы. || 275 ||
+|-
+| 2 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_AmmoStorage_S_FIA_01.et|Пункт боепитания}} || Арсенал снаряжения и боеприпасов FIA; покупки и пополнение имеют собственные проверки и стоимость. || 325 || Партизан (550 XP) и выше
+|-
+| 3 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_VehicleMaintenance_S_FIA_01.et|Пункт техобслуживания легкой техники}} || Заказ доступной лёгкой техники; поддержка ремонта и пополнения боеприпасов техники. || 450 ||
+|-
+| 4 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_FuelStorage_S_FIA_01.et|Топливозаправочный пункт}} || Заправка техники. || 50 ||
+|-
+| 5 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_LivingArea_S_FIA_01.et|Жилая зона}} || Создание и управление доступными группами ИИ. Вход в строительное меню ИИ требует Captain (1100 XP), отдельно от звания для постройки. || 275 || Партизан (550 XP) и выше
+|-
+| 6 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatMedium/E_FieldHospital_M_FIA_01.et|Полевой госпиталь}} || Лечение, включая восстановление здоровья/крови, и медицинские припасы. || 300 || Партизан (550 XP) и выше
+|-
+| 7 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_PlayerHub_S_FIA_01.et|Лагерь}} || Точка появления FIA и арсенал. Сохраняются обычные проверки доступности появления и припасов. || 325 || Капитан (1100 XP) и выше
+|-
+| 8 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SupplyCache_S_FIA_03_Empty.et|Склад снабжения}} || Хранение доставленных припасов. Это пустой строительный вариант ресурсного склада, а не тайник оружия из Shopping List. || 175 ||
+|}
+
+Сервис должен быть достроен и пригоден к использованию; могут требоваться его собственные или доступные рядом припасы. Покупка и найм ИИ описаны в {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|группах ИИ FIA}} и {{Link|Arma Reforger:AI Commanding#HQC|AI Commanding}}.
+
+=== Оборонительные позиции и оружие ===
+
+{| class="wikitable"
+! № !! Сооружение !! Функция !! Стоимость в припасах !! Звание для постройки
+|-
+| 9 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_FIA_01.et|Оборонительная позиция (вариант FIA)}} || Подготовленная позиция для укрытия пехоты. || 125 ||
+|-
+| 10 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_USSR_01.et|Оборонительная позиция (общий 01)}} || Подготовленное укрытие пехоты; общий вариант 01. || 100 ||
+|-
+| 11 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_USSR_02.et|Оборонительная позиция (общий 02)}} || Подготовленное укрытие пехоты; общий вариант 02. || 140 ||
+|-
+| 12 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_USSR_03.et|Оборонительная позиция (общий 03)}} || Подготовленное укрытие пехоты; общий вариант 03. || 40 ||
+|-
+| 13 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_SandbagPosition_S_USSR_04.et|Оборонительная позиция (общий 04)}} || Подготовленное укрытие пехоты; общий вариант 04. || 60 ||
+|-
+| 14 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_MachineGunNest_S_USSR_01.et|Пулеметное гнездо (ПКМ, общий)}} || Укреплённая огневая позиция ПКМ. || 85 || Партизан (550 XP) и выше
+|-
+| 15 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_MachineGunNest_S_FIA_02.et|Пулеметное гнездо (НСВ)}} || Укреплённая позиция крупнокалиберного пулемёта НСВ. || 200 || Партизан (550 XP) и выше
+|-
+| 16 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_MachineGunNest_Scoped_S_FIA_01.et|Пулеметное гнездо (НСВ + SPP)}} || Укреплённая позиция НСВ с прицелом SPP. || 350 || Капитан (1100 XP) и выше
+|-
+| 17 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_Bunker_S_FIA_01.et|Бункер}} || Защищённая позиция пехоты. || 100 || Партизан (550 XP) и выше
+|-
+| 18 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_Emplacement_MG_USSR_01_PKM.et|Огневая позиция пулемета ПКМ}} || Огневая поддержка установленным ПКМ. || 80 || Партизан (550 XP) и выше
+|-
+| 19 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_Emplacement_MG_USSR_01_NSV.et|Огневая позиция пулемета НСВ}} || Огневая поддержка установленным крупнокалиберным НСВ. || 150 || Капитан (1100 XP) и выше
+|-
+| 20 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_Emplacement_MG_USSR_01_NSV_SPP.et|Огневая позиция пулемета НСВ с СПП}} || Установленный НСВ с прицелом SPP. || 300 || Капитан (1100 XP) и выше
+|-
+| 21 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_Emplacement_AA_MG_FIA_NSV_SPP.et|Огневая позиция зенитного пулемета}} || НСВ с SPP в зенитной установке. || 250 || Партизан (550 XP) и выше
+|-
+| 22 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_MortarPlacement_S_FIA_01.et|Огневая позиция миномета 2Б14}} || Миномётная позиция 2Б14 для стрельбы с закрытой позиции. || 400 || Капитан (1100 XP) и выше
+|-
+| 23 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotFlatSmall/E_GuardTower_S_USSR_01.et|Сторожевая башня}} || Возвышенная позиция наблюдения и обороны. || 240 ||
+|-
+| 24 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotRoadSmall/E_Checkpoint_S_USSR_01.et|КПП}} || Подготовленный блокпост и укрытия. || 75 ||
+|-
+| 25 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotRoadSmall/E_Barricade_S_USSR_01.et|Блокпост (малый)}} || Малый вариант дорожного заграждения. || 20 ||
+|-
+| 26 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotRoadMedium/E_Barricade_M_USSR_01.et|Блокпост (средний)}} || Средний вариант дорожного заграждения. || 40 ||
+|-
+| 27 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Slotted/SlotRoadLarge/E_Barricade_L_USSR_01.et|Блокпост (большой)}} || Большой вариант дорожного заграждения. || 100 ||
+|}
+
+Огневые позиции дают настроенную установку; создание ИИ или найм — отдельная покупка/действие. Таблица не обещает автоматически назначенного стрелка.
+
+=== Заграждения, укрытия и вспомогательные объекты ===
+
+{| class="wikitable"
+! № !! Сооружение !! Функция !! Стоимость в припасах !! Звание для постройки
+|-
+| 28 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CzechHedgehog_S_01_painted.et|Противотанковый еж (покрашенный)}} || Противотранспортное заграждение. || 10 ||
+|-
+| 29 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_BarbedTapeTriple_S_USSR_01.et|Барьер из колючей проволоки}} || Заграждение из колючей ленты, ограничивающее движение. || 10 ||
+|-
+| 30 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagRoundBurlap_S_USSR_01.et|Мал. стена (мешки с песком) (закруглённая)}} || Закруглённая секция укрытия из мешков с песком. || 20 ||
+|-
+| 31 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagRoundHighBurlap_S_USSR_01.et|Средн. стена (мешки с песком) (закруглённая, высокая)}} || Более высокое закруглённое укрытие из мешков с песком. || 35 ||
+|-
+| 32 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagLongBurlap_S_USSR_01.et|Мал. стена (мешки с песком) (прямая)}} || Прямая секция укрытия из мешков с песком. || 15 ||
+|-
+| 33 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagLongHighBurlap_S_USSR_01.et|Средн. стена (мешки с песком) (прямая, высокая)}} || Более высокое прямое укрытие из мешков с песком. || 30 ||
+|-
+| 34 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagWallSolidBurlap_S_USSR_01.et|Бол. стена (мешки с песком) (сплошная)}} || Сплошной вариант стены из мешков с песком. || 50 ||
+|-
+| 35 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_SandbagWallBurlap_S_USSR_01.et|Бол. стена (мешки с песком) (вариант стены)}} || Другой большой вариант стены из мешков с песком. || 55 ||
+|-
+| 36 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CamoNetSmall_S_FIA_01.et|Малая камуфляжная сетка}} || Малая конструкция для визуальной маскировки. || 50 ||
+|-
+| 37 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CamoNetMedium_S_FIA_01.et|Средняя камуфляжная сетка}} || Средняя конструкция для визуальной маскировки. || 60 ||
+|-
+| 38 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_CamoNetLarge_M_FIA_01.et|Большая камуфляжная сетка}} || Большая конструкция для визуальной маскировки. || 80 ||
+|-
+| 39 || {{Link|enfusion://ResourceManager/~ArmaReforger:PrefabsEditable/Auto/Compositions/Misc/FreeRoamBuilding/E_FloodlightGenerator_S_USSR_01.et|Прожектор}} || Освещение территории. || 125 ||
+|}
+
+=== Другие строения и развёртываемые объекты ===
+
+Обычный строительный реестр FIA не содержит доступных для постройки тяжёлого автопарка, вертолётной площадки или нового штаба/FOB. Уже размещённая сценарием установка — отдельный случай. Стандартная FIA не может основывать новые базы или захватывать занятые армиями; это не запрещает постройку перечисленных объектов через пригодный дружественный провайдер.<ref name="bases">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/MP/Campaign/CampaignFactionManager.et|Effective FIA configuration}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Campaign/SCR_CampaignMilitaryBaseManager.c#L138-L146|Separate new-base permission}}.</ref>
+
+{{Link|Arma Reforger:Conflict/Factions/FIA/Hideouts|Укрытие Military Tent}} покупается в арсенале за 200 припасов и развёртывается как предмет инвентаря. Оно не входит в эти 39 записей строительного реестра. {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|Тайники оружия из Shopping List}} также отличаются от пустого строительного Supply Depot.
+
+Варианты применения сооружений описаны в {{Link|Arma Reforger:Conflict/Factions/FIA/Tasks and tactics#Defence and building|задачах обороны и строительства FIA}}.
+
+== Legacy ==
+
+{{Wiki|TODO}}
+
+== Источники ==
+
+<references />
+
+[[Category:Arma Reforger/Content]]

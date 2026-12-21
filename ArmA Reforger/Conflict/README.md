@@ -18,6 +18,7 @@
 - Прогресс FIA: [English](Factions/FIA/Progression.en.wiki), [Русский](Factions/FIA/Progression.ru.wiki), [Опыт, звания и сохранение состояния](FIA-progression.ru.md).
 - Отношения FIA и маскировка: [English](Factions/FIA/Relations-and-disguises.en.wiki), [Русский](Factions/FIA/Relations-and-disguises.ru.wiki), [Форма, штрафы и RNGD](FIA-relations.ru.md).
 - Задачи и тактика FIA: [English](Factions/FIA/Tasks-and-tactics.en.wiki), [Русский](Factions/FIA/Tasks-and-tactics.ru.wiki), [Механики, рекомендации и план проверки](FIA-tactics.ru.md).
+- Строительство FIA: [English](Factions/FIA/Construction.en.wiki), [Русский](Factions/FIA/Construction.ru.wiki), [Каталог, функции, цены и звания](FIA-construction.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](US-HQC-AI-groups.ru.md).
@@ -300,3 +301,16 @@ Player squads теперь содержит отдельные разделы US
 | --- | --- | --- |
 | FIA/Tasks and tactics | [English](Factions/FIA/Tasks-and-tactics.en.wiki) | `Add FIA reconnaissance, raids, scavenging, defence and AI tactics` |
 | Factions | [English](Factions.en.wiki) | `Link the FIA tasks and tactics guide` |
+
+## Строительство FIA
+
+Сначала создать [Arma Reforger:Conflict/Factions/FIA/Construction](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Construction), затем обновить Factions, AI groups и FIA/Tasks and tactics. Ссылки и уточнение Living Quarters переносить в актуальные исходники, сохраняя правки других редакторов.
+
+Каталог HQC 1.9.0.42 содержит 39 записей с FIA-меткой: 8 сервисов, 19 оборонительных/огневых позиций и 12 заграждений/вспомогательных объектов. Цены и ранги взяты из бюджетов с наследованием; 11 публичных скриптов сверены с локальными. Постройка Living Quarters (275, Partisan) отделена от входа в его AI-меню (Captain). Наличие записи не обещает доступность у любого провайдера. Полная проверка в игре и Legacy остаются TODO; основания — в [исследовании](FIA-construction.ru.md).
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| FIA/Construction | [English](Factions/FIA/Construction.en.wiki) | `Document FIA construction costs, functions and rank requirements` |
+| Factions | [English](Factions.en.wiki) | `Link the FIA construction catalogue` |
+| AI groups | [English](Factions/AI-groups.en.wiki) | `Distinguish FIA Living Quarters construction and AI-menu access` |
+| FIA/Tasks and tactics | [English](Factions/FIA/Tasks-and-tactics.en.wiki) | `Link FIA building costs and construction requirements` |

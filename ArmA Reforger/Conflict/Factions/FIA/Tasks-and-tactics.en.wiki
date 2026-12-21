@@ -65,6 +65,8 @@ Selling gear returns supplies; no separate sale-XP reward was found in the inspe
 
 === Defence and building ===
 
+For available structures, their functions, prices and construction-rank requirements, see {{Link|Arma Reforger:Conflict/Factions/FIA/Construction|FIA construction}}.
+
 Choose what the group is protecting: a usable FIA position, a supply route, equipment recovery or its hideout. Before expanding fortifications, preserve an approach for friendly transport, a way out and resources for the intended service. An elaborate position with no supplies or accessible spawn point may not support the next deployment.
 
 Use the available friendly building provider and check its menu, rank, supply and budget requirements. FIA cannot recapture an army-held base merely by clearing it or placing structures nearby. For AI creation through FIA Living Quarters, the provider's internal rank requirement is first met at '''Captain, 1100 XP'''; creating the group and recruiting its individual soldiers are separate actions. See {{Link|Arma Reforger:Conflict/Factions/AI groups#FIA|FIA AI groups}}.

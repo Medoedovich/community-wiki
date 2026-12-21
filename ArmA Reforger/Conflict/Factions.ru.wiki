@@ -83,6 +83,7 @@ FIA стала игровой фракцией в {{Link|https://reforger.armapl
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Progression|Опыт, звания, разблокировки и смена фракции FIA}}.
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Relations and disguises|Отношения FIA, чужая форма, изгнание в RNGD и возвращение}}.
 * {{Link|Arma Reforger:Conflict/Factions/FIA/Tasks and tactics|Игра за FIA: разведка, рейды, сбор снаряжения, оборона и поддержка ИИ}}.
+* {{Link|Arma Reforger:Conflict/Factions/FIA/Construction|Строительство FIA: сооружения, функции, стоимость в припасах и требования звания}}.
 
 == Сравнение фракций ==
 
