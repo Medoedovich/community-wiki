@@ -59,6 +59,8 @@ Services must be completed and usable, and may need their own or accessible near
 
 For vehicle models, service filters, separate purchase costs and decommissioning conditions, see {{Link|Arma Reforger:Conflict/Factions/FIA/Vehicles|FIA vehicles}}. The small maintenance point's 450 construction cost is not a vehicle price.
 
+For advance placement near woodland and FIA use after capture, see the {{Link|Arma Reforger:Conflict/Factions/FIA/Tasks and tactics#Concealed arsenal at a base edge|concealed-arsenal example}}. Ammunition Supply Point requires suitable service-provider traits; the ordinary FIA construction Ural does not offer this point. The building area and the base registration radius are separate.
+
 === Defensive positions and weapons ===
 
 {| class="wikitable"

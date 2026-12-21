@@ -346,3 +346,14 @@ Player squads теперь содержит отдельные разделы US
 | FIA/Vehicles | [English](Factions/FIA/Vehicles.en.wiki) | `Document FIA vehicle acquisition, costs, refunds and rank requirements` |
 | Factions | [English](Factions/Factions.en.wiki) | `Link the FIA vehicle guide` |
 | FIA/Construction | [English](Factions/FIA/Construction.en.wiki) | `Link vehicle availability and costs separately from depot construction` |
+
+## Скрытый арсенал на краю базы
+
+Подготовлена инструкция в FIA/Tasks and tactics, из FIA/Construction добавлены ссылка и уточнение провайдера. Проверены HQC 1.9.0.42 и 14 совпавших публичных скриптов. Цена FIA Ammunition Supply Point — 325, Partisan; строительный Ural FIA не имеет необходимых этому сервису меток. Зона строительства отделена от радиуса базы: зарегистрированная служба получает новую фракцию после захвата, затем арсенал обновляет каталог. Для точки вне базы это не обещано. [Исследование и проверки](Research/FIA/FIA-hidden-arsenal.ru.md); полный цикл в игре, скриншот пользователя и Legacy остаются TODO.
+
+Прямое чтение страниц вики недоступно. В опубликованных статьях переносить новый раздел **Concealed arsenal at a base edge**, его ссылку оглавления и уточнение Construction в актуальные исходники, сохраняя правки других редакторов.
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| FIA/Tasks and tactics | [English](Factions/FIA/Tasks-and-tactics.en.wiki) | `Describe preparing and using a concealed arsenal after base capture` |
+| FIA/Construction | [English](Factions/FIA/Construction.en.wiki) | `Clarify arsenal providers and link the concealed-arsenal procedure` |

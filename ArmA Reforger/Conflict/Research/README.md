@@ -12,6 +12,8 @@
 
 ## FIA
 
+- [Скрытый арсенал у края базы: строительство и захват](FIA/FIA-hidden-arsenal.ru.md).
+
 - [FIA в HQC: группы игроков, случайный комплект и ИИ](FIA/FIA-HQC.ru.md).
 - [Строительство FIA: каталог, функции, цены и звания](FIA/FIA-construction.ru.md).
 - [FIA в HQC: укрытия и развёртываемые палатки](FIA/FIA-hideouts.ru.md).
