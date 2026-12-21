@@ -6,6 +6,8 @@
 
 ## Общие механики
 
+- [Чужие арсеналы: доступ, оплата и показанный запас](Arsenal-access.ru.md).
+
 - [Найм ботов в HQC и Legacy](AI-recruitment.ru.md).
 
 ## FIA

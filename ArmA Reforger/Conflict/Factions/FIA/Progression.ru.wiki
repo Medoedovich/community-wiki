@@ -68,6 +68,8 @@ FIA использует систему наград кампании. Ниже 
 
 Названия званий FIA отличаются от общих внутренних уровней. Требование '''SERGEANT''' у провайдера казарм впервые выполняется на '''Captain (1100 XP)''', поскольку промежуточного звания Sergeant у FIA нет. Это требование открытия строительного режима этого провайдера; у {{Link|Arma Reforger:AI Commanding#HQC|найма уже существующего бойца}} нет дополнительного требования к званию.<ref name="provider">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_FIA_01.et|FIA Living Quarters}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80|Provider access-rank comparison}}.</ref>
 
+Покупки в чужом арсенале имеют отдельное правило личного лимита: см. {{Link|Arma Reforger:Supplies and Logistics#Using another faction's arsenal|покупки в арсенале другой фракции}}. Принадлежность арсенала, доступные припасы и звание предмета учитываются отдельно.
+
 Повышение звания не заменяет штатный комплект FIA новой специализированной ролью. У фракции по-прежнему {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|один случайный стартовый комплект}}; разблокированное снаряжение получают отдельно в {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|арсенале}}.
 
 === Смерть и штрафы ===

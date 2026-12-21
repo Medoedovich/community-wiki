@@ -13,6 +13,18 @@
 - [Опубликованная статья Community Wiki](https://community.bistudio.com/wiki/Arma_Reforger:Supplies_and_Logistics).
 - [Ссылка из Conflict — Supplies](https://community.bistudio.com/wiki/Arma_Reforger:Conflict#Supplies).
 
+## Покупки в чужих арсеналах — подготовленное дополнение
+
+Добавлены Using another faction's arsenal и Reading the arsenal supply counter: общий доступ, каталог арсенала, источник оплаты, MSAR и пределы трактовки счётчика. Проверены HQC 1.9.0.42 и 13 совпавших публичных скриптов; игровые операции и Legacy остаются проверками. [Исследование](../Conflict/Research/Arsenal-access.ru.md), [план проверки](../Conflict/TODO.md#арсеналы-и-припасы).
+
+API вики вернул HTTP 403: переносить новые подразделы, пункты оглавления и сноски в актуальную редакцию, сохраняя правки других редакторов. Если раздел источников уже есть, не дублировать. Локальный полный исходник не объявлен свежим снимком вики.
+
+| Страница | Исходник | Summary |
+| --- | --- | --- |
+| Supplies and Logistics | [English](Supplies-and-Logistics.en.wiki) | `Explain cross-faction arsenal access, payment and available supplies` |
+| FIA/Tasks and tactics | [English](../Conflict/Factions/FIA/Tasks-and-tactics.en.wiki) | `Link common enemy-arsenal and supply-counter guidance` |
+| FIA/Progression | [English](../Conflict/Factions/FIA/Progression.en.wiki) | `Link foreign-arsenal rules for personal supply allocation` |
+
 ## Содержание
 
 Источники и хранение припасов, транспорт, загрузка и выгрузка, передача через табличку и инвентарь, совместное получение XP, личный лимит MSAR и логистика ИИ. Состав разделов зависит от версии; дополнения перечислены в истории изменений.

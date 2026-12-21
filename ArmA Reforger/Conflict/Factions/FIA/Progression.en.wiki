@@ -68,6 +68,8 @@ These are acquisition and menu requirements, not free item grants. Catalogue ava
 
 FIA's rank names differ from the shared internal rank levels. The Living Quarters provider's '''SERGEANT''' requirement is first met at FIA '''Captain (1100 XP)''', because FIA has no intermediate Sergeant rank. This requirement concerns entering that provider's building mode; {{Link|Arma Reforger:AI Commanding#HQC|recruiting an existing soldier}} has no additional rank requirement.<ref name="provider">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_FIA_01.et|FIA Living Quarters}}, 1.9.0.42; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80|Provider access-rank comparison}}.</ref>
 
+Purchases at another faction's arsenal have a separate personal-allocation rule; see {{Link|Arma Reforger:Supplies and Logistics#Using another faction's arsenal|using another faction's arsenal}}. Arsenal affiliation, available supplies and item rank are separate conditions.
+
 Rank promotion does not replace the standard FIA starting kit with a new specialist role. The faction still has its {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|one randomized starting loadout}}; unlocked gear is obtained separately from the {{Link|Arma Reforger:Conflict/Factions/FIA/Weapon caches|arsenal}}.
 
 === Death and penalties ===

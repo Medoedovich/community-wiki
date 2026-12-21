@@ -63,6 +63,8 @@ For a demolition attempt, first identify the enemy object and a confirmed destru
 
 Selling gear returns supplies; no separate sale-XP reward was found in the inspected refund path. Sale proceeds at a cache do not automatically replenish the hideout's separate supply container.
 
+An accessible opposing arsenal is another equipment source. This is a general Conflict option for any faction; purchase conditions, payment sources and the supply-counter meaning are covered in {{Link|Arma Reforger:Supplies and Logistics#Using another faction's arsenal|using another faction's arsenal}}. For reconnaissance, distinguish the arsenal's available supplies from the whole base's stock.
+
 === Defence and building ===
 
 For available structures, their functions, prices and construction-rank requirements, see {{Link|Arma Reforger:Conflict/Factions/FIA/Construction|FIA construction}}.

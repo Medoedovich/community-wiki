@@ -29,10 +29,13 @@ Keep the explicit Contents links below in sync when section headings change.
 * [[#Field resupply and vehicle repair|Field resupply and vehicle repair]]
 * [[#Supply delivery XP|Supply delivery XP]]
 * [[#Spending supplies and keeping a reserve|Spending supplies and keeping a reserve]]
+** {{Link|#Using another faction's arsenal|Using another faction's arsenal}}
+** {{Link|#Reading the arsenal supply counter|Reading the arsenal supply counter}}
 * [[#HQC commander and AI logistics|HQC commander and AI logistics]]
 * [[#Troubleshooting|Troubleshooting]]
 * [[#Feedback and community discussions|Feedback and community discussions]]
 * [[#Further reading|Further reading]]
+* {{Link|#References|References}}
 }}
 
 == First supply run ==
@@ -277,6 +280,30 @@ For a simple planning example, a stock of 800 supplies at an assumed consumption
 
 Decommissioning unwanted vehicles can recover supplies. Update 1.9 raised the refund to '''up to 70%''' of the original price; decommissioning vehicles is restricted to friendly bases. {{Link|https://reforger.armaplatform.com/news/changelog-november-4-2026|Refund changes}} {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|Friendly-base restriction}}
 
+=== Using another faction's arsenal ===
+
+'''US, USSR and FIA players can use an accessible arsenal belonging to another faction.''' Being an opponent does not itself block the normal opening and purchase path, and capturing the base is not a prerequisite. The arsenal must be usable and physically accessible; normal interaction and inventory checks still apply. The following describes the checked '''standard HQC scripts and prefabs in 1.9.0.42'''; scenario settings and mods can change the result, and live purchase tests remain pending.<ref name="arsenal-access">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_OpenStorageAction.c#L3-L16|Opening arsenal storage}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_InventoryAction.c#L30-L88|Normal interaction checks}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Sandbox/SCR_ResourcePlayerControllerInventoryComponent.c#L391-L545|Purchase checks, catalogue, cost and consumption}}.</ref>
+
+The selection comes from the '''arsenal's assigned faction and filters''', not from replacing it with the buyer's own catalogue. Item rank requirements still apply in the normal UI; available supplies, inventory space and applicable content access are separate conditions.<ref name="arsenal-catalogue">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Arsenal/SCR_ArsenalComponent.c#L323-L367|Assigned faction and catalogue filters}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_ArsenalInventorySlotUI.c#L141-L177|Rank availability in the normal UI}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_ArsenalInventorySlotUI.c#L364-L404|Item rank from the arsenal catalogue}}.</ref>
+
+For a supply-priced purchase, payment is taken from the '''containers available to that arsenal'''. If it draws on an opposing base's stores, buying equipment reduces those stores. A separate local stock pays only from that stock; this does not automatically spend supplies from every depot on the island.<ref name="arsenal-payment">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Consumer/SCR_ResourceConsumer.c#L894-L928|Consumption from registered containers}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Components/Resources/Consumer/SCR_ResourceConsumerServicePoint.c#L44-L77|Base container registration}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Components/Resources/Consumer/SCR_ResourceConsumerServicePoint.c#L114-L124|Registering base stocks with the service}}.</ref>
+
+'''Personal allocation is separate.''' In the checked HQC implementation, the personal MSAR check and deduction apply when the buyer's faction matches the arsenal's assigned faction. A purchase at another faction's arsenal does not deduct the buyer's personal allocation; the arsenal's supplies and the item's rank requirement still matter.<ref name="arsenal-msar">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_ArsenalInventorySlotUI.c#L207-L233|Personal cost only for a matching faction}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerSupplyAllocationComponent.c#L377-L415|Allocation deduction only for a matching faction}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Sandbox/SCR_ResourcePlayerControllerInventoryComponent.c#L522-L545|Server allocation check and arsenal payment}}.</ref>
+
+This concerns arsenal item purchases. Vehicle requests and directly moving supplies have their own rules; access to an enemy arsenal does not establish access to every enemy supply interaction.<ref name="arsenal-direct-transfer">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/SCR_ResourceComponent.c#L168-L183|Separate faction checks for direct resource use}}.</ref>
+
+=== Reading the arsenal supply counter ===
+
+The arsenal's '''“available”''' supply counter shows the '''sum of supplies currently accessible to that arsenal'''. It is neither the storage capacity nor the player's MSAR balance.<ref name="arsenal-counter">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_InventoryOpenedStorageArsenalUI.c#L32-L54|Available supply display}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Helpers/SCR_ResourceSystemHelper.c#L152-L166|Consumer aggregate used for the counter}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Consumer/SCR_ResourceConsumer.c#L587-L593|Container-queue aggregate}}.</ref>
+
+A base-registered arsenal can receive stocks registered with the base, as well as other eligible containers. Range, resource rights, service links and prefab overrides determine what contributes. A standalone cache can instead use its own stock. The displayed value can therefore be useful for inspecting an enemy position's accessible supplies, but is '''not guaranteed to equal the total stock of the whole base'''.<ref name="arsenal-sources">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Consumer/SCR_ResourceConsumer.c#L255-L305|Supply-container rights}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Container/SCR_ResourceContainer.c#L229-L273|Container-side rights}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Arsenal/ArsenalBoxes/ArsenalBox_Base.et|Standard arsenal box}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Arsenal/ArsenalBoxes/FIA/Campaign_Cache_FIA.et|FIA cache}}, inherited configuration, 1.9.0.42.</ref><ref name="arsenal-payment" />
+
+# Open the accessible arsenal and read its available-supplies counter.
+# Keep that number separate from personal allocation and from a storage container's maximum capacity.
+# When checking the source, compare the counter and the relevant stores before and after a small paid purchase. A zero-cost item cannot demonstrate a supply deduction; other players' simultaneous spending or deliveries can also change the number.
+
+Screenshots, actual deductions and comparisons with the base map readout still need in-game verification. Legacy has not been separately established by this check.
+
 === Personal allocation and MSAR ===
 
 MSAR (Military Supply Allocation by Rank) is a personal allocation related to rank. It is separate from the stock held by the base. An unavailable item can involve rank requirements, the player's available allocation or the base's supply stock. {{Link|https://reforger.armaplatform.com/news/update-november-21-2025|Official explanation of MSAR}}
@@ -352,5 +379,9 @@ Do not present a suggestion as an implemented rule.
 * {{Link|https://reforger.armaplatform.com/news/boot-camp|Boot Camp gameplay resource hub}}.
 * [[Arma Reforger:Conflict|Conflict overview]].
 
+
+== References ==
+
+<references />
 
 [[Category:Arma Reforger/Content]]

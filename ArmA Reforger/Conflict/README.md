@@ -49,6 +49,7 @@ Conflict/
 - Задачи и тактика FIA: [English](Factions/FIA/Tasks-and-tactics.en.wiki), [Русский](Factions/FIA/Tasks-and-tactics.ru.wiki), [Механики, рекомендации и план проверки](Research/FIA/FIA-tactics.ru.md).
 - Строительство FIA: [English](Factions/FIA/Construction.en.wiki), [Русский](Factions/FIA/Construction.ru.wiki), [Каталог, функции, цены и звания](Research/FIA/FIA-construction.ru.md).
 - Техника FIA: [English](Factions/FIA/Vehicles.en.wiki), [Русский](Factions/FIA/Vehicles.ru.wiki), [Каталог, получение, цены, списание и звания](Research/FIA/FIA-vehicles.ru.md).
+- [Чужие арсеналы: доступ, оплата и показанный запас](Research/Arsenal-access.ru.md).
 - [История изменений](CHANGELOG.md).
 - [Проверка магазинов и боеприпасов всех 34 ролей US в HQC](Research/US/US-HQC-ammunition.ru.md).
 - [Группы ИИ US в HQC: состав, задачи и проверка доступности](Research/US/US-HQC-AI-groups.ru.md).

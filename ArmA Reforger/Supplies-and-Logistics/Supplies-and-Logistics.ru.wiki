@@ -29,10 +29,13 @@
 * [[#Полевое снабжение и ремонт техники|Полевое снабжение и ремонт техники]]
 * [[#Опыт за доставку припасов|Опыт за доставку припасов]]
 * [[#Расход припасов и резерв|Расход припасов и резерв]]
+** {{Link|#Покупки в арсенале другой фракции|Покупки в арсенале другой фракции}}
+** {{Link|#Запас припасов в интерфейсе арсенала|Запас припасов в интерфейсе арсенала}}
 * [[#Командующий HQC и логистика ИИ|Командующий HQC и логистика ИИ]]
 * [[#Решение проблем|Решение проблем]]
 * [[#Обратная связь и обсуждения|Обратная связь и обсуждения]]
 * [[#Дополнительные материалы|Дополнительные материалы]]
+* {{Link|#Источники|Источники}}
 }}
 
 == Первый рейс с припасами ==
@@ -274,6 +277,30 @@
 
 Списание ненужной техники позволяет вернуть часть припасов. Обновление 1.9 увеличило возврат до '''70%''' исходной стоимости; списывать машины разрешено на дружественных базах. {{Link|https://reforger.armaplatform.com/news/changelog-november-4-2026|Изменение возврата припасов}} {{Link|https://reforger.armaplatform.com/news/changelog-august-13-2026|Ограничение дружественными базами}}
 
+=== Покупки в арсенале другой фракции ===
+
+'''Игроки US, USSR и FIA могут пользоваться доступным арсеналом другой фракции.''' Принадлежность к противнику сама по себе не блокирует обычное открытие и покупку; предварительно захватывать базу не требуется. Арсенал должен быть работоспособен и физически доступен; обычные проверки взаимодействия и инвентаря сохраняются. Ниже описаны проверенные '''стандартные скрипты и prefab HQC 1.9.0.42'''; сценарии и моды могут менять результат, а реальные покупки ещё требуют проверки в игре.<ref name="arsenal-access">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_OpenStorageAction.c#L3-L16|Opening arsenal storage}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_InventoryAction.c#L30-L88|Normal interaction checks}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Sandbox/SCR_ResourcePlayerControllerInventoryComponent.c#L391-L545|Purchase checks, catalogue, cost and consumption}}.</ref>
+
+Ассортимент определяется '''назначенной фракцией и фильтрами арсенала''', а не заменяется каталогом покупателя. Требование звания предмета сохраняется в обычном интерфейсе; доступные припасы, место в инвентаре и применимые ограничения доступа к контенту проверяются отдельно.<ref name="arsenal-catalogue">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Arsenal/SCR_ArsenalComponent.c#L323-L367|Assigned faction and catalogue filters}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_ArsenalInventorySlotUI.c#L141-L177|Rank availability in the normal UI}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_ArsenalInventorySlotUI.c#L364-L404|Item rank from the arsenal catalogue}}.</ref>
+
+Покупка за припасы оплачивается из '''хранилищ, доступных этому арсеналу'''. Если он использует склады вражеской базы, получение снаряжения уменьшает их запас. Отдельный локальный запас оплачивает покупки только из него; это не автоматическое расходование припасов всех складов острова.<ref name="arsenal-payment">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Consumer/SCR_ResourceConsumer.c#L894-L928|Consumption from registered containers}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Components/Resources/Consumer/SCR_ResourceConsumerServicePoint.c#L44-L77|Base container registration}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Components/Resources/Consumer/SCR_ResourceConsumerServicePoint.c#L114-L124|Registering base stocks with the service}}.</ref>
+
+'''Личный лимит учитывается отдельно.''' В проверенной реализации HQC проверка и списание личного MSAR применяются при совпадении фракции покупателя и назначенной фракции арсенала. Покупка в чужом арсенале не списывает личный лимит покупателя; наличие припасов у арсенала и требование звания предмета продолжают действовать.<ref name="arsenal-msar">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_ArsenalInventorySlotUI.c#L207-L233|Personal cost only for a matching faction}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_PlayerSupplyAllocationComponent.c#L377-L415|Allocation deduction only for a matching faction}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/Sandbox/SCR_ResourcePlayerControllerInventoryComponent.c#L522-L545|Server allocation check and arsenal payment}}.</ref>
+
+Речь о покупке предметов в арсенале. Заказ техники и прямая передача припасов имеют собственные правила: доступ к вражескому арсеналу не означает доступ ко всем взаимодействиям с ресурсами противника.<ref name="arsenal-direct-transfer">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/SCR_ResourceComponent.c#L168-L183|Separate faction checks for direct resource use}}.</ref>
+
+=== Запас припасов в интерфейсе арсенала ===
+
+Счётчик '''«Доступно»''' в арсенале показывает '''сумму припасов, сейчас доступных этому арсеналу'''. Это не вместимость хранилища и не личный баланс MSAR.<ref name="arsenal-counter">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UI/Inventory/SCR_InventoryOpenedStorageArsenalUI.c#L32-L54|Available supply display}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Helpers/SCR_ResourceSystemHelper.c#L152-L166|Consumer aggregate used for the counter}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Consumer/SCR_ResourceConsumer.c#L587-L593|Container-queue aggregate}}.</ref>
+
+Арсенал, зарегистрированный на базе, может получать её зарегистрированные запасы и другие подходящие контейнеры. Состав зависит от радиуса, прав на ресурсы, связей сервиса и переопределений prefab. Отдельный тайник может использовать собственный запас. Показание поэтому полезно для оценки доступных припасов вражеской позиции, но '''не гарантирует полный запас всей базы'''.<ref name="arsenal-sources">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Consumer/SCR_ResourceConsumer.c#L255-L305|Supply-container rights}}; {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Sandbox/Resources/Container/SCR_ResourceContainer.c#L229-L273|Container-side rights}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Arsenal/ArsenalBoxes/ArsenalBox_Base.et|Standard arsenal box}}; {{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Arsenal/ArsenalBoxes/FIA/Campaign_Cache_FIA.et|FIA cache}}, inherited configuration, 1.9.0.42.</ref><ref name="arsenal-payment" />
+
+# Откройте доступный арсенал и посмотрите счётчик припасов.
+# Отличайте это число от личного лимита и максимальной вместимости хранилища.
+# При проверке источника сравните счётчик и нужные склады до и после небольшой платной покупки. Бесплатный предмет не демонстрирует списание припасов; параллельные покупки и доставки других игроков также могут менять показание.
+
+Скриншоты, фактическое списание и сравнение с показанием базы на карте ещё требуют проверки в игре. Применимость к Legacy отдельно не установлена.
+
 === Личный лимит и MSAR ===
 
 MSAR (Military Supply Allocation by Rank) — личный лимит припасов, связанный со званием. Он учитывается отдельно от запаса базы. Недоступность предмета может объясняться требованием к званию, остатком личного лимита или запасом припасов базы. {{Link|https://reforger.armaplatform.com/news/update-november-21-2025|Официальное объяснение MSAR}}
@@ -346,5 +373,9 @@ MSAR (Military Supply Allocation by Rank) — личный лимит припа
 * {{Link|https://reforger.armaplatform.com/news/boot-camp-hq-commander|Boot Camp: HQ Commander — командующий HQC}}.
 * {{Link|https://reforger.armaplatform.com/news/boot-camp|Boot Camp: Gameplay Resource Hub — общие материалы об игре}}.
 * [[Arma Reforger:Conflict|Обзор режима Conflict]].
+
+== Источники ==
+
+<references />
 
 [[Category:Arma Reforger/Content]]
