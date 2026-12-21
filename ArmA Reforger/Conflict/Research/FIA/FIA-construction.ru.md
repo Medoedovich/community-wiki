@@ -2,7 +2,7 @@
 
 Проверены установленные ресурсы **Arma Reforger 1.9.0.42**, включая наследование. Версия исполняемого файла сверена. **11 скриптов** совпали с публичной ревизией **47ce41bfdd4507030ba3eb34f33b0539c5adef20** официального Arma-Reforger-Script-Diff после нормализации переводов строк и завершения файла. Проверка относится к стандарту HQC; запуск меню, размещение каждого сооружения и работа всех сервисов ещё не проверены в игре. Legacy остаётся только TODO.
 
-Исходники: [English](Factions/FIA/Construction.en.wiki), [Русский](Factions/FIA/Construction.ru.wiki). Целевой адрес: [Arma Reforger:Conflict/Factions/FIA/Construction](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Construction).
+Исходники: [English](../../Factions/FIA/Construction.en.wiki), [Русский](../../Factions/FIA/Construction.ru.wiki). Целевой адрес: [Arma Reforger:Conflict/Factions/FIA/Construction](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Construction).
 
 ## Как определён список
 

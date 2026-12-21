@@ -2,7 +2,7 @@
 
 Проверены установленные скрипты, prefab с наследованием и заголовки стандартных HQC Arland, Everon, Kolguyev в **Arma Reforger 1.9.0.42**. Версия исполняемого файла сверена. Это исследование свежего появления; восстановление живого персонажа при переподключении, persistence после перезапуска, интерфейс и конкретные world-переопределения не проверены в игре. Legacy остаётся отдельной задачей.
 
-Статья: [Arma Reforger:Conflict/Factions/FIA/Spawning](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Spawning). Исходники: [English](Factions/FIA/Spawning.en.wiki), [Русский](Factions/FIA/Spawning.ru.wiki).
+Статья: [Arma Reforger:Conflict/Factions/FIA/Spawning](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Spawning). Исходники: [English](../../Factions/FIA/Spawning.en.wiki), [Русский](../../Factions/FIA/Spawning.ru.wiki).
 
 ## Варианты без укрытия
 

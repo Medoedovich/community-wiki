@@ -68,4 +68,4 @@
 
 Установленные магазины определены через MagazineTemplate, выстрелы — через AmmoTemplate. Типы боеприпасов сверены по AmmoConfig и AmmoMapping. Трактовка полей описана в официальных руководствах [Weapon Components](https://community.bistudio.com/wiki/Arma_Reforger:Weapon_Components) и [Weapon Modding](https://community.bistudio.com/wiki/Arma_Reforger:Weapon_Modding).
 
-Фактический остаток патронов и комплект при свежем появлении ещё нужно сверить в игре. Ёмкость в названии магазина не является измеренным остатком. [Оставшиеся задачи](../TODO.md#conflict-factions--комплекты-ролей).
+Фактический остаток патронов и комплект при свежем появлении ещё нужно сверить в игре. Ёмкость в названии магазина не является измеренным остатком. [Оставшиеся задачи](../../../TODO.md#conflict-factions--комплекты-ролей).

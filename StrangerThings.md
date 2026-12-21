@@ -38,7 +38,7 @@
 - **Контекст:** стандартный случайный спавн FIA, данные и скрипты **1.9.0.42**.
 - **Наблюдение:** в SCR_SpawnPoint.GetRandomPositionAndRotation поле m_fRandomSpawnSafetyRadius используется как условие включения, но QueryEntitiesBySphere получает литерал 100. Изменение положительного значения параметра, судя по этому коду, не меняет радиус поиска.
 - **Наблюдение:** CheckEnemyProximity сравнивает фракцию SCR_ChimeraCharacter без проверки состояния жизни. Погибший персонаж другой фракции может участвовать в отклонении позиции.
-- **Источник:** [проверенный скрипт](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_SpawnPoint.c#L856-L906), [исследование появления FIA](ArmA%20Reforger/Conflict/FIA-spawning.ru.md).
+- **Источник:** [проверенный скрипт](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/GameMode/Respawn/SCR_SpawnPoint.c#L856-L906), [исследование появления FIA](ArmA%20Reforger/Conflict/Research/FIA/FIA-spawning.ru.md).
 - **Статус:** наблюдения по коду, не подтверждённые в игре баги. Стандартное значение параметра и так 100; точное влияние тел и переопределений требует воспроизведения.
 
 - [ ] Сравнить положительные значения параметра, отключение значением 0, живого и погибшего персонажа другой фракции у позиции-кандидата.
@@ -48,7 +48,7 @@
 - **Контекст:** Conflict HQC, FIA, данные и скрипты **1.9.0.42**.
 - **Наблюдение:** провайдер LivingArea_S_FIA_01 использует SERGEANT, но шкала FIA содержит Volunteer (PRIVATE), Partisan (CORPORAL) и Captain (MAJOR). Прямое сравнение впервые допускает Captain, 1100 XP.
 - **Нюанс UI:** действие запрашивает GetRankName(SERGEANT), а точный поиск такого звания в шкале FIA возвращает пустую строку. Подпись причины отказа может оказаться пустой.
-- **Источник:** [исследование прогресса FIA](ArmA%20Reforger/Conflict/FIA-progression.ru.md), [проверка доступа](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80), [поиск названия звания](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Ranks/SCR_RankContainer.c#L182-L221).
+- **Источник:** [исследование прогресса FIA](ArmA%20Reforger/Conflict/Research/FIA/FIA-progression.ru.md), [проверка доступа](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_CampaignBuildingStartUserAction.c#L54-L80), [поиск названия звания](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Ranks/SCR_RankContainer.c#L182-L221).
 - **Статус:** сопоставление конфигурации и кода; фактическая подпись UI и порог доступа ещё не проверены в игре. Не обозначено подтверждённым багом.
 
 - [ ] Проверить действие у FIA до/после 1100 XP, текст причины отказа и локализацию.
@@ -57,7 +57,7 @@
 
 - **Контекст:** распознаваемая фракция игрока, скрипты **1.9.0.42**; проверка HQC по конфигурациям.
 - **Наблюдение:** OnPerceivedFactionChanged при неизвестной фракции задаёт m_PerceivedFaction=null, m_bHasPerceivedFaction=false и внутренний UNKNOWN_FACTION. Но GetCharacterDisguiseType при HasPerceivedFaction=false возвращает DEFAULT_FACTION, а GetPerceivedFaction — фактическую фракцию. Виджет также скрывается без HasPerceivedFaction. Это может расходиться с предусмотренными проверками наказания для UNKNOWN.
-- **Источник:** [проверки getter](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L26-L60), [смена состояния](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L494-L580), [исследование отношений FIA](ArmA%20Reforger/Conflict/FIA-relations.ru.md).
+- **Источник:** [проверки getter](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L26-L60), [смена состояния](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterFactionAffiliationComponent.c#L494-L580), [исследование отношений FIA](ArmA%20Reforger/Conflict/Research/FIA/FIA-relations.ru.md).
 - **Статус:** расхождение по коду, не подтверждённый игровой баг. В публичной статье нет совета раздеться для сброса штрафа и нет безусловного обещания штрафа для любого UNKNOWN.
 
 - [ ] Воспроизвести без одежды с действительными faction data; сравнить сервер/клиент, getter, UI, контекст убийства и фактический XP. Отдельно проверить сетевой порядок обновлений.
@@ -68,7 +68,7 @@
 - **Контекст:** Conflict HQC, FIA, данные 1.9.0.42.
 - **Наблюдение:** в эффективном CampaignFactionManager старый m_aEntityEntryList содержит ID {5C54F92F54200650} с m_bEnabled=0 без Prefab; тот же ID соответствует BTR-70 в m_aMultiLists каталога Vehicles_EntityCatalog_FIA с обычными данными заказа.
 - **Статус:** неоднозначность конфигурации, не подтверждённый баг. Скриптовое развёртывание multi-list не доказывает результат нативного наследования и сериализации между путями. БТР не объявлен гарантированно доступным или гарантированно отключённым.
-- **Источник:** [исследование техники FIA](ArmA%20Reforger/Conflict/FIA-vehicles.ru.md), [инициализация каталога](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/EntityCatalog/SCR_EntityCatalogMultiList.c#L36-L64).
+- **Источник:** [исследование техники FIA](ArmA%20Reforger/Conflict/Research/FIA/FIA-vehicles.ru.md), [инициализация каталога](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/EntityCatalog/SCR_EntityCatalogMultiList.c#L36-L64).
 - [ ] Проверить итоговый runtime FIA VEHICLE catalogue/GetCatalogEntry и реальные предложения на подходящем truck/APC-сервисе; сравнить базовый и эффективный ресурс, не выдавая отсутствие в малом car-сервисе за доказательство отключения BTR.
 
 ### FIA Decommission: меньший расчётный возврат во льготном периоде
@@ -76,5 +76,5 @@
 - **Контекст:** проверенные VehicleService_FIA_Small.et и VehicleService_FIA.et, 1.9.0.42.
 - **Наблюдение:** льготная ветка SCR_ResourceEntityRefundAction использует generatorMultiplier=0,333; после периода применяется postGraceMultiplier=0,70 и поправка повреждений. Пустая исправная S105 за 75 даёт расчётные 25 во льготной ветке и 53 после неё. Льготный период 60 с / зона 250 м не означает автоматически возврат 100%.
 - **Статус:** результат статической проверки, не подтверждённая игровая ошибка. RequestGeneration не умножает сумму второй раз. Реально выбранный сервис и переопределения могут менять результат.
-- **Источник:** [исследование техники FIA](ArmA%20Reforger/Conflict/FIA-vehicles.ru.md), [формула возврата](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L179-L197).
+- **Источник:** [исследование техники FIA](ArmA%20Reforger/Conflict/Research/FIA/FIA-vehicles.ru.md), [формула возврата](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/UserActions/SCR_ResourceEntityRefundAction.c#L179-L197).
 - [ ] Снять показанную сумму и реальные ресурсы до/после 60 с, сравнить выход из области и возврат, повреждения/груз и два пресета. Установить, соответствует ли расчёт реальной операции и задуман ли такой множитель.

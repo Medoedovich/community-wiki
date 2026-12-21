@@ -2,7 +2,7 @@
 
 Проверены установленные скрипты и конфигурации **Arma Reforger 1.9.0.42** с разрешением наследования. Версия исполняемого файла сверена. Проверка запущенной игры не проводилась: сценарные world-файлы, конечное меню, реальная передача ресурсов и расстояния остаются для отдельного теста. Legacy не исследован и в публичной статье оставлен TODO.
 
-Исходники статьи: [English](Factions/FIA/Weapon-caches.en.wiki), [Русский](Factions/FIA/Weapon-caches.ru.wiki). Адрес публикации: [Arma Reforger:Conflict/Factions/FIA/Weapon caches](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Weapon_caches).
+Исходники статьи: [English](../../Factions/FIA/Weapon-caches.en.wiki), [Русский](../../Factions/FIA/Weapon-caches.ru.wiki). Адрес публикации: [Arma Reforger:Conflict/Factions/FIA/Weapon caches](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Weapon_caches).
 
 ## Shopping List и координаты
 

@@ -4,7 +4,7 @@
 
 Проверены установленные скрипты, prefab и конфигурации с наследованием в **Arma Reforger 1.9.0.42**. Версия исполняемого файла сверена. Исследование относится к стандартным HQC; меню, реальные начисления, изменение фракции и порядок событий на выделенном сервере ещё не проверены в игре. Legacy, перенос между серверами и восстановление после перезапуска не объявлены исследованными.
 
-Исходники: [English](Factions/FIA/Progression.en.wiki), [Русский](Factions/FIA/Progression.ru.wiki). Страница: [Arma Reforger:Conflict/Factions/FIA/Progression](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Progression).
+Исходники: [English](../../Factions/FIA/Progression.en.wiki), [Русский](../../Factions/FIA/Progression.ru.wiki). Страница: [Arma Reforger:Conflict/Factions/FIA/Progression](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Progression).
 
 ## Эффективные звания
 

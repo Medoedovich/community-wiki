@@ -4,7 +4,7 @@
 
 - [English](AI-Commanding.en.wiki).
 - [Русский](AI-Commanding.ru.wiki).
-- [Исследование найма и основания выводов](../Conflict/AI-recruitment.ru.md).
+- [Исследование найма и основания выводов](../Conflict/Research/AI-recruitment.ru.md).
 - [Отображение нанятых ботов: проверка скриптов, карта Логистика и точки входа для моддеров](UI-visibility.ru.md).
 - [План скриншотов и проверки отображения ботов в интерфейсе](../TODO.md#ai-commanding--скриншоты-и-интерфейс).
 
@@ -25,8 +25,8 @@
 ## Публикация
 
 1. Создать **Arma Reforger:AI Commanding** из [английского исходника](AI-Commanding.en.wiki). Summary: `Create AI Commanding with HQC recruitment guidance`.
-2. Обновить [Factions](../Conflict/Factions.en.wiki). Summary: `Move AI recruitment guidance to AI Commanding`.
-3. Обновить [US/AI groups](../Conflict/Factions/US/AI-groups.en.wiki). Summary: `Link recruitment guidance to AI Commanding`.
+2. Обновить [Factions](../Conflict/Factions/Factions.en.wiki). Summary: `Move AI recruitment guidance to AI Commanding`.
+3. Обновить [US/AI groups](../Conflict/Redirects/Factions/US/AI-groups.en.wiki). Summary: `Link recruitment guidance to AI Commanding`.
 
 Исходники используют MediaWiki, ссылки через `{{Link}}` и оглавление `{{TOC|subtoc}}`. Изменения хранятся в файлах и обычных коммитах; обновление GitHub само по себе не публикует страницы вики.
 

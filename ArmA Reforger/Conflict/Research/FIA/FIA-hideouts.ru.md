@@ -2,7 +2,7 @@
 
 Проверены конфигурации с разрешением наследования и установленные скрипты **Arma Reforger 1.9.0.42**. Версия исполняемого файла сверена. Проверка запущенной игры не проводилась. Полный процесс установки, реальные контейнеры UI, дистанции передачи и сохранение состояния после загрузки остаются для отдельного теста. Legacy не исследован.
 
-Исходники: [English](Factions/FIA/Hideouts.en.wiki), [Русский](Factions/FIA/Hideouts.ru.wiki). Страница: [Arma Reforger:Conflict/Factions/FIA/Hideouts](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Hideouts).
+Исходники: [English](../../Factions/FIA/Hideouts.en.wiki), [Русский](../../Factions/FIA/Hideouts.ru.wiki). Страница: [Arma Reforger:Conflict/Factions/FIA/Hideouts](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Hideouts).
 
 ## Проверенный предмет
 

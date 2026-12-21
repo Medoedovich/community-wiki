@@ -2,7 +2,7 @@
 
 Проверены установленные ресурсы и скрипты **Arma Reforger 1.9.0.42**, стандартный GameMode_CampaignHQC с наследованием. Одиннадцать публичных скриптов побайтово совпали после нормализации переводов строк и завершающих пробелов с ревизией **47ce41bfdd4507030ba3eb34f33b0539c5adef20** официального Arma-Reforger-Script-Diff. Реальные встречи с ИИ, сообщения интерфейса и полный цикл FIA → RNGD → FIA не проверялись. Legacy остаётся TODO.
 
-Исходники: [English](Factions/FIA/Relations-and-disguises.en.wiki), [Русский](Factions/FIA/Relations-and-disguises.ru.wiki). Целевой адрес: [Arma Reforger:Conflict/Factions/FIA/Relations and disguises](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Relations_and_disguises).
+Исходники: [English](../../Factions/FIA/Relations-and-disguises.en.wiki), [Русский](../../Factions/FIA/Relations-and-disguises.ru.wiki). Целевой адрес: [Arma Reforger:Conflict/Factions/FIA/Relations and disguises](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Relations_and_disguises).
 
 ## Стандарт HQC
 
@@ -76,7 +76,7 @@ IsEnemyKillPunished проверяет отличающийся от DEFAULT_FAC
 
 Само переодевание не вызывает снятие XP. При 0 XP подходящее дружественное убийство даёт −50, наказуемое убийство врага под чужой распознаваемой фракцией — −30. FIA Renegade начинается при ≤−21. При восстановлении до ≥−20 получается Volunteer, и обработчик запрашивает переход RNGD → FIA. Два обычных убийства по +20 дают −50 → −30 → −10, если нет других наград или штрафов.
 
-Ранг меняется на текущем персонаже. SetPlayerFaction и callback CreateAndJoinGroup не выдают в этом обработчике новый стартовый инвентарь. Подробности обычной смерти, лимита, смены фракции и источников XP оставлены в [Progression](Factions/FIA/Progression.en.wiki). Нельзя рекомендовать смерть, простое ожидание или переодевание как обнуление отрицательного XP. SURVIVAL=0. В статье не обещано сохранение прогресса через рестарт, другой сервер или переподключение.
+Ранг меняется на текущем персонаже. SetPlayerFaction и callback CreateAndJoinGroup не выдают в этом обработчике новый стартовый инвентарь. Подробности обычной смерти, лимита, смены фракции и источников XP оставлены в [Progression](../../Factions/FIA/Progression.en.wiki). Нельзя рекомендовать смерть, простое ожидание или переодевание как обнуление отрицательного XP. SURVIVAL=0. В статье не обещано сохранение прогресса через рестарт, другой сервер или переподключение.
 
 Источники: [проверки убийств](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Damage/SCR_InstigatorContextData.c#L119-L178), [выбор XP](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_XPHandlerComponent.c#L242-L280), [переход и новая группа](https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Components/SCR_CharacterRankComponent.c#L31-L100).
 

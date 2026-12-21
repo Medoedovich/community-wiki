@@ -2,7 +2,7 @@
 
 Проверены установленные ресурсы **Arma Reforger 1.9.0.42**, включая наследование. **12 публичных скриптов** совпали с локальными после нормализации CRLF/LF и завершения файла; ревизия **47ce41bfdd4507030ba3eb34f33b0539c5adef20**. Результаты относятся к стандартной конфигурации HQC. Размещение каждого сервиса, реальные меню, покупки и возвраты **не проверены в игре**. Legacy остаётся TODO.
 
-Исходники: [English](Factions/FIA/Vehicles.en.wiki), [Русский](Factions/FIA/Vehicles.ru.wiki). Новый адрес: [Arma Reforger:Conflict/Factions/FIA/Vehicles](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Vehicles).
+Исходники: [English](../../Factions/FIA/Vehicles.en.wiki), [Русский](../../Factions/FIA/Vehicles.ru.wiki). Новый адрес: [Arma Reforger:Conflict/Factions/FIA/Vehicles](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Vehicles).
 
 ## Каталог и ограничения метода
 
