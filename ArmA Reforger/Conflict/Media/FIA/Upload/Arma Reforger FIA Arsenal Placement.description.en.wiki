@@ -1,0 +1,5 @@
+Placement preview for an Ammunition Supply Point near the wooded edge of Northern Crossroad / Point Sokol. The building menu shows a cost of 325 supplies. The visible white line marks the Building area; the image alone does not establish base-service registration.
+
+Screenshot supplied by Medoedovich, captured in an Arma Reforger Tools play session. Game version from the uncropped original: '''1.9.0.42 (Steam)'''. Capture date from the original filename: '''21 December 2026'''. Exact scenario, terrain and session settings have not been independently recorded. Game content: Bohemia Interactive.
+
+Cropped by the contributor; re-encoded as JPEG at quality 95 without changing the cropped image dimensions.

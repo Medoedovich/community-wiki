@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "pending",
+  "wikiUploadStatus": "partial: FIA Selection Warning reported uploaded by user; two arsenal JPEGs pending",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -31,6 +31,47 @@
       "width": 3440,
       "height": 1440,
       "sha256": "da8534e2a4ad16b14b99fe1d9a622b96f26604ab13f6f1c15672db401a1d43ae"
+    }
+  ],
+  "uploadVariants": [
+    {
+      "name": "Arma Reforger FIA Arsenal Placement.jpg",
+      "source": "C:/Users/Phil/Videos/Arma Reforger Tools/Arma_Reforger_FIA_Arsenal_Placement.png",
+      "width": 2599,
+      "height": 1172,
+      "quality": 95,
+      "bytes": 1256717,
+      "sha256": "7e9abc454a25a605fcf9a8918ce6b7a490dfc51c0d485aba49bd560aca4dc1a8",
+      "path": "Upload/Arma Reforger FIA Arsenal Placement.jpg",
+      "sourceCropSha256": "c973a1fb8ba6584bb4a49f672f5842d33ff308c24899fa4e1bedcc89b4e17aee",
+      "uncroppedOriginal": "Arma_Reforger_FIA_Arsenal_Placement_2026-12-21.png",
+      "transformation": "User-provided crop re-encoded as JPEG at quality 95; no resampling or further cropping",
+      "wikiUploadStatus": "pending"
+    },
+    {
+      "name": "Arma Reforger FIA Arsenal Wooded Edge.jpg",
+      "source": "C:/Users/Phil/Videos/Arma Reforger Tools/Arma_Reforger_FIA_Arsenal_Wooded_Edge.png",
+      "width": 1631,
+      "height": 1156,
+      "quality": 95,
+      "bytes": 782587,
+      "sha256": "3b4a3f532b2f3631c126116a23a8c6a2ba670780d1e0024a112372d78c186279",
+      "path": "Upload/Arma Reforger FIA Arsenal Wooded Edge.jpg",
+      "sourceCropSha256": "62607da4665bc56243ba4bce047f8edc4f551e031bfd6e3eb1446e9ce326af89",
+      "uncroppedOriginal": "Arma_Reforger_FIA_Arsenal_Wooded_Edge_2026-12-21.png",
+      "transformation": "User-provided crop re-encoded as JPEG at quality 95; no resampling or further cropping",
+      "wikiUploadStatus": "pending"
+    },
+    {
+      "name": "Arma Reforger FIA Selection Warning.png",
+      "path": "Upload/Arma Reforger FIA Selection Warning.png",
+      "bytes": 61345,
+      "width": 691,
+      "height": 305,
+      "sha256": "8b69b8141a71322593543c2919e313c665c75e5b80c61ef30628ea90b9e0c7ff",
+      "uncroppedOriginal": "Arma_Reforger_FIA_Selection_Warning_2026-12-21.png",
+      "transformation": "User-provided cropped PNG copied unchanged",
+      "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified"
     }
   ]
 }

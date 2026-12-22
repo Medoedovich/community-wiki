@@ -1,47 +1,45 @@
-# Скриншоты FIA — подготовка к загрузке
+# Скриншоты FIA
 
 [← Статьи о фракциях](../../Factions/README.md) · [TODO FIA](../../Factions/FIA/TODO.md)
 
-**Статус:** оригиналы сохранены без обработки; загрузка в Community Wiki ещё не выполнена. Управление браузером не запустилось с ошибкой «failed to write kernel assets: Системе не удается найти указанный путь». Свежие страницы и форма загрузки также недоступны через веб-инструмент. Готовые вставки хранятся отдельно, чтобы до загрузки файлов не добавлять в исходники несуществующие изображения.
+**Статус:** пользователь загрузил предупреждение под именем **Arma Reforger FIA Selection Warning.png**. Для двух кадров арсенала подготовлены обрезанные JPEG меньше указанного пользователем лимита 2 МБ. Их загрузка и публикация вставок ещё ожидаются.
 
-Разрешение каждого изображения — 3440×1440; размеры файлов и SHA-256 сохранены в [manifest.json](manifest.json). Снимки предоставлены пользователем, получены из Arma Reforger Tools; на кадрах указана версия 1.9.0.42 (Steam). Дата 2026-12-21 взята из исходных имён. Точный сценарий, карта, настройки и отсутствие модов не зафиксированы.
+## Готовые файлы для вики
 
-## Файлы для загрузки
+| Изображение | Размер | Разрешение | Описание для формы |
+| --- | --- | --- | --- |
+| [Arma Reforger FIA Arsenal Placement.jpg](<Upload/Arma Reforger FIA Arsenal Placement.jpg>) | 1 256 717 байт | 2599×1172 | [English](<Upload/Arma Reforger FIA Arsenal Placement.description.en.wiki>) |
+| [Arma Reforger FIA Arsenal Wooded Edge.jpg](<Upload/Arma Reforger FIA Arsenal Wooded Edge.jpg>) | 782 587 байт | 1631×1156 | [English](<Upload/Arma Reforger FIA Arsenal Wooded Edge.description.en.wiki>) |
+| [Arma Reforger FIA Selection Warning.png](<Upload/Arma Reforger FIA Selection Warning.png>) — уже загружен пользователем | 61 345 байт | 691×305 | [English](<Upload/Arma Reforger FIA Selection Warning.description.en.wiki>) |
 
-| Изображение | Описание для формы загрузки | Upload summary |
-| --- | --- | --- |
-| [Arma_Reforger_FIA_Arsenal_Placement_2026-12-21.png](Arma_Reforger_FIA_Arsenal_Placement_2026-12-21.png) | [English](Arma_Reforger_FIA_Arsenal_Placement_2026-12-21.description.en.wiki) | Upload a wooded-edge ammunition supply point placement screenshot |
-| [Arma_Reforger_FIA_Arsenal_Wooded_Edge_2026-12-21.png](Arma_Reforger_FIA_Arsenal_Wooded_Edge_2026-12-21.png) | [English](Arma_Reforger_FIA_Arsenal_Wooded_Edge_2026-12-21.description.en.wiki) | Upload a screenshot of an ammunition supply point among trees |
-| [Arma_Reforger_FIA_Selection_Warning_2026-12-21.png](Arma_Reforger_FIA_Selection_Warning_2026-12-21.png) | [English](Arma_Reforger_FIA_Selection_Warning_2026-12-21.description.en.wiki) | Upload the FIA selection warning screenshot |
+Пользователь обрезал кадры сам. Два JPEG созданы из этих обрезанных PNG с качеством 95%, без изменения разрешения и дополнительной обрезки; текст меню проверен визуально. PNG предупреждения скопирован без изменений. JPEG использует сжатие с потерями. Полные исходные PNG сохранены рядом в этой папке как архивные оригиналы; они не предназначены для загрузки при лимите 2 МБ. Хеши, размеры и связь с оригиналами — в [manifest.json](manifest.json). Версия 1.9.0.42 (Steam) и дата 2026-12-21 взяты из полных кадров/их имён; точный сценарий, карта, настройки и отсутствие модов не зафиксированы.
 
-1. Открыть [Special:Upload](https://community.bistudio.com/wiki/Special:Upload) и загрузить три PNG по очереди под подготовленными именами. Если имя занято другим изображением, выбрать свободное и заменить его во вставках.
-2. В описание скопировать соответствующий файл description.en.wiki. Авторские права на игру принадлежат Bohemia Interactive; в форме выбрать предусмотренное этой вики оформление лицензии игрового скриншота. Шаблон лицензии здесь не придуман и не проставлен автоматически.
-3. Проверить страницы загруженных файлов и только после этого добавить вставки в актуальные исходники статей. Не заменять весь опубликованный текст старой копией: свежий исходник вики сейчас не удалось прочитать.
+1. Загрузить два JPEG из подпапки Upload через [Special:Upload](https://community.bistudio.com/wiki/Special:Upload) под указанными именами. Если выбранное имя занято другим изображением, выбрать свободное и заменить его во вставках. Предупреждение повторно загружать не нужно.
+2. Для каждого JPEG скопировать соответствующее английское описание и выбрать предусмотренное этой вики оформление лицензии игрового скриншота. Upload summary: `Upload a wooded-edge ammunition supply point placement screenshot` для обзора и `Upload a screenshot of an ammunition supply point among trees` для крупного плана.
+3. Проверить страницы файлов и вставить разметку в актуальные исходники статей. Свежий исходник вики прочитать не удалось; точечные вставки сохранят изменения других редакторов.
 
-## Вставки в статьи
+## Tasks and tactics
 
-### Tasks and tactics
-
-[Статья](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Tasks_and_tactics), раздел **Concealed arsenal at a base edge**, после вводного абзаца, перед нумерованными шагами:
+[Статья](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Tasks_and_tactics), раздел **Concealed arsenal at a base edge**, после вводного абзаца и перед шагами:
 
 - [Вставка EN](Tasks-and-tactics.insert.en.wiki)
 - [Вставка RU](Tasks-and-tactics.insert.ru.wiki)
 
-После загрузки удалить из вводного абзаца слова «and the example screenshot», сохранив статус полного теста: «a complete build–capture–purchase test is still pending». В русском исходнике заменить «полный цикл строительства, захвата и покупки, а также скриншот примера ещё ожидаются» на «полный цикл строительства, захвата и покупки ещё ожидается».
+После загрузки заменить конец вводного абзаца на «a complete build–capture–purchase test is still pending», убрав ожидание скриншота. В русском исходнике заменить «полный цикл строительства, захвата и покупки, а также скриншот примера ещё ожидаются» на «полный цикл строительства, захвата и покупки ещё ожидается».
 
 **Summary:** `Illustrate a concealed arsenal and its placement at a wooded base edge`
 
-### Spawning
+## Spawning
 
-[Статья](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Spawning), раздел **Deployment options**, перед первым абзацем. Предупреждение относится к выбору FIA, а не к условиям отдельных точек возрождения:
+[Статья](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Spawning), раздел **Deployment options**, перед первым абзацем. Имя во вставке уже совпадает с загруженным пользователем файлом:
 
 - [Вставка EN](Spawning.insert.en.wiki)
 - [Вставка RU](Spawning.insert.ru.wiki)
 
 **Summary:** `Add a screenshot of the FIA selection warning`
 
-## Что ещё проверить
+## Оставшиеся проверки
 
-Два строительных кадра показывают предпросмотр размещения и вид пункта среди деревьев. Они не показывают смену владельца базы, покупки вражеского снаряжения, списание при покупке или XP за доставку. Значения панели базы не выдаём за счётчик арсенала. Разницу запасов между двумя кадрами не объявляем контролируемым измерением стоимости. Полный цикл проверки остаётся в TODO.
+Кадры не показывают смену владельца базы, покупки вражеского снаряжения, списание при покупке или XP за доставку. Значения панели базы не выдаём за счётчик арсенала. Разницу запасов между кадрами не объявляем контролируемым измерением стоимости. Полный цикл проверки остаётся в TODO.
 
-После загрузки и вставки обновить статус в этом файле, manifest.json и TODO FIA, а затем синхронизировать основные EN/RU исходники и drafts.
+После загрузки и вставки обновить статусы в manifest.json и TODO FIA, затем синхронизировать основные EN/RU исходники и drafts.
