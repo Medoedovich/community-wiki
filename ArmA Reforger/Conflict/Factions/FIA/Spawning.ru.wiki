@@ -22,6 +22,8 @@
 
 === Варианты появления ===
 
+[[File:Arma Reforger FIA Selection Warning.png|thumb|center|600px|Предупреждение при выборе FIA в Deployment Setup (Arma Reforger Tools 1.9.0.42).]]
+
 После выбора FIA используйте доступную точку в меню появления и '''случайный комплект (Randomized loadout)''' фракции. Настроены следующие варианты:
 
 {| class="wikitable"

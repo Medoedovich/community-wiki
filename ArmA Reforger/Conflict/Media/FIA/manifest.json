@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "partial: FIA Selection Warning reported uploaded by user; two arsenal JPEGs pending",
+  "wikiUploadStatus": "all three upload variants uploaded, reported by user; not independently verified",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -46,7 +46,8 @@
       "sourceCropSha256": "c973a1fb8ba6584bb4a49f672f5842d33ff308c24899fa4e1bedcc89b4e17aee",
       "uncroppedOriginal": "Arma_Reforger_FIA_Arsenal_Placement_2026-12-21.png",
       "transformation": "User-provided crop re-encoded as JPEG at quality 95; no resampling or further cropping",
-      "wikiUploadStatus": "pending"
+      "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified",
+      "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Arsenal_Placement.jpg"
     },
     {
       "name": "Arma Reforger FIA Arsenal Wooded Edge.jpg",
@@ -60,7 +61,8 @@
       "sourceCropSha256": "62607da4665bc56243ba4bce047f8edc4f551e031bfd6e3eb1446e9ce326af89",
       "uncroppedOriginal": "Arma_Reforger_FIA_Arsenal_Wooded_Edge_2026-12-21.png",
       "transformation": "User-provided crop re-encoded as JPEG at quality 95; no resampling or further cropping",
-      "wikiUploadStatus": "pending"
+      "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified",
+      "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Arsenal_Wooded_Edge.jpg"
     },
     {
       "name": "Arma Reforger FIA Selection Warning.png",
@@ -71,7 +73,9 @@
       "sha256": "8b69b8141a71322593543c2919e313c665c75e5b80c61ef30628ea90b9e0c7ff",
       "uncroppedOriginal": "Arma_Reforger_FIA_Selection_Warning_2026-12-21.png",
       "transformation": "User-provided cropped PNG copied unchanged",
-      "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified"
+      "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified",
+      "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Selection_Warning.png"
     }
-  ]
+  ],
+  "articleSourceStatus": "screenshots integrated into full EN/RU Tasks and tactics and Spawning sources; wiki article publication pending"
 }

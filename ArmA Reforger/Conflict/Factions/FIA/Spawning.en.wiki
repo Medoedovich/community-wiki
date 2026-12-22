@@ -22,6 +22,8 @@ For total XP, rank penalties and faction changes, see {{Link|Arma Reforger:Confl
 
 === Deployment options ===
 
+[[File:Arma Reforger FIA Selection Warning.png|thumb|center|600px|FIA selection warning in Deployment Setup (Arma Reforger Tools 1.9.0.42).]]
+
 After selecting FIA, use an available point in the deployment menu and the faction's '''Randomized loadout'''. The configured options are:
 
 {| class="wikitable"
