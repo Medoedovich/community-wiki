@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "three earlier images uploaded as previously reported; Shopping List prepared but not uploaded, corrected by user",
+  "wikiUploadStatus": "three earlier images uploaded as previously reported; Shopping List and weapon cache photo prepared but not uploaded",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -77,8 +77,8 @@
       "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Selection_Warning.png"
     },
     {
-      "name": "Arma Reforger FIA Shopping List Annotated.png",
-      "path": "Upload/Arma Reforger FIA Shopping List Annotated.png",
+      "name": "Arma Reforger FIA Shopping List.png",
+      "path": "Upload/Arma Reforger FIA Shopping List.png",
       "bytes": 1456323,
       "width": 1731,
       "height": 909,
@@ -86,13 +86,28 @@
       "originalSource": "Arma Reforger FIA Shopping List.original.png",
       "originalSha256": "fccd209054ceb0b42fc3181928798fb4bb462f302e8d832e055f4b0dcea5d300",
       "transformation": "AI-assisted bottom crop and two yellow rectangular outlines with built-in imagegen; not pixel-identical to source",
-      "wikiUploadStatus": "not uploaded: user corrected previous report; upload currently blocked",
+      "wikiUploadStatus": "pending; user arranged help from moderator Lou Montana, upload not yet confirmed",
       "editNotes": "Shopping-List-edit.md",
       "articleSource": "Factions/FIA/Weapon-caches.en.wiki",
-      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Shopping_List_Annotated.png"
+      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Shopping_List.png",
+      "previousPreparedName": "Arma Reforger FIA Shopping List Annotated.png"
+    },
+    {
+      "name": "Arma Reforger FIA Weapon Cache.jpg",
+      "bytes": 1049022,
+      "width": 2008,
+      "height": 1310,
+      "quality": 95,
+      "sha256": "5570b06c9d7b8c9864ae5fa4e7a78671cfc08f206056bd39cf511d00c78cb9a2",
+      "originalSha256": "61d37fd765d48cafb06bebc62ea2e33e299264aadb00052dfbf9c951cb0a8f45",
+      "path": "Upload/Arma Reforger FIA Weapon Cache.jpg",
+      "originalSource": "Arma Reforger FIA Weapon Cache.original.png",
+      "transformation": "User-provided crop re-encoded as JPEG without resampling or further cropping; no annotations or content edits",
+      "wikiUploadStatus": "pending",
+      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache.jpg"
     }
   ],
-  "articleSourceStatus": "Tasks and tactics and Spawning published as previously reported; Weapon caches draft prepared with a planned Shopping List image reference; upload and article update deferred",
+  "articleSourceStatus": "Weapon caches EN/RU draft prepared with two future images and hover instructions; publication deferred until files are uploaded",
   "publicationWorkflow": "prepare screenshots, descriptions, EN/RU article sources and summaries locally; user will upload and publish after access is restored",
   "uploadBlock": "User supplied a Cloudflare blocked page for Special:Upload and contacted the official wiki Discord channel. Exact cause and any per-user image quota are unconfirmed."
 }

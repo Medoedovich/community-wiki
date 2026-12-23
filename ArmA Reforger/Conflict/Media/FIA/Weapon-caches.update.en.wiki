@@ -1,4 +1,7 @@
 <!-- Replace the first paragraph under Shopping List with the paragraph below, followed by the image. Keep the remaining section text. Finding a cache and Troubleshooting also have small hover-instruction updates in the full source. -->
 The Shopping List is included in the configured {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA starting loadout}}. On PC, open your inventory and hover the mouse cursor over the Shopping List to display the coordinates in its tooltip. The script supplies this item description directly.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Shopping List inventory description}}.</ref>
 
-[[File:Arma Reforger FIA Shopping List Annotated.png|thumb|center|640px|Hover over the Shopping List in your inventory to display weapon-cache coordinates. Yellow outlines highlight the item and its tooltip (annotated inventory illustration).]]
+[[File:Arma Reforger FIA Shopping List.png|thumb|center|640px|Hover over the Shopping List in your inventory to display weapon-cache coordinates. Yellow outlines highlight the item and its tooltip (annotated inventory illustration).]]
+
+<!-- Add the following image at the end of Finding a cache, before Getting equipment. -->
+[[File:Arma Reforger FIA Weapon Cache.jpg|thumb|center|640px|A FIA weapon cache in the forest with the Open arsenal interaction.]]

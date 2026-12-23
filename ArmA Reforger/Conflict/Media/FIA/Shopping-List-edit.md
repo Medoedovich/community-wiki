@@ -1,6 +1,6 @@
 # Shopping List: файл для загрузки
 
-- [Готовый PNG](<Upload/Arma Reforger FIA Shopping List Annotated.png>) — 1 456 323 байт, 1731×909, меньше 2 000 000 байт.
+- [Готовый PNG](<Upload/Arma Reforger FIA Shopping List.png>) — 1 456 323 байт, 1731×909, меньше 2 000 000 байт.
 - [Исходный пользовательский кадр](<Arma Reforger FIA Shopping List.original.png>), сохранён без изменений.
 - [Описание для формы загрузки](<Upload/Arma Reforger FIA Shopping List Annotated.description.en.wiki>).
 - Upload summary: `Upload an annotated FIA Shopping List inventory illustration`.
@@ -9,12 +9,14 @@
 
 Статус исправлен по уточнению пользователя: файл подготовлен, но не загружен. Special:Upload показывает блокировку Cloudflare; пользователь уже обратился в официальный Discord. Причина и лимит количества изображений не установлены. Изображение и уточнение про наведение курсора сохранены в полных EN/RU черновиках Weapon caches; загрузка файла и публикация статьи отложены до восстановления доступа. Для аннотации использован встроенный imagegen. Результат имеет разрешение 1731×909; это AI-assisted правка с перерисовкой, а не побитово точная обрезка. Визуально сверены названия, пять строк координат и масса предмета.
 
+Пользователь договорился с Lou Montana о помощи с загрузкой; фактическая загрузка ещё не подтверждена. Планируемое имя на вики: `Arma Reforger FIA Shopping List.png`, как в пользовательской папке «Опубликовать».
+
 ## Публикация Weapon caches
 
 - [Страница](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Weapon_caches).
 - [Полный исходник EN](../../Factions/FIA/Weapon-caches.en.wiki) · [RU](../../Factions/FIA/Weapon-caches.ru.wiki).
 - [Точечная вставка EN](Weapon-caches.update.en.wiki) · [RU](Weapon-caches.update.ru.wiki). Свежий исходник вики недоступен для автоматической сверки: вставить в актуальный текст при наличии других изменений.
-- **Summary:** `Add an annotated Shopping List image and clarify hover-to-view coordinates`
+- **Summary:** `Illustrate FIA weapon caches and clarify Shopping List hover coordinates`
 
 В черновиках ссылка на будущее изображение размещена после первого абзаца Shopping List; инструкция уточнена также в Finding a cache и Troubleshooting. После восстановления доступа сначала загрузить изображение, затем сохранить правку статьи.
 

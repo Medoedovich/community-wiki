@@ -27,7 +27,7 @@ For purchase-rank requirements and personal allocation, see {{Link|Arma Reforger
 
 The Shopping List is included in the configured {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA starting loadout}}. On PC, open your inventory and hover the mouse cursor over the Shopping List to display the coordinates in its tooltip. The script supplies this item description directly.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Shopping List inventory description}}.</ref>
 
-[[File:Arma Reforger FIA Shopping List Annotated.png|thumb|center|640px|Hover over the Shopping List in your inventory to display weapon-cache coordinates. Yellow outlines highlight the item and its tooltip (annotated inventory illustration).]]
+[[File:Arma Reforger FIA Shopping List.png|thumb|center|640px|Hover over the Shopping List in your inventory to display weapon-cache coordinates. Yellow outlines highlight the item and its tooltip (annotated inventory illustration).]]
 
 When a note is initialised, the server copies the manager's list of successfully spawned caches into it. Players do not receive individually selected subsets. The note contains coordinates, not a live report of the caches' remaining supplies.<ref name="note">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteComponent.c#L1-L36|Filling the note}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheManagerComponent.c#L111-L143|Recording and copying cache coordinates}}.</ref>
 
@@ -40,6 +40,8 @@ When a note is initialised, the server copies the manager's list of successfully
 # Travel to their intersecting grid square, then search the area for the cache's wooden arsenal boxes.
 
 The coordinates identify a '''100 × 100 m square''', rather than an exact point. For example, <code>042 087</code> means easting 042, northing 087; this is an illustration, not a fixed cache location. Cache positions are selected from the scenario's candidate pool at the start of the game. The number and locations depend on the scenario; a list from another match is not a reliable route.<ref name="manager">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheManagerComponent.c#L36-L143|Scenario pool, random selection and grid recording}}; <code>SCR_MapEntity.GetGridPos</code>, installed 1.9.0.42 scripts.</ref>
+
+[[File:Arma Reforger FIA Weapon Cache.jpg|thumb|center|640px|A FIA weapon cache in the forest with the Open arsenal interaction.]]
 
 === Getting equipment ===
 
