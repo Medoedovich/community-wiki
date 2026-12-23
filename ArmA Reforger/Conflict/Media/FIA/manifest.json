@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "all three upload variants uploaded, reported by user; not independently verified",
+  "wikiUploadStatus": "three previous variants uploaded, reported by user; annotated Shopping List pending",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -75,6 +75,19 @@
       "transformation": "User-provided cropped PNG copied unchanged",
       "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified",
       "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Selection_Warning.png"
+    },
+    {
+      "name": "Arma Reforger FIA Shopping List Annotated.png",
+      "path": "Upload/Arma Reforger FIA Shopping List Annotated.png",
+      "bytes": 1456323,
+      "width": 1731,
+      "height": 909,
+      "sha256": "9d7cc0c129ebf1a0298ea61134361a5320e4c04cb8b6ce29c455d716281cc912",
+      "originalSource": "Arma Reforger FIA Shopping List.original.png",
+      "originalSha256": "fccd209054ceb0b42fc3181928798fb4bb462f302e8d832e055f4b0dcea5d300",
+      "transformation": "AI-assisted bottom crop and two yellow rectangular outlines with built-in imagegen; not pixel-identical to source",
+      "wikiUploadStatus": "pending",
+      "editNotes": "Shopping-List-edit.md"
     }
   ],
   "articleSourceStatus": "screenshots integrated into full EN/RU Tasks and tactics and Spawning sources; wiki article publication pending"
