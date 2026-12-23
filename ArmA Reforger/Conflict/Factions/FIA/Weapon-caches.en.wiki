@@ -49,6 +49,8 @@ The coordinates identify a '''100 × 100 m square''', rather than an exact point
 # Choose equipment from the FIA arsenal catalogue. Check the displayed supply cost, any item requirements and available inventory space.
 # Obtain the items you need and check the cache's remaining supplies before taking more.
 
+[[File:Arma Reforger FIA Weapon Cache Arsenal.png|thumb|center|400px|The equipment catalogue of a FIA weapon cache, showing item prices, supplies and the player's MSAR.]]
+
 The cache offers equipment through the FIA catalogue; it is not simply a fixed pile of loot. The official introduction describes clothing, weapons, ammunition, mines, medical items and deployable tents.<ref name="update">{{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 Update}}, Bohemia Interactive. This announcement describes the introduction of playable FIA; current quantities below come from the 1.9.0.42 configuration.</ref>
 
 The standard cache prefab has its '''own supply container starting at 50, with a capacity of 300'''. These are prefab defaults, not a promise about the stock found on arrival. Purchases, deliveries, scenario overrides and eligible nearby resource storage can affect the available amount. Saving a loadout at this cache is disabled in its configuration.<ref name="cache">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Props/Military/Arsenal/ArsenalBoxes/FIA/Campaign_Cache_FIA.et|Campaign_Cache_FIA.et}}, inherited configuration in Arma Reforger 1.9.0.42. Prefab links require Arma Reforger Tools.</ref>

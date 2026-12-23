@@ -1,0 +1,3 @@
+The equipment catalogue of a FIA weapon cache, showing item prices, arsenal supply indicators and the player's separate MSAR. This is the catalogue interface, not a before-and-after demonstration of a purchase.
+
+Source: cropped screenshot supplied by Medoedovich. Game content: Bohemia Interactive. The supplied PNG is copied unchanged, without resizing or additional annotations. Game version, scenario and session settings are not visible in this crop and have not been independently recorded for this image.

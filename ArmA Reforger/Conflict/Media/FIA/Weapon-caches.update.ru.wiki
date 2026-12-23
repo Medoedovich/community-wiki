@@ -5,3 +5,6 @@ Shopping List включён в настроенный {{Link|Arma Reforger:Conf
 
 <!-- Add the following image at the end of Finding a cache, before Getting equipment. -->
 [[File:Arma Reforger FIA Weapon Cache.jpg|thumb|center|640px|Тайник оружия FIA в лесу с подсказкой взаимодействия Open arsenal.]]
+
+<!-- Add the following image after the numbered Getting equipment steps. -->
+[[File:Arma Reforger FIA Weapon Cache Arsenal.png|thumb|center|400px|Каталог снаряжения тайника FIA: цены предметов, припасы и личный лимит MSAR игрока.]]

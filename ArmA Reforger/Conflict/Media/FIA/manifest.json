@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "three earlier images uploaded as previously reported; Shopping List and weapon cache photo prepared but not uploaded",
+  "wikiUploadStatus": "three earlier images uploaded as previously reported; three Weapon caches images prepared but not uploaded",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -86,7 +86,7 @@
       "originalSource": "Arma Reforger FIA Shopping List.original.png",
       "originalSha256": "fccd209054ceb0b42fc3181928798fb4bb462f302e8d832e055f4b0dcea5d300",
       "transformation": "AI-assisted bottom crop and two yellow rectangular outlines with built-in imagegen; not pixel-identical to source",
-      "wikiUploadStatus": "pending; user arranged help from moderator Lou Montana, upload not yet confirmed",
+      "wikiUploadStatus": "pending; user reports moderator Lou Montana is also unable to upload",
       "editNotes": "Shopping-List-edit.md",
       "articleSource": "Factions/FIA/Weapon-caches.en.wiki",
       "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Shopping_List.png",
@@ -105,9 +105,22 @@
       "transformation": "User-provided crop re-encoded as JPEG without resampling or further cropping; no annotations or content edits",
       "wikiUploadStatus": "pending",
       "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache.jpg"
+    },
+    {
+      "name": "Arma Reforger FIA Weapon Cache Arsenal.png",
+      "path": "Upload/Arma Reforger FIA Weapon Cache Arsenal.png",
+      "bytes": 359973,
+      "width": 519,
+      "height": 905,
+      "sha256": "d1fcfc51e4b5c1009529c27f65aa1c365b2f9dba6720bf9210efbbb96266f9ae",
+      "originalSource": "C:/Users/Phil/AppData/Local/Temp/codex-clipboard-8018cc6e-831d-4cd8-aa48-fdc188ab6b26.png",
+      "transformation": "User-supplied cropped PNG copied unchanged",
+      "wikiUploadStatus": "pending; local preparation only",
+      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache_Arsenal.png",
+      "articleSource": "Factions/FIA/Weapon-caches.en.wiki"
     }
   ],
-  "articleSourceStatus": "Weapon caches EN/RU draft prepared with two future images and hover instructions; publication deferred until files are uploaded",
+  "articleSourceStatus": "Weapon caches EN/RU draft prepared with Shopping List, exterior cache and arsenal catalogue images; hover instructions clarified; publication deferred",
   "publicationWorkflow": "prepare screenshots, descriptions, EN/RU article sources and summaries locally; user will upload and publish after access is restored",
-  "uploadBlock": "User supplied a Cloudflare blocked page for Special:Upload and contacted the official wiki Discord channel. Exact cause and any per-user image quota are unconfirmed."
+  "uploadBlock": "User reports that both the user and moderator Lou Montana encounter the same upload block. Cause and any per-user image quota remain unconfirmed. Preparation continues locally."
 }
