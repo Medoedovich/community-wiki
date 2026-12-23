@@ -25,7 +25,9 @@ For purchase-rank requirements and personal allocation, see {{Link|Arma Reforger
 
 === Shopping List ===
 
-The Shopping List is included in the configured {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA starting loadout}}. Open your inventory and select it to read the coordinates in its item description; its script supplies the description directly.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Shopping List inventory description}}.</ref>
+The Shopping List is included in the configured {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA starting loadout}}. On PC, open your inventory and hover the mouse cursor over the Shopping List to display the coordinates in its tooltip. The script supplies this item description directly.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Shopping List inventory description}}.</ref>
+
+[[File:Arma Reforger FIA Shopping List Annotated.png|thumb|center|640px|Hover over the Shopping List in your inventory to display weapon-cache coordinates. Yellow outlines highlight the item and its tooltip (annotated inventory illustration).]]
 
 When a note is initialised, the server copies the manager's list of successfully spawned caches into it. Players do not receive individually selected subsets. The note contains coordinates, not a live report of the caches' remaining supplies.<ref name="note">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteComponent.c#L1-L36|Filling the note}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheManagerComponent.c#L111-L143|Recording and copying cache coordinates}}.</ref>
 
@@ -33,7 +35,7 @@ When a note is initialised, the server copies the manager's list of successfully
 
 === Finding a cache ===
 
-# Read a coordinate pair from the Shopping List.
+# Open your inventory, hover over the Shopping List and read a coordinate pair from its tooltip.
 # On the map, find the first value along the easting (X) axis and the second along the northing (Z) axis.
 # Travel to their intersecting grid square, then search the area for the cache's wooden arsenal boxes.
 
@@ -69,7 +71,7 @@ Standard HQC applies a '''0.4 multiplier to the configured refund for items belo
 
 === Troubleshooting ===
 
-* '''No coordinates in the Shopping List:''' cache spawning depends on the scenario. An empty note is not evidence that a cache has run out of supplies.
+* '''No coordinates in the Shopping List:''' first hover over the item in your inventory to display its tooltip. If the description is empty, remember that cache spawning depends on the scenario. An empty note is not evidence that a cache has run out of supplies.
 * '''No box at the apparent coordinate:''' check the order of the coordinates and search the whole 100 m square. Use the list from the current match.
 * '''Cannot obtain an item:''' check its cost, current stock, item requirements and free inventory space.
 * '''Cannot sell an item:''' check its refund eligibility and available supply capacity. The Shopping List is non-refundable; a bag or clothing containing it can also be blocked from sale. Move the list elsewhere before selling the original container.<ref name="note-prefab">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Items/Misc/Caches/Campaign_CacheNote_Base.et|Campaign_CacheNote_Base.et}} and <code>SCR_InventoryMenuUI.DoesSlotContainNonRefundableItems</code>, installed 1.9.0.42 configuration and scripts.</ref>

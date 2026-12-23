@@ -25,7 +25,9 @@
 
 === Shopping List ===
 
-Shopping List включён в настроенный {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|стартовый комплект FIA}}. Откройте инвентарь и выберите список: координаты находятся в описании предмета, которое формирует его скрипт.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Описание Shopping List в инвентаре}}.</ref>
+Shopping List включён в настроенный {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|стартовый комплект FIA}}. На ПК откройте инвентарь и наведите курсор мыши на Shopping List: координаты появятся во всплывающей подсказке. Это описание предмета формирует его скрипт.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Описание Shopping List в инвентаре}}.</ref>
+
+[[File:Arma Reforger FIA Shopping List Annotated.png|thumb|center|640px|Наведите курсор на Shopping List в инвентаре, чтобы увидеть координаты тайников с оружием. Жёлтыми рамками выделены предмет и его подсказка (иллюстрация с аннотациями).]]
 
 При инициализации записки сервер копирует в неё список успешно созданных тайников из менеджера. Игроки не получают индивидуально выбранные подмножества. В записке находятся координаты, а не актуальный отчёт об остатке припасов в тайниках.<ref name="note">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteComponent.c#L1-L36|Заполнение записки}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheManagerComponent.c#L111-L143|Запись и копирование координат тайников}}.</ref>
 
@@ -33,7 +35,7 @@ Shopping List включён в настроенный {{Link|Arma Reforger:Conf
 
 === Поиск тайника ===
 
-# Прочитайте пару координат из Shopping List.
+# Откройте инвентарь, наведите курсор на Shopping List и прочитайте пару координат из подсказки.
 # На карте найдите первое значение по оси восточного смещения (X), второе — по оси северного смещения (Z).
 # Доберитесь до квадрата на их пересечении и осмотрите его в поисках деревянных ящиков арсенала.
 
@@ -69,7 +71,7 @@ Shopping List включён в настроенный {{Link|Arma Reforger:Conf
 
 === Устранение проблем ===
 
-* '''В Shopping List нет координат:''' создание тайников зависит от сценария. Пустая записка не свидетельствует об исчерпании припасов.
+* '''В Shopping List нет координат:''' сначала наведите курсор на предмет в инвентаре, чтобы открыть подсказку. Если описание пустое, учитывайте, что создание тайников зависит от сценария. Пустая записка не свидетельствует об исчерпании припасов.
 * '''По координатам не видно ящиков:''' проверьте порядок координат и осмотрите весь квадрат 100 м. Используйте список текущего матча.
 * '''Не удаётся получить предмет:''' проверьте цену, остаток припасов, требования предмета и свободное место в инвентаре.
 * '''Не удаётся продать предмет:''' проверьте возможность возврата и свободную вместимость для припасов. Shopping List нельзя продать; продажа содержащего его рюкзака или одежды также может блокироваться. Переложите список в сохраняемый контейнер перед продажей прежнего.<ref name="note-prefab">{{Link|enfusion://ResourceManager/~ArmaReforger:Prefabs/Items/Misc/Caches/Campaign_CacheNote_Base.et|Campaign_CacheNote_Base.et}} и <code>SCR_InventoryMenuUI.DoesSlotContainNonRefundableItems</code>, установленные конфигурация и скрипты 1.9.0.42.</ref>

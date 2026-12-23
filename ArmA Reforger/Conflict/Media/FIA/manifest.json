@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "three previous variants uploaded, reported by user; annotated Shopping List pending",
+  "wikiUploadStatus": "all four upload variants uploaded, reported by user; not independently verified",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -86,9 +86,11 @@
       "originalSource": "Arma Reforger FIA Shopping List.original.png",
       "originalSha256": "fccd209054ceb0b42fc3181928798fb4bb462f302e8d832e055f4b0dcea5d300",
       "transformation": "AI-assisted bottom crop and two yellow rectangular outlines with built-in imagegen; not pixel-identical to source",
-      "wikiUploadStatus": "pending",
-      "editNotes": "Shopping-List-edit.md"
+      "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified",
+      "editNotes": "Shopping-List-edit.md",
+      "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Shopping_List_Annotated.png",
+      "articleSource": "Factions/FIA/Weapon-caches.en.wiki"
     }
   ],
-  "articleSourceStatus": "screenshots integrated into full EN/RU Tasks and tactics and Spawning sources; wiki article publication pending"
+  "articleSourceStatus": "screenshots integrated into full EN/RU sources; Tasks and tactics and Spawning published as reported by user; Weapon caches update pending publication"
 }

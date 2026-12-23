@@ -7,7 +7,16 @@
 - Подпись EN: `Hover over the Shopping List in your inventory to display weapon-cache coordinates.`
 - Подпись RU: «Наведите курсор на Shopping List в инвентаре, чтобы увидеть координаты тайников с оружием».
 
-Статус: подготовлено локально; этот файл ещё не загружен в вики и не добавлен в исходник статьи. Для аннотации использован встроенный imagegen. Результат имеет разрешение 1731×909; это AI-assisted правка с перерисовкой, а не побитово точная обрезка. Визуально сверены названия, пять строк координат и масса предмета.
+Статус: пользователь сообщил о загрузке файла. Изображение и уточнение про наведение курсора добавлены в полные EN/RU исходники Weapon caches; сохранение изменений статьи на вики ещё ожидается. Для аннотации использован встроенный imagegen. Результат имеет разрешение 1731×909; это AI-assisted правка с перерисовкой, а не побитово точная обрезка. Визуально сверены названия, пять строк координат и масса предмета.
+
+## Публикация Weapon caches
+
+- [Страница](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Weapon_caches).
+- [Полный исходник EN](../../Factions/FIA/Weapon-caches.en.wiki) · [RU](../../Factions/FIA/Weapon-caches.ru.wiki).
+- [Точечная вставка EN](Weapon-caches.update.en.wiki) · [RU](Weapon-caches.update.ru.wiki). Свежий исходник вики недоступен для автоматической сверки: вставить в актуальный текст при наличии других изменений.
+- **Summary:** `Add an annotated Shopping List image and clarify hover-to-view coordinates`
+
+Изображение размещено после первого абзаца Shopping List; инструкция уточнена также в Finding a cache и Troubleshooting.
 
 ## Промпт
 
