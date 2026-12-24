@@ -79,18 +79,34 @@
     {
       "name": "Arma Reforger FIA Shopping List.png",
       "path": "Upload/Arma Reforger FIA Shopping List.png",
-      "bytes": 1456323,
-      "width": 1731,
-      "height": 909,
-      "sha256": "9d7cc0c129ebf1a0298ea61134361a5320e4c04cb8b6ce29c455d716281cc912",
-      "originalSource": "Arma Reforger FIA Shopping List.original.png",
-      "originalSha256": "fccd209054ceb0b42fc3181928798fb4bb462f302e8d832e055f4b0dcea5d300",
-      "transformation": "AI-assisted bottom crop and two yellow rectangular outlines with built-in imagegen; not pixel-identical to source",
-      "wikiUploadStatus": "pending; user reports moderator Lou Montana is also unable to upload",
+      "bytes": 1306812,
+      "width": 1224,
+      "height": 1285,
+      "sha256": "b994a70b7e96a4844f4d0ffef5005c555fbab6e25b49bbbf630a5e4e74c09a48",
+      "originalSource": "Arma Reforger FIA Shopping List 102032.original.png",
+      "originalSha256": "ef2788922d06d978392f51079ab534eeccaff4677cd04cf7e9dd37b169ae6743",
+      "transformation": "New user-provided Shoulder Bag crop annotated with two yellow outlines using built-in imagegen; AI-assisted illustration, not pixel-identical to source",
+      "wikiUploadStatus": "pending; new map-matching version prepared locally, no upload confirmation",
       "editNotes": "Shopping-List-edit.md",
-      "articleSource": "Factions/FIA/Weapon-caches.en.wiki",
+      "articleSource": "Factions/FIA/Weapon-caches.planned.en.wiki",
       "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Shopping_List.png",
-      "previousPreparedName": "Arma Reforger FIA Shopping List Annotated.png"
+      "previousPreparedName": "Arma Reforger FIA Shopping List Annotated.png",
+      "supersededVersion": {
+        "path": "Upload/Arma Reforger FIA Shopping List Annotated.png",
+        "bytes": 1456323,
+        "width": 1731,
+        "height": 909,
+        "sha256": "9d7cc0c129ebf1a0298ea61134361a5320e4c04cb8b6ce29c455d716281cc912",
+        "originalSource": "Arma Reforger FIA Shopping List.original.png",
+        "originalSha256": "fccd209054ceb0b42fc3181928798fb4bb462f302e8d832e055f4b0dcea5d300"
+      },
+      "coordinateExample": [
+        "102 032",
+        "063 019",
+        "061 051",
+        "045 046",
+        "089 028"
+      ]
     },
     {
       "name": "Arma Reforger FIA Weapon Cache.jpg",
@@ -122,5 +138,6 @@
   ],
   "articleSourceStatus": "Weapon caches update with exterior photo and hover instructions published as reported by user; current EN/RU sources add uploaded arsenal interface; Shopping List remains in .planned only",
   "publicationWorkflow": "prepare a publication version containing only confirmed uploaded images; preserve pending-image material in separate planned drafts; user publishes manually",
-  "uploadBlock": "User reports that both the user and moderator Lou Montana encounter the same upload block. Cause and any per-user image quota remain unconfirmed. Preparation continues locally."
+  "uploadBlock": "User reports that both the user and moderator Lou Montana encounter the same upload block. Cause and any per-user image quota remain unconfirmed. Preparation continues locally.",
+  "markerVisibility": "Confirmed by user: placed map markers can be seen by other FIA players. No additional second-player verification requested or planned."
 }

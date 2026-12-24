@@ -1,27 +1,27 @@
-# Shopping List: файл для загрузки
+# Shopping List: новый пример 102 032
 
-- [Готовый PNG](<Upload/Arma Reforger FIA Shopping List.png>) — 1 456 323 байт, 1731×909, меньше 2 000 000 байт.
-- [Исходный пользовательский кадр](<Arma Reforger FIA Shopping List.original.png>), сохранён без изменений.
-- [Описание для формы загрузки](<Upload/Arma Reforger FIA Shopping List Annotated.description.en.wiki>).
-- Upload summary: `Upload an annotated FIA Shopping List inventory illustration`.
-- Подпись EN: `Hover over the Shopping List in your inventory to display weapon-cache coordinates.`
-- Подпись RU: «Наведите курсор на Shopping List в инвентаре, чтобы увидеть координаты тайников с оружием».
+- [Готовый PNG](<Upload/Arma Reforger FIA Shopping List.png>) — 1306812 байт, 1224×1285, меньше 2 МБ.
+- [Новый пользовательский исходник](<Arma Reforger FIA Shopping List 102032.original.png>) сохранён без изменений.
+- [Описание для загрузки](<Upload/Arma Reforger FIA Shopping List.description.en.wiki>).
+- Планируемое имя на вики: `Arma Reforger FIA Shopping List.png`.
+- Upload summary: `Upload an annotated FIA Shopping List example matching grid 102 032`.
 
-Статус исправлен по уточнению пользователя: файл подготовлен, но не загружен. Special:Upload показывает блокировку Cloudflare; пользователь уже обратился в официальный Discord. Причина и лимит количества изображений не установлены. Изображение и уточнение про наведение курсора сохранены в полных EN/RU черновиках Weapon caches; загрузка файла и публикация статьи отложены до восстановления доступа. Для аннотации использован встроенный imagegen. Результат имеет разрешение 1731×909; это AI-assisted правка с перерисовкой, а не побитово точная обрезка. Визуально сверены названия, пять строк координат и масса предмета.
+Новая версия показывает Shoulder Bag и координаты 102 032, 063 019, 061 051, 045 046, 089 028. Предмет и подсказка выделены двумя жёлтыми рамками. Подготовлено через встроенный imagegen; текст координат и масса визуально сверены. Это AI-assisted иллюстрация с перерисовкой, а не побитово точная обрезка.
 
-По уточнению пользователя, Lou Montana также не смог загрузить файл из-за той же блокировки; загрузка не выполнена. Планируемое имя на вики: `Arma Reforger FIA Shopping List.png`, как в пользовательской папке «Опубликовать».
+Прежний вариант с другими координатами остаётся в [архивном PNG](<Upload/Arma Reforger FIA Shopping List Annotated.png>) и [старом исходнике](<Arma Reforger FIA Shopping List.original.png>). Для новой серии карт используем этот пример 102 032.
 
-## Плановая публикация Weapon caches
+## Публикация
 
-Shopping List ещё не загружен. Ссылка на него сохранена в файлах .planned; основной исходник для текущей публикации содержит уже загруженные снимок схрона и каталог арсенала. [Текущая правка и статусы](Weapon-cache-upload.md).
+Загрузка новой версии пока не подтверждена. Основная статья со снимком схрона и каталогом уже опубликована по сообщению пользователя; Shopping List пока есть только в [плановом EN](../../Factions/FIA/Weapon-caches.planned.en.wiki) и [RU](../../Factions/FIA/Weapon-caches.planned.ru.wiki).
 
-- [Страница](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Weapon_caches).
-- [Полный исходник EN](../../Factions/FIA/Weapon-caches.planned.en.wiki) · [RU](../../Factions/FIA/Weapon-caches.planned.ru.wiki).
-- [Точечная вставка EN](Weapon-caches.planned.update.en.wiki) · [RU](Weapon-caches.planned.update.ru.wiki). Свежий исходник вики недоступен для автоматической сверки: вставить в актуальный текст при наличии других изменений.
-- **Summary:** `Add cache and arsenal screenshots and clarify Shopping List hover coordinates`
+Подпись EN: `Hover over the Shopping List to display cache coordinates; 102 032 is an example from this match.`
 
-В черновиках ссылка на будущее изображение размещена после первого абзаца Shopping List; инструкция уточнена также в Finding a cache и Troubleshooting. После восстановления доступа сначала загрузить изображение, затем сохранить правку статьи.
+Summary будущей правки: `Add an annotated Shopping List example matching the cache map`
+
+## Метки
+
+По подтверждению пользователя поставленные метки видят другие игроки FIA. Дополнительную проверку вторым игроком не планируем. Видимые на скриншотах значок и подпись Weapon cache — пользовательские примеры, не автоматические обозначения схрона.
 
 ## Промпт
 
-Edit target: the attached real Arma Reforger inventory screenshot. Precise screenshot crop and annotation for an encyclopedia, NOT a redesigned UI. Crop away only the bottom of the screenshot, retaining its full width and the top approximately 410 pixels out of the original 1033: the crop ends just below the Shopping List tooltip at y=400, above the Kolobok Backpack section at y=420. Keep the existing top faction insignia, Volunteer rank, M70 Parka and Pants - Dark Brown headers, inventory cells, Shopping List item and its complete tooltip. Add exactly two thin bright yellow rectangular OUTLINES, about 3 original pixels thick, no fill: one around the tan paper Shopping List item's inventory cell (approximately x=440,y=143,width=78,height=79 in the original 781-pixel-wide screenshot), the other around the full dark Shopping List tooltip (approximately x=440,y=222,width=141,height=180). Do not obscure text with the outlines. Preserve all remaining source imagery and UI text exactly, without changing, inventing, reordering or redrawing icons or contents. In particular preserve the tooltip coordinates verbatim: 022 076; 055 039; 050 104; 112 027; 024 051. Preserve Shopping List and 0.01 kg. No arrows, additional labels, border, zoomed inset, captions or other additions. This is documentary source material. Output a cropped PNG suitable for wiki upload, preferably original crop resolution about 781x410, no additional blank area.
+Edit target: the attached cropped real Arma Reforger inventory screenshot, approximately 339 x 356 pixels. Add exactly TWO thin bright yellow rectangular OUTLINES, no fill. First rectangle follows the inventory cell containing the tan paper Shopping List, approximately x=86,y=87,width=79,height=78 in the supplied crop. Second rectangle follows the entire dark Shopping List tooltip beneath it, approximately x=87,y=165,width=140,height=179. Keep the two outlines distinct and avoid obscuring letters or numbers. Retain the full current crop, Shoulder Bag header, surrounding inventory slots, contents and tooltip. No additional cropping, arrows, labels, decorations or framing. Preserve all UI details and every character of existing text. Verbatim text to preserve: Shoulder Bag; 2.17 kg; Shopping List; 102 032; 063 019; 061 051; 045 046; 089 028; 0.01 kg. Do not copy coordinates from older screenshots. This is a documentary inventory illustration for a wiki, not a UI redesign. Output PNG at the original crop resolution if possible; keep the exact aspect ratio and no extra margins.

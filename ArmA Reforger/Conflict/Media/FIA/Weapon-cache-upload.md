@@ -17,9 +17,9 @@
 
 ## На последующий этап
 
-Shopping List ещё не загружен:
+Новый Shopping List в Shoulder Bag с примером 102 032 ещё не загружен; он согласован с новой серией карт:
 
-- [Подготовленный PNG](<Upload/Arma Reforger FIA Shopping List.png>) · [Описание](<Upload/Arma Reforger FIA Shopping List Annotated.description.en.wiki>).
+- [Подготовленный PNG](<Upload/Arma Reforger FIA Shopping List.png>) · [Описание](<Upload/Arma Reforger FIA Shopping List.description.en.wiki>).
 - [Плановый полный черновик EN](../../Factions/FIA/Weapon-caches.planned.en.wiki) · [RU](../../Factions/FIA/Weapon-caches.planned.ru.wiki).
 - [Плановые вставки EN](Weapon-caches.planned.update.en.wiki) · [RU](Weapon-caches.planned.update.ru.wiki).
 

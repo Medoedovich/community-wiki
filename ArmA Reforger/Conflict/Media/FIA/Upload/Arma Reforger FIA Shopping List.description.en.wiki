@@ -1,0 +1,5 @@
+Annotated inventory illustration based on a cropped screenshot supplied by Medoedovich. Yellow outlines highlight the Shopping List item and its coordinate tooltip in a Shoulder Bag. Hovering over the item shows the list. The example begins with grid 102 032 and matches the accompanying map screenshots from the same example session; cache coordinates vary between matches.
+
+Source: contributor-supplied Arma Reforger screenshot. The associated map frames show version 1.9.0.42 (Steam). Game content: Bohemia Interactive. Exact scenario settings have not been independently recorded.
+
+The two yellow outlines were prepared with the built-in imagegen tool. This is an AI-assisted edited illustration, not a pixel-identical crop. All five coordinate strings and the displayed item mass were visually checked against the supplied source. The original source is preserved in the project archive.
