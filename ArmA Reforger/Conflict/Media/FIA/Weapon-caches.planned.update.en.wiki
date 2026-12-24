@@ -8,3 +8,16 @@ The Shopping List is included in the configured {{Link|Arma Reforger:Conflict/Fa
 
 <!-- Add the following image after the numbered Getting equipment steps. -->
 [[File:Arma Reforger FIA Weapon Cache Arsenal.png|thumb|center|400px|The equipment catalogue of a FIA weapon cache, showing item prices, supplies and the player's MSAR.]]
+
+<!-- Future map-and-marker section; insert under Finding a cache after the exterior image and add its TOC link. -->
+==== Marking a found cache ====
+
+After finding a cache, open the map's marker editor at its location, choose a symbol and colour, and enter a useful label such as '''Weapon cache'''. Use '''Place''' to share the marker with other FIA players; '''Place Private''' is the private option. The example symbol, colour and label are player choices, not an automatic cache marker.
+
+The Shopping List and maps shown here use '''102 032''' from one match. Cache locations can differ in another match; use its current Shopping List.
+
+<gallery mode="packed" heights="200">
+File:Arma Reforger FIA Weapon Cache Map.png|Locate grid 102 032 from the Shopping List. This is an example from one match, not a fixed cache location.
+File:Arma Reforger FIA Weapon Cache Marker Setup.png|Creating a custom marker: the symbol, green colour and Weapon cache label are examples. The editor offers Place and Place Private.
+File:Arma Reforger FIA Weapon Cache Map Marker.png|A player-created Weapon cache marker in the example grid 102 032.
+</gallery>

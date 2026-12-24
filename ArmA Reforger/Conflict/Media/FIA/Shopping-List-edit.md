@@ -8,7 +8,7 @@
 
 Новая версия показывает Shoulder Bag и координаты 102 032, 063 019, 061 051, 045 046, 089 028. Предмет и подсказка выделены двумя жёлтыми рамками. Подготовлено через встроенный imagegen; текст координат и масса визуально сверены. Это AI-assisted иллюстрация с перерисовкой, а не побитово точная обрезка.
 
-Прежний вариант с другими координатами остаётся в [архивном PNG](<Upload/Arma Reforger FIA Shopping List Annotated.png>) и [старом исходнике](<Arma Reforger FIA Shopping List.original.png>). Для новой серии карт используем этот пример 102 032.
+Прежний пример с другими координатами и его проектные копии удалены по просьбе пользователя. Используем новый пример 102 032 и [согласованную серию карт](Map-series-upload.md).
 
 ## Публикация
 
@@ -16,7 +16,7 @@
 
 Подпись EN: `Hover over the Shopping List to display cache coordinates; 102 032 is an example from this match.`
 
-Summary будущей правки: `Add an annotated Shopping List example matching the cache map`
+Summary будущей правки: `Illustrate locating FIA weapon caches and marking them on the map`
 
 ## Метки
 

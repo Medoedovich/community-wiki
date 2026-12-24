@@ -1,0 +1,5 @@
+Creating a custom marker: the symbol, green colour and Weapon cache label are examples. The editor offers Place and Place Private.
+
+Source: Arma Reforger map screenshot supplied and cropped by Medoedovich. Supplied source filename: Arma Reforger Tools_2026.12.24-14.58_1.png. The uncropped frames supplied in the conversation show Everon and version 1.9.0.42 (Steam). This example accompanies the Shopping List beginning with grid 102 032. Exact scenario settings have not been independently recorded. Game content: Bohemia Interactive.
+
+The contributor's cropped PNG is copied unchanged, without additional image editing, resizing or annotations. The marker symbol and label are manually chosen examples. Shared-marker visibility to other FIA players is confirmed by the contributor; no additional second-player test is planned.

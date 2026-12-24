@@ -14,6 +14,7 @@ For purchase-rank requirements and personal allocation, see {{Link|Arma Reforger
 * {{Link|#HQC|HQC}}
 ** {{Link|#Shopping List|Shopping List}}
 ** {{Link|#Finding a cache|Finding a cache}}
+*** {{Link|#Marking a found cache|Marking a found cache}}
 ** {{Link|#Getting equipment|Getting equipment}}
 ** {{Link|#Replenishing supplies|Replenishing supplies}}
 ** {{Link|#Troubleshooting|Troubleshooting}}
@@ -42,6 +43,18 @@ When a note is initialised, the server copies the manager's list of successfully
 The coordinates identify a '''100 × 100 m square''', rather than an exact point. For example, <code>042 087</code> means easting 042, northing 087; this is an illustration, not a fixed cache location. Cache positions are selected from the scenario's candidate pool at the start of the game. The number and locations depend on the scenario; a list from another match is not a reliable route.<ref name="manager">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheManagerComponent.c#L36-L143|Scenario pool, random selection and grid recording}}; <code>SCR_MapEntity.GetGridPos</code>, installed 1.9.0.42 scripts.</ref>
 
 [[File:Arma Reforger FIA Weapon Cache.jpg|thumb|center|640px|A FIA weapon cache in the forest with the Open arsenal interaction.]]
+
+==== Marking a found cache ====
+
+After finding a cache, open the map's marker editor at its location, choose a symbol and colour, and enter a useful label such as '''Weapon cache'''. Use '''Place''' to share the marker with other FIA players; '''Place Private''' is the private option. The example symbol, colour and label are player choices, not an automatic cache marker.
+
+The Shopping List and maps shown here use '''102 032''' from one match. Cache locations can differ in another match; use its current Shopping List.
+
+<gallery mode="packed" heights="200">
+File:Arma Reforger FIA Weapon Cache Map.png|Locate grid 102 032 from the Shopping List. This is an example from one match, not a fixed cache location.
+File:Arma Reforger FIA Weapon Cache Marker Setup.png|Creating a custom marker: the symbol, green colour and Weapon cache label are examples. The editor offers Place and Place Private.
+File:Arma Reforger FIA Weapon Cache Map Marker.png|A player-created Weapon cache marker in the example grid 102 032.
+</gallery>
 
 === Getting equipment ===
 

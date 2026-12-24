@@ -8,3 +8,16 @@ Shopping List включён в настроенный {{Link|Arma Reforger:Conf
 
 <!-- Add the following image after the numbered Getting equipment steps. -->
 [[File:Arma Reforger FIA Weapon Cache Arsenal.png|thumb|center|400px|Каталог снаряжения тайника FIA: цены предметов, припасы и личный лимит MSAR игрока.]]
+
+<!-- Future map-and-marker section; insert under Finding a cache after the exterior image and add its TOC link. -->
+==== Отметка найденного тайника ====
+
+Найдя тайник, откройте редактор меток карты в его расположении, выберите значок и цвет, затем введите понятную подпись, например '''Weapon cache'''. Используйте '''Place''', чтобы поделиться меткой с другими игроками FIA; '''Place Private''' — вариант личной метки. Значок, цвет и подпись из примера выбирает игрок: это не автоматическое обозначение тайника.
+
+Показанные Shopping List и карты используют '''102 032''' из одного матча. В другом матче расположение тайников может отличаться; используйте актуальный Shopping List.
+
+<gallery mode="packed" heights="200">
+File:Arma Reforger FIA Weapon Cache Map.png|Поиск квадрата 102 032 из Shopping List. Это пример из одного матча, а не постоянное расположение тайника.
+File:Arma Reforger FIA Weapon Cache Marker Setup.png|Создание пользовательской метки: значок, зелёный цвет и подпись Weapon cache приведены как пример. В редакторе доступны Place и Place Private.
+File:Arma Reforger FIA Weapon Cache Map Marker.png|Созданная игроком метка Weapon cache в квадрате 102 032 из примера.
+</gallery>

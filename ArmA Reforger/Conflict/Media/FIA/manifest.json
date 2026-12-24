@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "three earlier images, cache exterior and arsenal catalogue uploaded as reported; Shopping List still pending",
+  "wikiUploadStatus": "five earlier images uploaded as previously reported; new Shopping List and three map images pending",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -90,16 +90,6 @@
       "editNotes": "Shopping-List-edit.md",
       "articleSource": "Factions/FIA/Weapon-caches.planned.en.wiki",
       "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Shopping_List.png",
-      "previousPreparedName": "Arma Reforger FIA Shopping List Annotated.png",
-      "supersededVersion": {
-        "path": "Upload/Arma Reforger FIA Shopping List Annotated.png",
-        "bytes": 1456323,
-        "width": 1731,
-        "height": 909,
-        "sha256": "9d7cc0c129ebf1a0298ea61134361a5320e4c04cb8b6ce29c455d716281cc912",
-        "originalSource": "Arma Reforger FIA Shopping List.original.png",
-        "originalSha256": "fccd209054ceb0b42fc3181928798fb4bb462f302e8d832e055f4b0dcea5d300"
-      },
       "coordinateExample": [
         "102 032",
         "063 019",
@@ -134,9 +124,48 @@
       "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified",
       "articleSource": "Factions/FIA/Weapon-caches.en.wiki",
       "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache_Arsenal.png"
+    },
+    {
+      "name": "Arma Reforger FIA Weapon Cache Map.png",
+      "path": "Upload/Arma Reforger FIA Weapon Cache Map.png",
+      "originalSource": "Arma Reforger Tools_2026.12.24-14.58.png",
+      "bytes": 891283,
+      "width": 2298,
+      "height": 1203,
+      "sha256": "874a66d481e54349b706661bd4ce6ab3fafafebdcc2af79550c31f33b3a927af",
+      "transformation": "Contributor-cropped PNG copied unchanged",
+      "wikiUploadStatus": "pending",
+      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache_Map.png",
+      "articleSource": "Factions/FIA/Weapon-caches.planned.en.wiki"
+    },
+    {
+      "name": "Arma Reforger FIA Weapon Cache Marker Setup.png",
+      "path": "Upload/Arma Reforger FIA Weapon Cache Marker Setup.png",
+      "originalSource": "Arma Reforger Tools_2026.12.24-14.58_1.png",
+      "bytes": 269925,
+      "width": 1289,
+      "height": 750,
+      "sha256": "4b47d7d68dd2dec2bb10bbabf72cc48019058551f7b402a4d44f287c0c3944b5",
+      "transformation": "Contributor-cropped PNG copied unchanged",
+      "wikiUploadStatus": "pending",
+      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache_Marker_Setup.png",
+      "articleSource": "Factions/FIA/Weapon-caches.planned.en.wiki"
+    },
+    {
+      "name": "Arma Reforger FIA Weapon Cache Map Marker.png",
+      "path": "Upload/Arma Reforger FIA Weapon Cache Map Marker.png",
+      "originalSource": "Arma Reforger Tools_2026.12.24-14.58_2.png",
+      "bytes": 765806,
+      "width": 2113,
+      "height": 1112,
+      "sha256": "4ffcc28db8a5bc06b5e337d2d7c2ac7d48ee4d6cd0cbc310d3e91787553eef76",
+      "transformation": "Contributor-cropped PNG copied unchanged",
+      "wikiUploadStatus": "pending",
+      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache_Map_Marker.png",
+      "articleSource": "Factions/FIA/Weapon-caches.planned.en.wiki"
     }
   ],
-  "articleSourceStatus": "Weapon caches update with exterior photo and hover instructions published as reported by user; current EN/RU sources add uploaded arsenal interface; Shopping List remains in .planned only",
+  "articleSourceStatus": "main EN/RU Weapon caches with exterior and arsenal published as reported; .planned retains new Shopping List and map-marking sequence pending upload",
   "publicationWorkflow": "prepare a publication version containing only confirmed uploaded images; preserve pending-image material in separate planned drafts; user publishes manually",
   "uploadBlock": "User reports that both the user and moderator Lou Montana encounter the same upload block. Cause and any per-user image quota remain unconfirmed. Preparation continues locally.",
   "markerVisibility": "Confirmed by user: placed map markers can be seen by other FIA players. No additional second-player verification requested or planned."

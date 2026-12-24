@@ -1,5 +1,0 @@
-Annotated illustration based on a contributor-supplied Arma Reforger inventory screenshot. Hovering over the Shopping List displays weapon-cache coordinates. Yellow outlines highlight the item and its tooltip. In the illustrated loadout, the item is carried in the pants.
-
-Source: screenshot supplied by Medoedovich, captured in Arma Reforger Tools, version 1.9.0.42 (Steam), as visible in the uncropped capture named Arma Reforger Tools_2026.12.23-00.58.png. Exact scenario and session settings have not been independently recorded. Game content: Bohemia Interactive.
-
-Editing: bottom crop and yellow-outline annotation prepared with the built-in imagegen tool. This is an AI-assisted edited illustration, not a pixel-identical crop of the original screenshot. The displayed coordinate strings were visually checked against the supplied source. The original source is retained in the project archive.

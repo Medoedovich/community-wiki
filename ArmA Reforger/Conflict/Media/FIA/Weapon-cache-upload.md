@@ -17,10 +17,12 @@
 
 ## На последующий этап
 
+[Новая серия Shopping List и трёх карт: файлы, подписи и Summary](Map-series-upload.md). Всё добавлено только в .planned; загрузка ещё ожидается.
+
 Новый Shopping List в Shoulder Bag с примером 102 032 ещё не загружен; он согласован с новой серией карт:
 
 - [Подготовленный PNG](<Upload/Arma Reforger FIA Shopping List.png>) · [Описание](<Upload/Arma Reforger FIA Shopping List.description.en.wiki>).
 - [Плановый полный черновик EN](../../Factions/FIA/Weapon-caches.planned.en.wiki) · [RU](../../Factions/FIA/Weapon-caches.planned.ru.wiki).
 - [Плановые вставки EN](Weapon-caches.planned.update.en.wiki) · [RU](Weapon-caches.planned.update.ru.wiki).
 
-Плановый черновик сохраняет все три иллюстрации; ссылку на незагруженный Shopping List пока не публикуем. Полная накопленная правка ранее имела Summary: `Add cache and arsenal screenshots and clarify Shopping List hover coordinates`. Для текущей публикации используем отдельный Summary выше.
+Плановый черновик дополнен новым Shopping List и серией карт; ссылку на незагруженный Shopping List пока не публикуем. Полная накопленная правка ранее имела Summary: `Add cache and arsenal screenshots and clarify Shopping List hover coordinates`. Для текущей публикации используем отдельный Summary выше.
