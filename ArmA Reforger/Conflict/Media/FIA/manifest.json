@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "three earlier images uploaded as previously reported; three Weapon caches images prepared but not uploaded",
+  "wikiUploadStatus": "three earlier images and cache exterior uploaded as reported; Shopping List and arsenal catalogue still pending",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -103,8 +103,8 @@
       "path": "Upload/Arma Reforger FIA Weapon Cache.jpg",
       "originalSource": "Arma Reforger FIA Weapon Cache.original.png",
       "transformation": "User-provided crop re-encoded as JPEG without resampling or further cropping; no annotations or content edits",
-      "wikiUploadStatus": "pending",
-      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache.jpg"
+      "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified",
+      "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache.jpg"
     },
     {
       "name": "Arma Reforger FIA Weapon Cache Arsenal.png",
@@ -120,7 +120,7 @@
       "articleSource": "Factions/FIA/Weapon-caches.en.wiki"
     }
   ],
-  "articleSourceStatus": "Weapon caches EN/RU draft prepared with Shopping List, exterior cache and arsenal catalogue images; hover instructions clarified; publication deferred",
-  "publicationWorkflow": "prepare screenshots, descriptions, EN/RU article sources and summaries locally; user will upload and publish after access is restored",
+  "articleSourceStatus": "Weapon-caches.en.wiki and .ru.wiki ready for publication with only the uploaded exterior image and hover instructions; .planned versions retain all three images",
+  "publicationWorkflow": "prepare a publication version containing only confirmed uploaded images; preserve pending-image material in separate planned drafts; user publishes manually",
   "uploadBlock": "User reports that both the user and moderator Lou Montana encounter the same upload block. Cause and any per-user image quota remain unconfirmed. Preparation continues locally."
 }

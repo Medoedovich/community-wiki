@@ -11,11 +11,13 @@
 
 По уточнению пользователя, Lou Montana также не смог загрузить файл из-за той же блокировки; загрузка не выполнена. Планируемое имя на вики: `Arma Reforger FIA Shopping List.png`, как в пользовательской папке «Опубликовать».
 
-## Публикация Weapon caches
+## Плановая публикация Weapon caches
+
+Shopping List ещё не загружен. Ссылка на него сохранена в файлах .planned; основной исходник для текущей публикации содержит только уже загруженный снимок схрона. [Текущая правка и статусы](Weapon-cache-upload.md).
 
 - [Страница](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Weapon_caches).
-- [Полный исходник EN](../../Factions/FIA/Weapon-caches.en.wiki) · [RU](../../Factions/FIA/Weapon-caches.ru.wiki).
-- [Точечная вставка EN](Weapon-caches.update.en.wiki) · [RU](Weapon-caches.update.ru.wiki). Свежий исходник вики недоступен для автоматической сверки: вставить в актуальный текст при наличии других изменений.
+- [Полный исходник EN](../../Factions/FIA/Weapon-caches.planned.en.wiki) · [RU](../../Factions/FIA/Weapon-caches.planned.ru.wiki).
+- [Точечная вставка EN](Weapon-caches.planned.update.en.wiki) · [RU](Weapon-caches.planned.update.ru.wiki). Свежий исходник вики недоступен для автоматической сверки: вставить в актуальный текст при наличии других изменений.
 - **Summary:** `Add cache and arsenal screenshots and clarify Shopping List hover coordinates`
 
 В черновиках ссылка на будущее изображение размещена после первого абзаца Shopping List; инструкция уточнена также в Finding a cache и Troubleshooting. После восстановления доступа сначала загрузить изображение, затем сохранить правку статьи.

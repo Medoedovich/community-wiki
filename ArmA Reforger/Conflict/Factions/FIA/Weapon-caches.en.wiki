@@ -27,8 +27,6 @@ For purchase-rank requirements and personal allocation, see {{Link|Arma Reforger
 
 The Shopping List is included in the configured {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA starting loadout}}. On PC, open your inventory and hover the mouse cursor over the Shopping List to display the coordinates in its tooltip. The script supplies this item description directly.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Shopping List inventory description}}.</ref>
 
-[[File:Arma Reforger FIA Shopping List.png|thumb|center|640px|Hover over the Shopping List in your inventory to display weapon-cache coordinates. Yellow outlines highlight the item and its tooltip (annotated inventory illustration).]]
-
 When a note is initialised, the server copies the manager's list of successfully spawned caches into it. Players do not receive individually selected subsets. The note contains coordinates, not a live report of the caches' remaining supplies.<ref name="note">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteComponent.c#L1-L36|Filling the note}}, {{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheManagerComponent.c#L111-L143|Recording and copying cache coordinates}}.</ref>
 
 {{Feature|important|2=Protect the Shopping List. An enemy who obtains it can learn the cache locations and prepare an ambush. The official {{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 announcement}} explicitly warns about this risk.}}
@@ -48,8 +46,6 @@ The coordinates identify a '''100 × 100 m square''', rather than an exact point
 # Approach the cache and use its '''Open arsenal''' interaction to open the inventory.
 # Choose equipment from the FIA arsenal catalogue. Check the displayed supply cost, any item requirements and available inventory space.
 # Obtain the items you need and check the cache's remaining supplies before taking more.
-
-[[File:Arma Reforger FIA Weapon Cache Arsenal.png|thumb|center|400px|The equipment catalogue of a FIA weapon cache, showing item prices, supplies and the player's MSAR.]]
 
 The cache offers equipment through the FIA catalogue; it is not simply a fixed pile of loot. The official introduction describes clothing, weapons, ammunition, mines, medical items and deployable tents.<ref name="update">{{Link|https://reforger.armaplatform.com/news/partisan-update|1.7 Update}}, Bohemia Interactive. This announcement describes the introduction of playable FIA; current quantities below come from the 1.9.0.42 configuration.</ref>
 
