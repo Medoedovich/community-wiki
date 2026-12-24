@@ -1,11 +1,2 @@
-<!-- Current publication update: only the cache exterior image is confirmed uploaded. Replace the first Shopping List paragraph with this paragraph. -->
-Shopping List включён в настроенный {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|стартовый комплект FIA}}. На ПК откройте инвентарь и наведите курсор мыши на Shopping List: координаты появятся во всплывающей подсказке. Это описание предмета формирует его скрипт.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Описание Shopping List в инвентаре}}.</ref>
-
-<!-- Replace the first Finding a cache step. -->
-# Откройте инвентарь, наведите курсор на Shopping List и прочитайте пару координат из подсказки.
-
-<!-- Add at the end of Finding a cache, before Getting equipment. -->
-[[File:Arma Reforger FIA Weapon Cache.jpg|thumb|center|640px|Тайник оружия FIA в лесу с подсказкой взаимодействия Open arsenal.]]
-
-<!-- Replace the first Troubleshooting bullet. -->
-* '''В Shopping List нет координат:''' сначала наведите курсор на предмет в инвентаре, чтобы открыть подсказку. Если описание пустое, учитывайте, что создание тайников зависит от сценария. Пустая записка не свидетельствует об исчерпании припасов.
+<!-- Current update only: insert this image after the numbered Getting equipment steps. The cache exterior and hover instructions were published in the previous update. -->
+[[File:Arma Reforger FIA Weapon Cache Arsenal.png|thumb|center|400px|Каталог снаряжения тайника FIA: цены предметов, припасы и личный лимит MSAR игрока.]]

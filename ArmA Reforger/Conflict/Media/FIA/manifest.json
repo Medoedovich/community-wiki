@@ -1,5 +1,5 @@
 {
-  "wikiUploadStatus": "three earlier images and cache exterior uploaded as reported; Shopping List and arsenal catalogue still pending",
+  "wikiUploadStatus": "three earlier images, cache exterior and arsenal catalogue uploaded as reported; Shopping List still pending",
   "originalImagesUnchanged": true,
   "files": [
     {
@@ -115,12 +115,12 @@
       "sha256": "d1fcfc51e4b5c1009529c27f65aa1c365b2f9dba6720bf9210efbbb96266f9ae",
       "originalSource": "C:/Users/Phil/AppData/Local/Temp/codex-clipboard-8018cc6e-831d-4cd8-aa48-fdc188ab6b26.png",
       "transformation": "User-supplied cropped PNG copied unchanged",
-      "wikiUploadStatus": "pending; local preparation only",
-      "plannedWikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache_Arsenal.png",
-      "articleSource": "Factions/FIA/Weapon-caches.en.wiki"
+      "wikiUploadStatus": "uploaded under this name, reported by user; not independently verified",
+      "articleSource": "Factions/FIA/Weapon-caches.en.wiki",
+      "wikiFilePage": "https://community.bistudio.com/wiki/File:Arma_Reforger_FIA_Weapon_Cache_Arsenal.png"
     }
   ],
-  "articleSourceStatus": "Weapon-caches.en.wiki and .ru.wiki ready for publication with only the uploaded exterior image and hover instructions; .planned versions retain all three images",
+  "articleSourceStatus": "Weapon caches update with exterior photo and hover instructions published as reported by user; current EN/RU sources add uploaded arsenal interface; Shopping List remains in .planned only",
   "publicationWorkflow": "prepare a publication version containing only confirmed uploaded images; preserve pending-image material in separate planned drafts; user publishes manually",
   "uploadBlock": "User reports that both the user and moderator Lou Montana encounter the same upload block. Cause and any per-user image quota remain unconfirmed. Preparation continues locally."
 }

@@ -1,11 +1,2 @@
-<!-- Current publication update: only the cache exterior image is confirmed uploaded. Replace the first Shopping List paragraph with this paragraph. -->
-The Shopping List is included in the configured {{Link|Arma Reforger:Conflict/Factions/FIA/Roles|FIA starting loadout}}. On PC, open your inventory and hover the mouse cursor over the Shopping List to display the coordinates in its tooltip. The script supplies this item description directly.<ref name="note-ui">{{Link|https://github.com/BohemiaInteractive/Arma-Reforger-Script-Diff/blob/47ce41bfdd4507030ba3eb34f33b0539c5adef20/scripts/Game/Caches/SCR_CacheNoteUIInfo.c#L1-L18|Shopping List inventory description}}.</ref>
-
-<!-- Replace the first Finding a cache step. -->
-# Open your inventory, hover over the Shopping List and read a coordinate pair from its tooltip.
-
-<!-- Add at the end of Finding a cache, before Getting equipment. -->
-[[File:Arma Reforger FIA Weapon Cache.jpg|thumb|center|640px|A FIA weapon cache in the forest with the Open arsenal interaction.]]
-
-<!-- Replace the first Troubleshooting bullet. -->
-* '''No coordinates in the Shopping List:''' first hover over the item in your inventory to display its tooltip. If the description is empty, remember that cache spawning depends on the scenario. An empty note is not evidence that a cache has run out of supplies.
+<!-- Current update only: insert this image after the numbered Getting equipment steps. The cache exterior and hover instructions were published in the previous update. -->
+[[File:Arma Reforger FIA Weapon Cache Arsenal.png|thumb|center|400px|The equipment catalogue of a FIA weapon cache, showing item prices, supplies and the player's MSAR.]]

@@ -13,7 +13,7 @@
 
 ## Плановая публикация Weapon caches
 
-Shopping List ещё не загружен. Ссылка на него сохранена в файлах .planned; основной исходник для текущей публикации содержит только уже загруженный снимок схрона. [Текущая правка и статусы](Weapon-cache-upload.md).
+Shopping List ещё не загружен. Ссылка на него сохранена в файлах .planned; основной исходник для текущей публикации содержит уже загруженные снимок схрона и каталог арсенала. [Текущая правка и статусы](Weapon-cache-upload.md).
 
 - [Страница](https://community.bistudio.com/wiki/Arma_Reforger:Conflict/Factions/FIA/Weapon_caches).
 - [Полный исходник EN](../../Factions/FIA/Weapon-caches.planned.en.wiki) · [RU](../../Factions/FIA/Weapon-caches.planned.ru.wiki).
